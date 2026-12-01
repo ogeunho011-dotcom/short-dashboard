@@ -1,58 +1,5 @@
 [
  {
-  "ticker": "BGLC",
-  "form": "3",
-  "acc": "0001520138-26-000528",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T15:12:13+00:00",
-  "accepted_kst": "11/26 00:12",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1737523/000152013826000528/0001520138-26-000528-index.htm",
-  "seen_kst": "2026-11-26 03:40"
- },
- {
-  "ticker": "BBCI",
-  "form": "4",
-  "acc": "0001493152-26-054146",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T15:25:51+00:00",
-  "accepted_kst": "11/26 00:25",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $134,100",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "LOO SEE YUEN",
-  "url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226054146/0001493152-26-054146-index.htm",
-  "seen_kst": "2026-11-26 03:40"
- },
- {
-  "ticker": "AYTU",
-  "form": "SC TO-T",
-  "acc": "0001104659-26-131889",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T15:55:45+00:00",
-  "accepted_kst": "11/26 00:55",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926131889/0001104659-26-131889-index.htm",
-  "seen_kst": "2026-11-26 03:40"
- },
- {
   "ticker": "SPH",
   "form": "8-K/A",
   "acc": "0001193125-26-477186",
@@ -8798,5 +8745,64 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1518621/000143774926038462/0001437749-26-038462-index.htm",
   "seen_kst": "2026-12-01 06:30"
+ },
+ {
+  "ticker": "UFG",
+  "form": "6-K",
+  "acc": "0001493152-26-054679",
+  "items": "",
+  "filed": "2026-11-30",
+  "accepted": "2026-11-30T22:00:01+00:00",
+  "accepted_kst": "12/01 07:00",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "Incorporation by Reference This report of foreign private issuer on Form 6-K (this “Report”) is hereby incorporated by reference in the registration statements",
+  "url": "https://www.sec.gov/Archives/edgar/data/2021688/000149315226054679/0001493152-26-054679-index.htm",
+  "seen_kst": "2026-12-01 19:53"
+ },
+ {
+  "ticker": "PFSA",
+  "form": "8-K",
+  "acc": "0001213900-26-124987",
+  "items": "3.03,5.03,8.01,9.01",
+  "filed": "2026-11-30",
+  "accepted": "2026-11-30T22:05:58+00:00",
+  "accepted_kst": "12/01 07:05",
+  "polarity": "neg",
+  "label": "역분할",
+  "cats": [],
+  "negs": [
+   "역분할",
+   "주주 권리 변경(역분할 등)(항목 3.03)"
+  ],
+  "strength": 0,
+  "headline": "Profusa Announces 1-for-8 Reverse Stock Split",
+  "url": "https://www.sec.gov/Archives/edgar/data/1859807/000121390026124987/0001213900-26-124987-index.htm",
+  "seen_kst": "2026-12-01 19:53"
+ },
+ {
+  "ticker": "SRTM",
+  "form": "8-K",
+  "acc": "0001213900-26-125023",
+  "items": "1.01,3.02,3.03,5.02,9.01",
+  "filed": "2026-11-30",
+  "accepted": "2026-11-30T22:21:42+00:00",
+  "accepted_kst": "12/01 07:21",
+  "polarity": "neg",
+  "label": "미등록 주식 발행(사모)(항목 3.02)",
+  "cats": [],
+  "negs": [
+   "미등록 주식 발행(사모)(항목 3.02)",
+   "주주 권리 변경(역분할 등)(항목 3.03)"
+  ],
+  "strength": 0,
+  "headline": "Item 1.01 Entry into a Material Definitive Agreement Sale of Legacy Real Estate Business On November 23, 2026, Stratum Holdings Corp. (the “ Company ”) complete",
+  "url": "https://www.sec.gov/Archives/edgar/data/1879403/000121390026125023/0001213900-26-125023-index.htm",
+  "seen_kst": "2026-12-01 19:53"
  }
 ]
