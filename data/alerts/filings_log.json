@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "AHMA",
-  "form": "6-K",
-  "acc": "0001213900-26-124577",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:15:50+00:00",
-  "accepted_kst": "11/28 06:15",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "AMBITIONS ENTERPRISE MANAGEMENT CO., L.L.C CONDENSED CONSOLIDATED BALANCE SHEETS (Amounts expressed in US dollars (“$”) except for numbers of shares and par val",
-  "url": "https://www.sec.gov/Archives/edgar/data/2010959/000121390026124577/0001213900-26-124577-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "LQDT",
   "form": "4",
   "acc": "0001352618-26-000014",
@@ -8746,5 +8729,22 @@
   "headline": "Abits Group Announces Share Consolidation Company takes proactive step to address Nasdaq’s $1 minimum bid price requirement DUFF, TN / ACCESS Newswire / Decembe",
   "url": "https://www.sec.gov/Archives/edgar/data/1864055/000149315226055191/0001493152-26-055191-index.htm",
   "seen_kst": "2026-12-04 01:37"
+ },
+ {
+  "ticker": "GRNT",
+  "form": "4",
+  "acc": "0001628280-26-076958",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T16:45:26+00:00",
+  "accepted_kst": "12/04 01:45",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $11,740 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "MCCARTNEY JOHN",
+  "url": "https://www.sec.gov/Archives/edgar/data/1928446/000162828026076958/0001628280-26-076958-index.htm",
+  "seen_kst": "2026-12-04 01:47"
  }
 ]
