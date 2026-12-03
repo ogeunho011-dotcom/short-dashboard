@@ -1,50 +1,5 @@
 [
  {
-  "id": "NFE-1793368584",
-  "ts_kst": "2026-10-30 22:56",
-  "ts_utc": "2026-10-30T13:56:24+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "NFE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.0% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ NFE 장중 급등 포착",
-  "body": "$4.360 (+15.0%) · 정규장 · 레벨 1 · 점수 9\n$5.00 넘으면 공매도 되사기 압박 ↑\n• 전일 대비 +15.0% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $4.141 지정가(20일선, 기준가 대비 -5.0%) · 체결 가능성 약 52% · 손익분기 $4.191\n숏 지지구간 $3.000–$4.000 · 손절 $2.180 · 1차목표 $5.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-09-14\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.36,
-  "level": 1,
-  "score": 9.2,
-  "prob": 28.643216080402006,
-  "cp": 15.116550122090326,
-  "rl": 5.0,
-  "stop": 2.180000066757202,
-  "zone": [
-   3.0,
-   4.0
-  ],
-  "bp": 4.1412,
-  "tgt": 5.0,
-  "stp": 2.180000066757202,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-09-14"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190131002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190131002",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.22159631277661807,
-  "graded_bars": 10
- },
- {
   "id": "NIPG-1793369034",
   "ts_kst": "2026-10-30 23:03",
   "ts_utc": "2026-10-30T14:03:54+00:00",
@@ -85530,5 +85485,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220317007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220317007",
   "grade": "open"
+ },
+ {
+  "id": "SHFS-1796321229",
+  "ts_kst": "2026-12-04 03:07",
+  "ts_utc": "2026-12-03T18:07:09+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "SHFS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "5분 +10.0% 급변 · 전일 대비 +37.5% — 추격 매수 주의"
+  ],
+  "title": "⚡ SHFS 장중 급등 포착",
+  "body": "$0.005 (+37.5%) · 정규장 · 레벨 2 · 점수 26\n시장에 도는 주식 1,233만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +10.0% 급변 · 전일 대비 +37.5% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $0.005 지정가(기준가 $0.005의 −5%) · 체결 가능성 약 85% · 손익분기 $0.005\n숏 지지구간 $0.004–$0.005 · 손절 $0.003 · 1차목표 $0.008\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-09-30\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.0055,
+  "level": 2,
+  "score": 26.2,
+  "prob": 24.587706146926536,
+  "cp": 2.0,
+  "rl": 0.5,
+  "stop": 0.002749999985098839,
+  "zone": [
+   0.003849999979138374,
+   0.005499999970197678
+  ],
+  "bp": 0.0052,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-09-30",
+   "희석 위험 65/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220929002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220929002",
+  "grade": "n/a"
  }
 ]
