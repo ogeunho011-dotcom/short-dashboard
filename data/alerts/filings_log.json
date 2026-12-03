@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BOW",
-  "form": "S-8 POS",
-  "acc": "0001140361-26-046068",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T20:31:33+00:00",
-  "accepted_kst": "12/01 05:31",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2002473/000114036126046068/0001140361-26-046068-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
   "ticker": "BIOX",
   "form": "6-K",
   "acc": "0001104659-26-132784",
@@ -8719,5 +8702,22 @@
   "headline": "Siokas Grigorios",
   "url": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007386/0001477932-26-007386-index.htm",
   "seen_kst": "2026-12-04 05:32"
+ },
+ {
+  "ticker": "FMBH",
+  "form": "4",
+  "acc": "0000700565-26-000053",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T20:31:52+00:00",
+  "accepted_kst": "12/04 05:31",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $23,422 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Zimmer James Edwin",
+  "url": "https://www.sec.gov/Archives/edgar/data/700565/000070056526000053/0000700565-26-000053-index.htm",
+  "seen_kst": "2026-12-04 05:34"
  }
 ]
