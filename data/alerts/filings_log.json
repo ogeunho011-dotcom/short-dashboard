@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "RSKD",
-  "form": "4",
-  "acc": "0001601099-26-000071",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T22:07:39+00:00",
-  "accepted_kst": "11/26 07:07",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1851112/000160109926000071/0001601099-26-000071-index.htm",
-  "seen_kst": "2026-11-26 07:14"
- },
- {
   "ticker": "BURU",
   "form": "8-K",
   "acc": "0001193125-26-478655",
@@ -8762,5 +8745,22 @@
   "headline": ". Exhibits Exhibit No. Description 99.1 Notice of change of interests of substantial holder SIGNATURES Pursuant to the requirements of the Securities Exchange A",
   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055117/0001493152-26-055117-index.htm",
   "seen_kst": "2026-12-03 20:10"
+ },
+ {
+  "ticker": "JBDI",
+  "form": "6-K",
+  "acc": "0001493152-26-055126",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T11:15:33+00:00",
+  "accepted_kst": "12/03 20:15",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "JBDI Holdings Announces Change of Trading Symbol",
+  "url": "https://www.sec.gov/Archives/edgar/data/1964314/000149315226055126/0001493152-26-055126-index.htm",
+  "seen_kst": "2026-12-03 20:18"
  }
 ]
