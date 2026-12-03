@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ACB",
-  "form": "6-K",
-  "acc": "0001104659-26-132165",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T22:11:40+00:00",
-  "accepted_kst": "11/26 07:11",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Organigram and Aurora File Joint Management Information Circular in Support of Arrangement Agreement to Establish a Global Cannabis Leader · Vote FOR the transa",
-  "url": "https://www.sec.gov/Archives/edgar/data/1683541/000110465926132165/0001104659-26-132165-index.htm",
-  "seen_kst": "2026-11-26 07:14"
- },
- {
   "ticker": "GALT",
   "form": "4",
   "acc": "0001493152-26-054288",
@@ -8764,5 +8747,24 @@
   "headline": "Wu Junhua",
   "url": "https://www.sec.gov/Archives/edgar/data/1625414/000110465926134035/0001104659-26-134035-index.htm",
   "seen_kst": "2026-12-03 20:28"
+ },
+ {
+  "ticker": "ABTC",
+  "form": "4",
+  "acc": "0001193125-26-485881",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T11:30:04+00:00",
+  "accepted_kst": "12/03 20:30",
+  "polarity": "pos",
+  "label": "내부자 장내 매수 $4,038,592",
+  "cats": [
+   "내부자 장내 매수"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "Mateen Justin",
+  "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm",
+  "seen_kst": "2026-12-03 20:33"
  }
 ]
