@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ENTX",
-  "form": "4",
-  "acc": "0001178913-26-005412",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:08:10+00:00",
-  "accepted_kst": "11/28 06:08",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005412/0001178913-26-005412-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "XGPU",
   "form": "SCHEDULE 13D",
   "acc": "0001493152-26-054496",
@@ -8749,5 +8732,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/916789/000091678926000156/0000916789-26-000156-index.htm",
   "seen_kst": "2026-12-04 00:42"
+ },
+ {
+  "ticker": "HELE",
+  "form": "4",
+  "acc": "0000916789-26-000158",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T15:41:59+00:00",
+  "accepted_kst": "12/04 00:41",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/916789/000091678926000158/0000916789-26-000158-index.htm",
+  "seen_kst": "2026-12-04 00:45"
  }
 ]
