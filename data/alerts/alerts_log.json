@@ -1,47 +1,5 @@
 [
  {
-  "id": "SLGB-1793374451",
-  "ts_kst": "2026-10-31 00:34",
-  "ts_utc": "2026-10-30T15:34:11+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "SLGB",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +25.9% · 거래량 평소의 398.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SLGB 장중 급등 포착",
-  "body": "$0.258 (+25.9%) · 정규장 · 레벨 3 · 점수 50\n오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 회사 공시 있음 · 갭 상승 후 밀리는 중\n• 전일 대비 +25.9% · 거래량 평소의 398.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.242 지정가(20일선, 기준가 대비 -6.4%) · 체결 가능성 약 65% · 손익분기 $0.245\n숏 지지구간 $0.250–$0.258 · 손절 $0.225 · 1차목표 $0.400\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2581,
-  "level": 3,
-  "score": 50.0,
-  "prob": 21.428571428571427,
-  "cp": 24.43261846621887,
-  "rl": 0.39999999999999997,
-  "stop": 0.225,
-  "zone": [
-   0.25,
-   0.2581000030040741
-  ],
-  "bp": 0.2417,
-  "tgt": 0.39999999999999997,
-  "stp": 0.225,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251015002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251015002",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.2688934521503292,
-  "graded_bars": 2
- },
- {
   "id": "OSPN-1793374609",
   "ts_kst": "2026-10-31 00:36",
   "ts_utc": "2026-10-30T15:36:49+00:00",
@@ -85506,5 +85464,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220107005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220107005",
   "grade": "n/a"
+ },
+ {
+  "id": "WYY-1796327846",
+  "ts_kst": "2026-12-04 04:57",
+  "ts_utc": "2026-12-03T19:57:26+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "WYY",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +25.4% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ WYY 장중 급등 포착",
+  "body": "$8.400 (+25.4%) · 정규장 · 레벨 2 · 점수 27\n공매도 물량 대부분 손해 중, $8.50 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,002만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +25.4% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $7.980 지정가(기준가 $8.400의 −5%) · 체결 가능성 약 49% · 손익분기 $8.076\n숏 지지구간 $7.500–$8.000 · 손절 $7.000 · 1차목표 $8.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 8.4,
+  "level": 2,
+  "score": 26.9,
+  "prob": 53.44827586206896,
+  "cp": 50.11575081204004,
+  "rl": 8.5,
+  "stop": 7.0,
+  "zone": [
+   7.5,
+   8.0
+  ],
+  "bp": 7.98,
+  "tgt": 8.5,
+  "stp": 7.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
  }
 ]

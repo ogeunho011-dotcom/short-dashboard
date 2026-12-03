@@ -1,58 +1,5 @@
 [
  {
-  "ticker": "ZDGE",
-  "form": "DEF 14A",
-  "acc": "0001213900-26-124748",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T15:39:22+00:00",
-  "accepted_kst": "12/01 00:39",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026124748/0001213900-26-124748-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
-  "ticker": "OPHI",
-  "form": "6-K",
-  "acc": "0001213900-26-124749",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T15:41:27+00:00",
-  "accepted_kst": "12/01 00:41",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "CollPlant Biotechnologies Is Now OptiPhi Computing, Reflecting Its Expansion into Computing with Light OptiPhi is developing an all-optical processor designed t",
-  "url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026124749/0001213900-26-124749-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
-  "ticker": "BBCI",
-  "form": "4",
-  "acc": "0001493152-26-054611",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T17:43:09+00:00",
-  "accepted_kst": "12/01 02:43",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $212,173",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "LOO SEE YUEN",
-  "url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226054611/0001493152-26-054611-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
   "ticker": "CSAI",
   "form": "4",
   "acc": "0001683168-26-009179",
@@ -8720,5 +8667,58 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1084048/000121465926015062/0001214659-26-015062-index.htm",
   "seen_kst": "2026-12-04 04:52"
+ },
+ {
+  "ticker": "ATLO",
+  "form": "4",
+  "acc": "0002015957-26-000001",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:54:42+00:00",
+  "accepted_kst": "12/04 04:54",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $6,514 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Trost Scot A.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1132651/000201595726000001/0002015957-26-000001-index.htm",
+  "seen_kst": "2026-12-04 04:57"
+ },
+ {
+  "ticker": "GPRK",
+  "form": "6-K",
+  "acc": "0001104659-26-134273",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:55:12+00:00",
+  "accepted_kst": "12/04 04:55",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "GEOPARK LIMITED TABLE OF CONTENTS ITEM 1. Press Release dated December 2, 2026 titled “Geopark Reports Results from Three Successful Exploration Wells in Colomb",
+  "url": "https://www.sec.gov/Archives/edgar/data/1464591/000110465926134273/0001104659-26-134273-index.htm",
+  "seen_kst": "2026-12-04 04:57"
+ },
+ {
+  "ticker": "HHS",
+  "form": "8-K",
+  "acc": "0001628280-26-077017",
+  "items": "1.01,1.02,5.02,7.01,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:56:04+00:00",
+  "accepted_kst": "12/04 04:56",
+  "polarity": "neg",
+  "label": "중요 계약 해지(항목 1.02)",
+  "cats": [],
+  "negs": [
+   "중요 계약 해지(항목 1.02)"
+  ],
+  "strength": 0,
+  "headline": "Harte Hanks Enters into Agreement to Be Acquired by Stran & Company for $4.60 Per Share in Cash All-Cash Offer with Committed Financing Delivers Certainty of Va",
+  "url": "https://www.sec.gov/Archives/edgar/data/45919/000162828026077017/0001628280-26-077017-index.htm",
+  "seen_kst": "2026-12-04 04:57"
  }
 ]
