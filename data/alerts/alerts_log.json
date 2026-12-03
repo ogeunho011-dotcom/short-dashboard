@@ -1,47 +1,5 @@
 [
  {
-  "id": "CVEO-1793368128",
-  "ts_kst": "2026-10-30 22:48",
-  "ts_utc": "2026-10-30T13:48:48+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "CVEO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +21.2% · 거래량 평소의 13.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CVEO 장중 급등 포착",
-  "body": "$37.020 (+21.2%) · 정규장 · 레벨 2 · 점수 31\n공매도 물량 대부분 손해 중, $38.06 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,034만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +21.2% · 거래량 평소의 13.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $35.169 지정가(기준가 $37.020의 −5%) · 체결 가능성 약 26% · 손익분기 $35.594\n숏 지지구간 $29.000–$31.275 · 손절 $28.500 · 1차목표 $38.057\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 37.02,
-  "level": 2,
-  "score": 30.6,
-  "prob": 53.44827586206896,
-  "cp": 74.8593221338751,
-  "rl": 38.05659866333008,
-  "stop": 28.5,
-  "zone": [
-   29.0,
-   31.275
-  ],
-  "bp": 35.169,
-  "tgt": 38.05659866333008,
-  "stp": 28.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140603001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140603001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.038820089001194484,
-  "graded_bars": 10
- },
- {
   "id": "WKHS-1793368128",
   "ts_kst": "2026-10-30 22:48",
   "ts_utc": "2026-10-30T13:48:48+00:00",
@@ -85539,6 +85497,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210506001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210506001",
+  "grade": "n/a"
+ },
+ {
+  "id": "SGLY-1796319597",
+  "ts_kst": "2026-12-04 02:39",
+  "ts_utc": "2026-12-03T17:39:57+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "SGLY",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.0% · 거래량 평소의 10.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SGLY 장중 급등 포착",
+  "body": "$3.999 (+23.0%) · 정규장 · 레벨 2 · 점수 34\n시장에 도는 주식 560만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 6배 이상, 관심 급증\n• 전일 대비 +23.0% · 거래량 평소의 10.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 32%\n추천 매수가 $3.753 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -6.2%) · 체결 가능성 약 74% · 손익분기 $3.798\n숏 지지구간 $2.799–$3.999 · 손절 $1.999 · 1차목표 $7.300\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-27\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.9985,
+  "level": 2,
+  "score": 34.5,
+  "prob": 31.87435851242306,
+  "cp": 30.173307341298482,
+  "rl": 15.0,
+  "stop": 1.999250054359436,
+  "zone": [
+   2.7989500761032104,
+   3.998500108718872
+  ],
+  "bp": 3.7526,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-11-27"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220107005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220107005",
   "grade": "n/a"
  }
 ]
