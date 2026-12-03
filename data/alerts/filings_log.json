@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "ONEG",
-  "form": "6-K",
-  "acc": "0001213900-26-124314",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T11:35:11+00:00",
-  "accepted_kst": "11/27 20:35",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "EXECUTIVE OFFICER EMPLOYMENT AGREEMENT This EMPLOYMENT AGREEMENT (the “Agreement”), is entered into as of 23 November 2026, by and between OneConstruction Group",
-  "url": "https://www.sec.gov/Archives/edgar/data/2030834/000121390026124314/0001213900-26-124314-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "TRNR",
   "form": "8-K",
   "acc": "0001193125-26-480235",
@@ -8760,5 +8741,22 @@
   "headline": "Schulke Ryan",
   "url": "https://www.sec.gov/Archives/edgar/data/1460329/000143774926038748/0001437749-26-038748-index.htm",
   "seen_kst": "2026-12-04 00:03"
+ },
+ {
+  "ticker": "WRLD",
+  "form": "4",
+  "acc": "0001755220-26-000004",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T15:06:43+00:00",
+  "accepted_kst": "12/04 00:06",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/108385/000175522026000004/0001755220-26-000004-index.htm",
+  "seen_kst": "2026-12-04 00:08"
  }
 ]
