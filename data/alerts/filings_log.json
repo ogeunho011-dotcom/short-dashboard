@@ -2,40 +2,6 @@
  {
   "ticker": "ENTX",
   "form": "4",
-  "acc": "0001178913-26-005411",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:07:54+00:00",
-  "accepted_kst": "11/28 06:07",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005411/0001178913-26-005411-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
-  "ticker": "AUUD",
-  "form": "8-K",
-  "acc": "0001683168-26-009161",
-  "items": "9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:08:03+00:00",
-  "accepted_kst": "11/28 06:08",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Thramann Holding LLC AND SUBSIDIARIES COMBINED AND CONSOLIDATED FINANCIAL STATEMENTS NINE MONTHS ENDED SEPTEMBER 30, 2026 AND 2025 THRAMANN HOLDINGS LLC AND SUB",
-  "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009161/0001683168-26-009161-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
-  "ticker": "ENTX",
-  "form": "4",
   "acc": "0001178913-26-005412",
   "items": "",
   "filed": "2026-11-27",
@@ -8747,5 +8713,41 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/916789/000091678926000154/0000916789-26-000154-index.htm",
   "seen_kst": "2026-12-04 00:38"
+ },
+ {
+  "ticker": "LBGJ",
+  "form": "6-K",
+  "acc": "0001493152-26-055019",
+  "items": "",
+  "filed": "2026-12-02",
+  "accepted": "2026-12-02T21:30:19+00:00",
+  "accepted_kst": "12/03 06:30",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "Closing of Private Placement. As previously disclosed, on November 20, 2026, Li Bang International Corporation Inc. (the “ Company ”) entered into a securities",
+  "url": "https://www.sec.gov/Archives/edgar/data/1896425/000149315226055019/0001493152-26-055019-index.htm",
+  "seen_kst": "2026-12-04 00:42"
+ },
+ {
+  "ticker": "HELE",
+  "form": "4",
+  "acc": "0000916789-26-000156",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T15:40:07+00:00",
+  "accepted_kst": "12/04 00:40",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/916789/000091678926000156/0000916789-26-000156-index.htm",
+  "seen_kst": "2026-12-04 00:42"
  }
 ]
