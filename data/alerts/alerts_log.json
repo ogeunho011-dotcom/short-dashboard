@@ -1,89 +1,5 @@
 [
  {
-  "id": "TOYO-1793289009",
-  "ts_kst": "2026-10-30 00:50",
-  "ts_utc": "2026-10-29T15:50:09+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "TOYO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.9% · 거래량 평소의 9.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TOYO 장중 급등 포착",
-  "body": "$4.620 (+20.9%) · 정규장 · 레벨 1 · 점수 24\n$4.75 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +20.9% · 거래량 평소의 9.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.389 지정가(기준가 $4.620의 −5%) · 체결 가능성 약 25% · 손익분기 $4.442\n숏 지지구간 $3.750–$4.054 · 손절 $3.625 · 1차목표 $4.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.62,
-  "level": 1,
-  "score": 24.1,
-  "prob": 53.44827586206896,
-  "cp": 52.32237586059925,
-  "rl": 4.75,
-  "stop": 3.625,
-  "zone": [
-   3.75,
-   4.054499959945678
-  ],
-  "bp": 4.389,
-  "tgt": 4.75,
-  "stp": 3.625,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220316003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220316003",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 0.008069264069264009,
-  "graded_bars": 5
- },
- {
-  "id": "PBK-1793289009",
-  "ts_kst": "2026-10-30 00:50",
-  "ts_utc": "2026-10-29T15:50:09+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "PBK",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +19.1% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PBK 장중 급등 포착",
-  "body": "$0.173 (+19.1%) · 정규장 · 레벨 1 · 점수 14\n최근 회사 공시 있음 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +19.1% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 19%\n추천 매수가 $0.168 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -2.5%) · 체결 가능성 약 80% · 손익분기 $0.170\n숏 지지구간 $0.100–$0.150 · 손절 $0.086 · 1차목표 $0.300\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.1727,
-  "level": 1,
-  "score": 13.9,
-  "prob": 18.993839835728956,
-  "cp": 3.0532554682269084,
-  "rl": 0.30000000000000004,
-  "stop": 0.08635000139474869,
-  "zone": [
-   0.1,
-   0.15000000000000002
-  ],
-  "bp": 0.1684,
-  "tgt": 0.30000000000000004,
-  "stp": 0.08635000139474869,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240408005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240408005",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.19939893660796604,
-  "graded_bars": 10
- },
- {
   "id": "MESO-1793289009",
   "ts_kst": "2026-10-30 00:50",
   "ts_utc": "2026-10-29T15:50:09+00:00",
@@ -85644,6 +85560,92 @@
    "headline": "EX-99.1 2 ex991clvtoverviewdec2026.htm EX-99.1 December 3, 2026 Clarivate Overview Safe Harbor Statement and Non-GAAP Financial Measures © 2026 Clarivate. All r",
    "url": "https://www.sec.gov/Archives/edgar/data/1764046/000176404626000130/0001764046-26-000130-index.htm",
    "accepted_kst": "12/03 22:02",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "GPRE-fil-0002066643-26-000004",
+  "ts_kst": "2026-12-03 22:32",
+  "ts_utc": "2026-12-03T13:32:58+00:00",
+  "date_et": "2026-12-03",
+  "session": "filing",
+  "ticker": "GPRE",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "4 내부자 장내 매수 $105,840"
+  ],
+  "title": "📢 GPRE 호재 공시",
+  "body": "4 · 내부자 장내 매수 $105,840 (12/03 03:10 KST)\nSweeney Patrick Francis\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20060315001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20060315001",
+  "grade": "n/a",
+  "filing": {
+   "form": "4",
+   "acc": "0002066643-26-000004",
+   "items": "",
+   "label": "내부자 장내 매수 $105,840",
+   "cats": [
+    "내부자 장내 매수"
+   ],
+   "strength": 4,
+   "headline": "Sweeney Patrick Francis",
+   "url": "https://www.sec.gov/Archives/edgar/data/1309402/000206664326000004/0002066643-26-000004-index.htm",
+   "accepted_kst": "12/03 03:10",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "WAVE-fil-0001213900-26-126215",
+  "ts_kst": "2026-12-03 22:32",
+  "ts_utc": "2026-12-03T13:32:58+00:00",
+  "date_et": "2026-12-03",
+  "session": "filing",
+  "ticker": "WAVE",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "6-K 제휴·라이선스"
+  ],
+  "title": "📢 WAVE 호재 공시",
+  "body": "6-K · 제휴·라이선스 (12/03 22:30 KST)\nEco Wave Power, SEALCOIN, SEALSQ and WISeQey Advance Toward End-to-End Autonomous Energy Transactions Following Quantum Days Demonstration U\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210701008%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210701008",
+  "grade": "n/a",
+  "filing": {
+   "form": "6-K",
+   "acc": "0001213900-26-126215",
+   "items": "",
+   "label": "제휴·라이선스",
+   "cats": [
+    "제휴·라이선스"
+   ],
+   "strength": 4,
+   "headline": "Eco Wave Power, SEALCOIN, SEALSQ and WISeQey Advance Toward End-to-End Autonomous Energy Transactions Following Quantum Days Demonstration Upcoming live demonst",
+   "url": "https://www.sec.gov/Archives/edgar/data/1846715/000121390026126215/0001213900-26-126215-index.htm",
+   "accepted_kst": "12/03 22:30",
    "polarity": "pos"
   }
  }
