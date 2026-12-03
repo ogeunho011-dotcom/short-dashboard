@@ -1,89 +1,5 @@
 [
  {
-  "id": "GITS-1793367693",
-  "ts_kst": "2026-10-30 22:41",
-  "ts_utc": "2026-10-30T13:41:33+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "GITS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.9% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ GITS 장중 급등 포착",
-  "body": "$1.660 (+16.9%) · 정규장 · 레벨 1 · 점수 16\n$1.90 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 420만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +16.9% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 40%\n추천 매수가 $1.577 지정가(기준가 $1.660의 −5%) · 체결 가능성 약 55% · 손익분기 $1.596\n숏 지지구간 $1.600–$1.660 · 손절 $1.500 · 1차목표 $1.900\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.66,
-  "level": 1,
-  "score": 16.2,
-  "prob": 40.04959264259148,
-  "cp": 19.127639922092513,
-  "rl": 1.9000000000000008,
-  "stop": 1.5000000000000004,
-  "zone": [
-   1.6000000000000005,
-   1.659999966621399
-  ],
-  "bp": 1.577,
-  "tgt": 1.9000000000000008,
-  "stp": 1.5000000000000004,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230801002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230801002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.10238554216867435,
-  "graded_bars": 1
- },
- {
-  "id": "ACCO-1793367989",
-  "ts_kst": "2026-10-30 22:46",
-  "ts_utc": "2026-10-30T13:46:29+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "ACCO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.4% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ACCO 장중 급등 포착",
-  "body": "$5.250 (+20.4%) · 정규장 · 레벨 2 · 점수 26\n공매도 물량 대부분 손해 중, $5.46 넘으면 급등 가능성 ↑ · 1년 최고가 돌파\n• 전일 대비 +20.4% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.987 지정가(기준가 $5.250의 −5%) · 체결 가능성 약 20% · 손익분기 $5.048\n숏 지지구간 $3.800–$4.115 · 손절 $3.750 · 1차목표 $5.455\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.25,
-  "level": 2,
-  "score": 25.8,
-  "prob": 53.44827586206896,
-  "cp": 76.39649544847278,
-  "rl": 5.455100059509277,
-  "stop": 3.7500000000000004,
-  "zone": [
-   3.8000000000000003,
-   4.115
-  ],
-  "bp": 4.9875,
-  "tgt": 5.455100059509277,
-  "stp": 3.7500000000000004,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19991109001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19991109001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.014000003633044994,
-  "graded_bars": 2
- },
- {
   "id": "MASK-1793368128",
   "ts_kst": "2026-10-30 22:48",
   "ts_utc": "2026-10-30T13:48:48+00:00",
@@ -85546,6 +85462,87 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210325011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210325011",
+  "grade": "open"
+ },
+ {
+  "id": "TCRT-1796317938",
+  "ts_kst": "2026-12-04 02:12",
+  "ts_utc": "2026-12-03T17:12:18+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "TCRT",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.9% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ TCRT 장중 급등 포착",
+  "body": "$2.330 (+15.9%) · 정규장 · 레벨 1 · 점수 14\n$2.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 421만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +15.9% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $2.213 지정가(기준가 $2.330의 −5%) · 체결 가능성 약 44% · 손익분기 $2.240\n숏 지지구간 $2.250–$2.330 · 손절 $2.000 · 1차목표 $2.500\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.33,
+  "level": 1,
+  "score": 14.1,
+  "prob": 45.01661129568107,
+  "cp": 20.311695122856182,
+  "rl": 2.5,
+  "stop": 2.0,
+  "zone": [
+   2.25,
+   2.3299999237060547
+  ],
+  "bp": 2.2135,
+  "tgt": 2.5,
+  "stp": 2.0,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "희석 위험 75/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20050824001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20050824001",
+  "grade": "open"
+ },
+ {
+  "id": "QNTM-1796317938",
+  "ts_kst": "2026-12-04 02:12",
+  "ts_utc": "2026-12-03T17:12:18+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "QNTM",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +22.9% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ QNTM 장중 급등 포착",
+  "body": "$2.120 (+22.9%) · 정규장 · 레벨 2 · 점수 35\n$2.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 830만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +22.9% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.014 지정가(기준가 $2.120의 −5%) · 체결 가능성 약 63% · 손익분기 $2.038\n숏 지지구간 $1.750–$2.000 · 손절 $1.500 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.12,
+  "level": 2,
+  "score": 34.7,
+  "prob": 52.91666666666666,
+  "cp": 30.492918133664627,
+  "rl": 2.5,
+  "stop": 1.5,
+  "zone": [
+   1.75,
+   2.0
+  ],
+  "bp": 2.014,
+  "tgt": 2.5,
+  "stp": 1.5,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200109002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200109002",
   "grade": "open"
  }
 ]
