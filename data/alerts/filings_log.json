@@ -1,43 +1,5 @@
 [
  {
-  "ticker": "RAYA",
-  "form": "6-K",
-  "acc": "0001185185-26-005672",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T12:00:36+00:00",
-  "accepted_kst": "11/30 21:00",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "On November 27, 2026, ERAYAK Power Solution Group Inc. (the “Company”) entered into certain securities purchase agreements (each, a “Securities Purchase Agreeme",
-  "url": "https://www.sec.gov/Archives/edgar/data/1825875/000118518526005672/0001185185-26-005672-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
-  "ticker": "TGHL",
-  "form": "6-K",
-  "acc": "0001493152-26-054573",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T12:00:43+00:00",
-  "accepted_kst": "11/30 21:00",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할"
-  ],
-  "strength": 0,
-  "headline": "On October 23, 2026, the board of directors (the “Board”) of The GrowHub Limited, a Cayman Islands exempted company with limited liability (the “Company”), appr",
-  "url": "https://www.sec.gov/Archives/edgar/data/2024114/000149315226054573/0001493152-26-054573-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
   "ticker": "SWVL",
   "form": "6-K",
   "acc": "0001104659-26-132612",
@@ -8726,5 +8688,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038779/0001437749-26-038779-index.htm",
   "seen_kst": "2026-12-04 04:04"
+ },
+ {
+  "ticker": "RGCO",
+  "form": "4",
+  "acc": "0001437749-26-038782",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:04:29+00:00",
+  "accepted_kst": "12/04 04:04",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038782/0001437749-26-038782-index.htm",
+  "seen_kst": "2026-12-04 04:07"
+ },
+ {
+  "ticker": "RGCO",
+  "form": "4",
+  "acc": "0001437749-26-038784",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:06:01+00:00",
+  "accepted_kst": "12/04 04:06",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038784/0001437749-26-038784-index.htm",
+  "seen_kst": "2026-12-04 04:07"
  }
 ]
