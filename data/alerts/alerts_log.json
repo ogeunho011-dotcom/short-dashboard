@@ -1,137 +1,5 @@
 [
  {
-  "id": "TDOC-1793288260",
-  "ts_kst": "2026-10-30 00:37",
-  "ts_utc": "2026-10-29T15:37:40+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "TDOC",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +27.6% · 거래량 평소의 7.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TDOC 장중 급등 포착",
-  "body": "$8.780 (+27.6%) · 정규장 · 레벨 2 · 점수 40\n공매도 물량 대부분 손해 중, $9.75 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +27.6% · 거래량 평소의 7.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $8.341 지정가(기준가 $8.780의 −5%) · 체결 가능성 약 28% · 손익분기 $8.442\n숏 지지구간 $8.000–$8.273 · 손절 $7.875 · 1차목표 $9.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 8.78,
-  "level": 2,
-  "score": 39.9,
-  "prob": 53.44827586206896,
-  "cp": 60.82480023772527,
-  "rl": 9.75,
-  "stop": 7.875,
-  "zone": [
-   8.0,
-   8.272999906539917
-  ],
-  "bp": 8.341,
-  "tgt": 9.75,
-  "stp": 7.875,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150630002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150630002",
-  "grade": "hit",
-  "grade_day": 6,
-  "grade_ret": 0.04923917995444194,
-  "graded_bars": 6
- },
- {
-  "id": "CETX-1793288410",
-  "ts_kst": "2026-10-30 00:40",
-  "ts_utc": "2026-10-29T15:40:10+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "CETX",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +20.3% · 거래량 평소의 4545.1배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 CETX 장중 급등 포착 · 상위 확률 신호",
-  "body": "$2.130 (+20.3%) · 정규장 · 레벨 3 · 점수 50\n$2.20 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 172만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +20.3% · 거래량 평소의 4545.1배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.024 지정가(기준가 $2.130의 −5%) · 체결 가능성 약 54% · 손익분기 $2.048\n숏 지지구간 $2.100–$2.130 · 손절 $2.000 · 1차목표 $2.200\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.13,
-  "level": 3,
-  "score": 50.5,
-  "prob": 53.44827586206896,
-  "cp": 59.86192239698574,
-  "rl": 2.2000000000000006,
-  "stop": 2.0000000000000004,
-  "zone": [
-   2.1000000000000005,
-   2.130000114440918
-  ],
-  "bp": 2.0235,
-  "tgt": 2.2000000000000006,
-  "stp": 2.0000000000000004,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230125004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230125004",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.24074178627623077,
-  "graded_bars": 1
- },
- {
-  "id": "PCLA-1793288555",
-  "ts_kst": "2026-10-30 00:42",
-  "ts_utc": "2026-10-29T15:42:35+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "PCLA",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +39.0% · 거래량 평소의 3148.9배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 PCLA 장중 급등 포착 · 상위 확률 신호",
-  "body": "$8.290 (+39.0%) · 정규장 · 레벨 3 · 점수 54\n$10.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 115만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +39.0% · 거래량 평소의 3148.9배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $7.875 지정가(기준가 $8.290의 −5%) · 체결 가능성 약 44% · 손익분기 $7.971\n숏 지지구간 $7.000–$8.000 · 손절 $6.000 · 1차목표 $10.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 8.29,
-  "level": 3,
-  "score": 54.5,
-  "prob": 52.91666666666666,
-  "cp": 44.8308666914801,
-  "rl": 10.0,
-  "stop": 6.0,
-  "zone": [
-   7.0,
-   8.0
-  ],
-  "bp": 7.8755,
-  "tgt": 10.0,
-  "stp": 6.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250116005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250116005",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.0826610488983634,
-  "graded_bars": 2
- },
- {
   "id": "JFIN-1793289009",
   "ts_kst": "2026-10-30 00:50",
   "ts_utc": "2026-10-29T15:50:09+00:00",
@@ -85661,5 +85529,131 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230308004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230308004",
   "grade": "n/a"
+ },
+ {
+  "id": "CCTG-1796299978",
+  "ts_kst": "2026-12-03 21:12",
+  "ts_utc": "2026-12-03T12:12:58+00:00",
+  "date_et": "2026-12-03",
+  "session": "pre",
+  "ticker": "CCTG",
+  "types": [
+   "prob",
+   "pregap"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "프리마켓 갭 +94.4%"
+  ],
+  "title": "🚀 CCTG 상위 확률 신호 · 프리마켓 갭",
+  "body": "$9.730 (+94.4%) · 프리마켓 · 레벨 4 · 점수 58\n공매도 물량 대부분 손해 중, $11.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 17만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n• 프리마켓 갭 +94.4%\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $9.244 지정가(기준가 $9.730의 −5%) · 체결 가능성 약 75% · 손익분기 $9.355\n숏 지지구간 $8.000–$9.000 · 손절 $7.000 · 1차목표 $11.000\n⚠ 역분할 2026-11-24\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 9.7303,
+  "level": 4,
+  "score": 58.1,
+  "prob": 52.91666666666666,
+  "cp": 66.34134918736194,
+  "rl": 11.0,
+  "stop": 7.0,
+  "zone": [
+   8.0,
+   9.0
+  ],
+  "bp": 9.2438,
+  "tgt": 11.0,
+  "stp": 7.0,
+  "penalties": [
+   "역분할 2026-11-24"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240118001",
+  "grade": "open"
+ },
+ {
+  "id": "LICN-1796299978",
+  "ts_kst": "2026-12-03 21:12",
+  "ts_utc": "2026-12-03T12:12:58+00:00",
+  "date_et": "2026-12-03",
+  "session": "pre",
+  "ticker": "LICN",
+  "types": [
+   "pregap"
+  ],
+  "msgs": [
+   "프리마켓 갭 +54.8%"
+  ],
+  "title": "🚀 LICN 프리마켓 갭",
+  "body": "$2.090 (+54.8%) · 프리마켓 · 레벨 3 · 점수 44\n시장에 도는 주식 16만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 버티는 중 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 프리마켓 갭 +54.8%\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $1.985 지정가(기준가 $2.090의 −5%) · 체결 가능성 약 80% · 손익분기 $2.009\n숏 지지구간 $1.463–$2.090 · 손절 $1.045 · 1차목표 $3.135\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/10)\n⚠ 역분할 2026-11-20\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.09,
+  "level": 3,
+  "score": 44.1,
+  "prob": 21.428571428571427,
+  "cp": 22.0,
+  "rl": 10.0,
+  "stop": 1.045,
+  "zone": [
+   1.4629999999999999,
+   2.09
+  ],
+  "bp": 1.9855,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/10)",
+   "역분할 2026-11-20"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230202007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230202007",
+  "grade": "n/a"
+ },
+ {
+  "id": "LAES-1796299978",
+  "ts_kst": "2026-12-03 21:12",
+  "ts_utc": "2026-12-03T12:12:58+00:00",
+  "date_et": "2026-12-03",
+  "session": "pre",
+  "ticker": "LAES",
+  "types": [
+   "prob",
+   "pregap"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "프리마켓 갭 +41.2%"
+  ],
+  "title": "🚀 LAES 상위 확률 신호 · 프리마켓 갭",
+  "body": "$4.250 (+41.2%) · 프리마켓 · 레벨 3 · 점수 41\n공매도 물량 대부분 손해 중, $4.53 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 검증 모델 상위 신호 (보정확률 53%)\n• 프리마켓 갭 +41.2%\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.038 지정가(기준가 $4.250의 −5%) · 체결 가능성 약 57% · 손익분기 $4.086\n숏 지지구간 $2.750–$3.000 · 손절 $2.500 · 1차목표 $4.530\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.2501,
+  "level": 3,
+  "score": 41.4,
+  "prob": 52.838431753831635,
+  "cp": 60.42075870198675,
+  "rl": 4.53,
+  "stop": 2.5,
+  "zone": [
+   2.75,
+   3.0
+  ],
+  "bp": 4.0376,
+  "tgt": 4.53,
+  "stp": 2.5,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230524001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230524001",
+  "grade": "open"
  }
 ]
