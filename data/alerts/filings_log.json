@@ -2,25 +2,6 @@
  {
   "ticker": "BIII",
   "form": "424B3",
-  "acc": "0001213900-26-124480",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T19:03:29+00:00",
-  "accepted_kst": "11/28 04:03",
-  "polarity": "neg",
-  "label": "증자 서류(424B3)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2087087/000121390026124480/0001213900-26-124480-index.htm",
-  "seen_kst": "2026-11-28 04:05"
- },
- {
-  "ticker": "BIII",
-  "form": "424B3",
   "acc": "0001213900-26-124486",
   "items": "",
   "filed": "2026-11-27",
@@ -8766,5 +8747,22 @@
   "headline": "false 0001069533 0001069533 2026-12-03 2026-12-03 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SE",
   "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038746/0001437749-26-038746-index.htm",
   "seen_kst": "2026-12-03 22:50"
+ },
+ {
+  "ticker": "PLAG",
+  "form": "8-K",
+  "acc": "0001213900-26-126226",
+  "items": "8.01,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T13:51:51+00:00",
+  "accepted_kst": "12/03 22:51",
+  "polarity": "neutral",
+  "label": "기타 중요 사항",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Planet Green Holdings Corp. to Present on the Emerging Growth Conference on December 10, 2026 Planet Green invites individual and institutional investors as wel",
+  "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026126226/0001213900-26-126226-index.htm",
+  "seen_kst": "2026-12-03 22:53"
  }
 ]
