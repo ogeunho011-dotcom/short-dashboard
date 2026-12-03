@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ITRG",
-  "form": "6-K",
-  "acc": "0001062993-26-006301",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T16:13:58+00:00",
-  "accepted_kst": "11/28 01:13",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "1050 - 400 Burrard Street Vancouver, British Columbia, Canada V6C 3A6 Email: ir@integraresources.com FOR IMMEDIATE RELEASE TSXV: ITR; NYSE American: ITRG Novemb",
-  "url": "https://www.sec.gov/Archives/edgar/data/1722387/000106299326006301/0001062993-26-006301-index.htm",
-  "seen_kst": "2026-11-28 03:08"
- },
- {
   "ticker": "MEDS",
   "form": "8-K",
   "acc": "0001493152-26-054450",
@@ -8769,5 +8752,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/797542/000149315226054994/0001493152-26-054994-index.htm",
   "seen_kst": "2026-12-03 22:10"
+ },
+ {
+  "ticker": "NUR",
+  "form": "6-K",
+  "acc": "0001493152-26-055160",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T13:13:23+00:00",
+  "accepted_kst": "12/03 22:13",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "For immediate release Powering Rural Connectivity: NuRAN Integrates Renewable Energy and Next-Generation Backhaul Into Africa’s Telecom Infrastructure Ahead of",
+  "url": "https://www.sec.gov/Archives/edgar/data/1680637/000149315226055160/0001493152-26-055160-index.htm",
+  "seen_kst": "2026-12-03 22:15"
  }
 ]
