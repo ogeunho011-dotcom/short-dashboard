@@ -1,47 +1,5 @@
 [
  {
-  "id": "JFIN-1793289009",
-  "ts_kst": "2026-10-30 00:50",
-  "ts_utc": "2026-10-29T15:50:09+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "JFIN",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +32.8% · 거래량 평소의 618.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ JFIN 장중 급등 포착",
-  "body": "$1.660 (+32.8%) · 정규장 · 레벨 2 · 점수 26\n공매도 물량 대부분 손해 중, $1.70 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,678만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +32.8% · 거래량 평소의 618.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.577 지정가(기준가 $1.660의 −5%) · 체결 가능성 약 56% · 손익분기 $1.596\n숏 지지구간 $1.400–$1.500 · 손절 $1.300 · 1차목표 $1.700\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.6601,
-  "level": 2,
-  "score": 26.4,
-  "prob": 53.23044029800411,
-  "cp": 56.5417886804763,
-  "rl": 1.7000000000000006,
-  "stop": 1.3000000000000003,
-  "zone": [
-   1.4000000000000004,
-   1.5000000000000004
-  ],
-  "bp": 1.5771,
-  "tgt": 1.7000000000000006,
-  "stp": 1.3000000000000003,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190509001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190509001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.04215976521055587,
-  "graded_bars": 2
- },
- {
   "id": "CRMT-1793289009",
   "ts_kst": "2026-10-30 00:50",
   "ts_utc": "2026-10-29T15:50:09+00:00",
@@ -85655,5 +85613,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230524001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230524001",
   "grade": "open"
+ },
+ {
+  "id": "BBNX-fil-0001171843-26-007873",
+  "ts_kst": "2026-12-03 21:35",
+  "ts_utc": "2026-12-03T12:35:43+00:00",
+  "date_et": "2026-12-03",
+  "session": "filing",
+  "ticker": "BBNX",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "8-K FDA 승인·허가"
+  ],
+  "title": "📢 BBNX 호재 공시",
+  "body": "8-K · FDA 승인·허가 (12/03 21:32 KST)\nItem 8.01. Other Events. On December 3, 2026, Beta Bionics, Inc. (the “Company”) issued a press release announcing U.S. Food and Drug Admini\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250130002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250130002",
+  "grade": "n/a",
+  "filing": {
+   "form": "8-K",
+   "acc": "0001171843-26-007873",
+   "items": "8.01,9.01",
+   "label": "FDA 승인·허가",
+   "cats": [
+    "FDA 승인·허가"
+   ],
+   "strength": 5,
+   "headline": "Item 8.01. Other Events. On December 3, 2026, Beta Bionics, Inc. (the “Company”) issued a press release announcing U.S. Food and Drug Administration (“FDA”) Cle",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674632/000117184326007873/0001171843-26-007873-index.htm",
+   "accepted_kst": "12/03 21:32",
+   "polarity": "pos"
+  }
  }
 ]
