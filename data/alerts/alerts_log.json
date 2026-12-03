@@ -1,52 +1,5 @@
 [
  {
-  "id": "BURU-1793306895",
-  "ts_kst": "2026-10-30 05:48",
-  "ts_utc": "2026-10-29T20:48:15+00:00",
-  "date_et": "2026-10-29",
-  "session": "post",
-  "ticker": "BURU",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 48%)"
-  ],
-  "title": "🚀 BURU 상위 확률 신호",
-  "body": "$0.403 (+134.3%) · 애프터마켓 · 레벨 3 · 점수 51\n공매도 물량 대부분 손해 중, $0.500 넘으면 급등 가능성 ↑ · 시장에 도는 주식 926만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.383 지정가(기준가 $0.403의 −5%) · 체결 가능성 약 83% · 손익분기 $0.387\n숏 지지구간 $0.282–$0.403 · 손절 $0.202 · 1차목표 $0.500\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/23)\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-09-02\n⚠ 희석 위험 70/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.403,
-  "level": 3,
-  "score": 50.7,
-  "prob": 47.808764940239065,
-  "cp": 47.89729445851185,
-  "rl": 0.5,
-  "stop": 0.2015,
-  "zone": [
-   0.2821,
-   0.403
-  ],
-  "bp": 0.3829,
-  "tgt": 0.5,
-  "stp": 0.2015,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/23)",
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-09-02",
-   "희석 위험 70/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FAMX0240802001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FAMX0240802001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.04859056332448564,
-  "graded_bars": 2
- },
- {
   "id": "GDYN-fil-0001743725-26-000029",
   "ts_kst": "2026-10-30 05:48",
   "ts_utc": "2026-10-29T20:48:18+00:00",
@@ -82671,7 +82624,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210126005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210126005",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "BYAH-1796247023",
@@ -85612,6 +85568,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210419007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210419007",
+  "grade": "open"
+ },
+ {
+  "id": "LBGJ-1796311990",
+  "ts_kst": "2026-12-04 00:33",
+  "ts_utc": "2026-12-03T15:33:10+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "LBGJ",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 LBGJ 상위 확률 신호",
+  "body": "$2.180 (+21.1%) · 정규장 · 레벨 4 · 점수 61\n$2.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.071 지정가(기준가 $2.180의 −5%) · 체결 가능성 약 59% · 손익분기 $2.096\n숏 지지구간 $1.500–$2.000 · 손절 $1.250 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.18,
+  "level": 4,
+  "score": 60.6,
+  "prob": 52.91666666666666,
+  "cp": 34.7165862049976,
+  "rl": 2.5,
+  "stop": 1.25,
+  "zone": [
+   1.5,
+   2.0
+  ],
+  "bp": 2.071,
+  "tgt": 2.5,
+  "stp": 1.25,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241023006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241023006",
   "grade": "open"
  }
 ]
