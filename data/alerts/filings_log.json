@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "GALT",
-  "form": "4",
-  "acc": "0001493152-26-054288",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T22:12:05+00:00",
-  "accepted_kst": "11/26 07:12",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1133416/000149315226054288/0001493152-26-054288-index.htm",
-  "seen_kst": "2026-11-26 07:14"
- },
- {
   "ticker": "VBIO",
   "form": "8-K",
   "acc": "0001683168-26-009146",
@@ -8766,5 +8749,22 @@
   "headline": "Mateen Justin",
   "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm",
   "seen_kst": "2026-12-03 20:33"
+ },
+ {
+  "ticker": "OWLS",
+  "form": "4",
+  "acc": "0002109337-26-000023",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T11:33:30+00:00",
+  "accepted_kst": "12/03 20:33",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $21,420 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "WANG CHUN KAI",
+  "url": "https://www.sec.gov/Archives/edgar/data/2025416/000210933726000023/0002109337-26-000023-index.htm",
+  "seen_kst": "2026-12-03 20:35"
  }
 ]
