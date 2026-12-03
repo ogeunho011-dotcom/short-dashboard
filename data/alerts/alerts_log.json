@@ -1,49 +1,5 @@
 [
  {
-  "id": "XCH-1793291403",
-  "ts_kst": "2026-10-30 01:30",
-  "ts_utc": "2026-10-29T16:30:03+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "XCH",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 37k (당일 평균 7.1배)"
-  ],
-  "title": "🚀 XCH 거래량 급증",
-  "body": "$3.250 (+33.2%) · 정규장 · 레벨 3 · 점수 42\n시장에 도는 주식 129만 주뿐이라 쉽게 크게 움직임 · $3 다시 회복\n• 5분 거래량 37k (당일 평균 7.1배)\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $3.087 지정가(기준가 $3.250의 −5%) · 체결 가능성 약 78% · 손익분기 $3.125\n숏 지지구간 $2.275–$2.275 · 손절 $1.625 · 1차목표 $6.000\n⚠ 역분할 2026-08-21\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.25,
-  "level": 3,
-  "score": 42.1,
-  "prob": 21.338772274848413,
-  "cp": 30.749675489932976,
-  "rl": 6.0,
-  "stop": 1.625,
-  "zone": [
-   2.275,
-   2.275
-  ],
-  "bp": 3.0875,
-  "tgt": 6.0,
-  "stp": 1.625,
-  "penalties": [
-   "역분할 2026-08-21"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240910009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240910009",
-  "grade": "hit",
-  "grade_day": 4,
-  "grade_ret": 0.5762153825026293,
-  "graded_bars": 10
- },
- {
   "id": "DAIC-1793291557",
   "ts_kst": "2026-10-30 01:32",
   "ts_utc": "2026-10-29T16:32:37+00:00",
@@ -85642,6 +85598,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230524001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230524001",
+  "grade": "open"
+ },
+ {
+  "id": "INEO-1796307776",
+  "ts_kst": "2026-12-03 23:22",
+  "ts_utc": "2026-12-03T14:22:56+00:00",
+  "date_et": "2026-12-03",
+  "session": "pre",
+  "ticker": "INEO",
+  "types": [
+   "prob",
+   "pregap"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 50%)",
+   "프리마켓 갭 +23.2%"
+  ],
+  "title": "🚀 INEO 상위 확률 신호 · 프리마켓 갭",
+  "body": "$3.030 (+23.2%) · 프리마켓 · 레벨 3 · 점수 45\n공매도 물량 대부분 손해 중, $3.10 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,653만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 50%)\n• 프리마켓 갭 +23.2%\n10일 내 셋업 성공 확률(보정): 50%\n추천 매수가 $2.765 지정가(60일선, 기준가 대비 -8.7%) · 체결 가능성 약 52% · 손익분기 $2.799\n숏 지지구간 $2.600–$2.751 · 손절 $2.500 · 1차목표 $3.100\n⚠ 역분할 2026-11-27\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.03,
+  "level": 3,
+  "score": 44.6,
+  "prob": 50.26016225929442,
+  "cp": 66.20683493687244,
+  "rl": 3.100000000000001,
+  "stop": 2.5000000000000004,
+  "zone": [
+   2.6000000000000005,
+   2.7505
+  ],
+  "bp": 2.7655,
+  "tgt": 3.100000000000001,
+  "stp": 2.5000000000000004,
+  "penalties": [
+   "역분할 2026-11-27"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241023007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241023007",
   "grade": "open"
  }
 ]
