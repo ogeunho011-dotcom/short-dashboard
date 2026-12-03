@@ -1,47 +1,5 @@
 [
  {
-  "id": "GITS-1793374908",
-  "ts_kst": "2026-10-31 00:41",
-  "ts_utc": "2026-10-30T15:41:48+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "GITS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.7% · 거래량 평소의 10.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ GITS 장중 급등 포착",
-  "body": "$1.685 (+18.7%) · 정규장 · 레벨 1 · 점수 23\n$1.90 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 420만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +18.7% · 거래량 평소의 10.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.601 지정가(기준가 $1.685의 −5%) · 체결 가능성 약 58% · 손익분기 $1.620\n숏 지지구간 $1.500–$1.600 · 손절 $1.400 · 1차목표 $1.900\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.685,
-  "level": 1,
-  "score": 22.8,
-  "prob": 38.456237077877326,
-  "cp": 20.936267204152088,
-  "rl": 1.9000000000000008,
-  "stop": 1.4000000000000004,
-  "zone": [
-   1.5000000000000004,
-   1.6000000000000005
-  ],
-  "bp": 1.6007,
-  "tgt": 1.9000000000000008,
-  "stp": 1.4000000000000004,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230801002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230801002",
-  "grade": "miss",
-  "grade_day": 7,
-  "grade_ret": -0.17513946587537077,
-  "graded_bars": 7
- },
- {
   "id": "ONEG-1793375043",
   "ts_kst": "2026-10-31 00:44",
   "ts_utc": "2026-10-30T15:44:03+00:00",
@@ -85501,6 +85459,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250904003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250904003",
+  "grade": "open"
+ },
+ {
+  "id": "TCRT-1796328742",
+  "ts_kst": "2026-12-04 05:12",
+  "ts_utc": "2026-12-03T20:12:22+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "TCRT",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +21.6% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ TCRT 장중 급등 포착",
+  "body": "$2.445 (+21.6%) · 정규장 · 레벨 1 · 점수 20\n$2.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 421만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +21.6% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $2.323 지정가(기준가 $2.445의 −5%) · 체결 가능성 약 46% · 손익분기 $2.351\n숏 지지구간 $2.250–$2.445 · 손절 $2.000 · 1차목표 $2.500\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.445,
+  "level": 1,
+  "score": 19.7,
+  "prob": 47.808764940239065,
+  "cp": 25.267837670771602,
+  "rl": 2.5,
+  "stop": 2.0,
+  "zone": [
+   2.25,
+   2.444999933242798
+  ],
+  "bp": 2.3227,
+  "tgt": 2.5,
+  "stp": 2.0,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "희석 위험 75/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20050824001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20050824001",
   "grade": "open"
  }
 ]
