@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "CNXU",
-  "form": "424B3",
-  "acc": "0001062993-26-006307",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:15:37+00:00",
-  "accepted_kst": "11/28 06:15",
-  "polarity": "neg",
-  "label": "증자 서류(424B3)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2066836/000106299326006307/0001062993-26-006307-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "AHMA",
   "form": "6-K",
   "acc": "0001213900-26-124577",
@@ -8745,5 +8726,25 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/788329/000104216726000070/0001042167-26-000070-index.htm",
   "seen_kst": "2026-12-04 01:20"
+ },
+ {
+  "ticker": "ABTS",
+  "form": "6-K",
+  "acc": "0001493152-26-055191",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T16:35:17+00:00",
+  "accepted_kst": "12/04 01:35",
+  "polarity": "neg",
+  "label": "역분할",
+  "cats": [],
+  "negs": [
+   "역분할",
+   "상장 유지 기준 미달·상폐 위험"
+  ],
+  "strength": 0,
+  "headline": "Abits Group Announces Share Consolidation Company takes proactive step to address Nasdaq’s $1 minimum bid price requirement DUFF, TN / ACCESS Newswire / Decembe",
+  "url": "https://www.sec.gov/Archives/edgar/data/1864055/000149315226055191/0001493152-26-055191-index.htm",
+  "seen_kst": "2026-12-04 01:37"
  }
 ]

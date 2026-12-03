@@ -1,49 +1,5 @@
 [
  {
-  "id": "CETX-1793367102",
-  "ts_kst": "2026-10-30 22:31",
-  "ts_utc": "2026-10-30T13:31:42+00:00",
-  "date_et": "2026-10-30",
-  "session": "pre",
-  "ticker": "CETX",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 48%)"
-  ],
-  "title": "🚀 CETX 상위 확률 신호",
-  "body": "$1.770 (+1.1%) · 프리마켓 · 레벨 3 · 점수 41\n$1.90 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 172만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.681 지정가(기준가 $1.770의 −5%) · 체결 가능성 약 63% · 손익분기 $1.702\n숏 지지구간 $1.600–$1.700 · 손절 $1.500 · 1차목표 $1.900\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.77,
-  "level": 3,
-  "score": 40.9,
-  "prob": 47.808764940239065,
-  "cp": 54.59463478937461,
-  "rl": 1.9000000000000004,
-  "stop": 1.5,
-  "zone": [
-   1.6,
-   1.7000000000000002
-  ],
-  "bp": 1.6815,
-  "tgt": 1.9000000000000004,
-  "stp": 1.5,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230125004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230125004",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.29978531073446324,
-  "graded_bars": 1
- },
- {
   "id": "SLGB-1793367243",
   "ts_kst": "2026-10-30 22:34",
   "ts_utc": "2026-10-30T13:34:03+00:00",
@@ -85560,5 +85516,47 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "INLF-1796315839",
+  "ts_kst": "2026-12-04 01:37",
+  "ts_utc": "2026-12-03T16:37:19+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "INLF",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +26.9% · 거래량 평소의 5.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ INLF 장중 급등 포착",
+  "body": "$2.120 (+26.9%) · 정규장 · 레벨 3 · 점수 51\n시장에 도는 주식 640만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 4배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +26.9% · 거래량 평소의 5.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $2.149 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 +1.4%) · 체결 가능성 약 85% · 손익분기 $2.175\n숏 지지구간 $1.484–$2.120 · 손절 $1.060 · 1차목표 $3.180\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/19)\n⚠ 역분할 2026-11-27\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.12,
+  "level": 3,
+  "score": 50.8,
+  "prob": 45.01661129568107,
+  "cp": 22.0,
+  "rl": 20.0,
+  "stop": 1.059999942779541,
+  "zone": [
+   1.4839999198913574,
+   2.119999885559082
+  ],
+  "bp": 2.1489,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/19)",
+   "역분할 2026-11-27"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250102004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250102004",
+  "grade": "n/a"
  }
 ]
