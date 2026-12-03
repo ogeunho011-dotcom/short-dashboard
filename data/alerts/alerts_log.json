@@ -1,93 +1,5 @@
 [
  {
-  "id": "SPOK-1793297703",
-  "ts_kst": "2026-10-30 03:15",
-  "ts_utc": "2026-10-29T18:15:03+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "SPOK",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.2% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SPOK 장중 급등 포착",
-  "body": "$11.725 (+15.2%) · 정규장 · 레벨 2 · 점수 32\n공매도 물량 대부분 손해 중 · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 전일 대비 +15.2% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $11.139 지정가(기준가 $11.725의 −5%) · 체결 가능성 약 13% · 손익분기 $11.273\n숏 지지구간 $10.100–$10.625 · 손절 $10.050\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 11.725,
-  "level": 2,
-  "score": 31.9,
-  "prob": 53.44827586206896,
-  "cp": 70.27089273578862,
-  "rl": 11.725000381469727,
-  "stop": 10.049999999999999,
-  "zone": [
-   10.1,
-   10.624999999999998
-  ],
-  "bp": 11.1388,
-  "tgt": 13.483750438690185,
-  "stp": 10.049999999999999,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140710001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140710001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.011543723035214554,
-  "graded_bars": 10
- },
- {
-  "id": "CLMB-1793297857",
-  "ts_kst": "2026-10-30 03:17",
-  "ts_utc": "2026-10-29T18:17:37+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "CLMB",
-  "types": [
-   "spike",
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "전일 대비 +24.7% · 거래량 평소의 4.3배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 77/100"
-  ],
-  "title": "🚀 CLMB 장중 급등 포착 · 상위 확률 신호 · 커버 압력",
-  "body": "$41.315 (+24.7%) · 정규장 · 레벨 3 · 점수 45\n공매도 물량 대부분 손해 중, $42.15 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,866만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +24.7% · 거래량 평소의 4.3배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 77/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $39.249 지정가(기준가 $41.315의 −5%) · 체결 가능성 약 22% · 손익분기 $39.723\n숏 지지구간 $39.000–$40.000 · 손절 $38.500 · 1차목표 $42.150\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 41.315,
-  "level": 3,
-  "score": 44.9,
-  "prob": 53.44827586206896,
-  "cp": 77.19279534157772,
-  "rl": 42.150001525878906,
-  "stop": 38.5,
-  "zone": [
-   39.0,
-   40.0
-  ],
-  "bp": 39.2492,
-  "tgt": 42.150001525878906,
-  "stp": 38.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20221031003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20221031003",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.0041053071024919115,
-  "graded_bars": 2
- },
- {
   "id": "CLGN-1793297857",
   "ts_kst": "2026-10-30 03:17",
   "ts_utc": "2026-10-29T18:17:37+00:00",
@@ -85640,6 +85552,84 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "HMR-1796308679",
+  "ts_kst": "2026-12-03 23:37",
+  "ts_utc": "2026-12-03T14:37:59+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "HMR",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +16.7% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ HMR 장중 급등 포착",
+  "body": "$1.890 (+16.7%) · 정규장 · 레벨 1 · 점수 14\n공매도 물량 대부분 손해 중, $2.00 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +16.7% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $1.795 지정가(기준가 $1.890의 −5%) · 체결 가능성 약 62% · 손익분기 $1.817\n숏 지지구간 $1.550–$1.669 · 손절 $1.500 · 1차목표 $2.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.89,
+  "level": 1,
+  "score": 13.7,
+  "prob": 41.15942028985507,
+  "cp": 56.61265146398419,
+  "rl": 2.000000000000001,
+  "stop": 1.5000000000000007,
+  "zone": [
+   1.5500000000000007,
+   1.6689999949932104
+  ],
+  "bp": 1.7955,
+  "tgt": 2.000000000000001,
+  "stp": 1.5000000000000007,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221229002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221229002",
+  "grade": "open"
+ },
+ {
+  "id": "SILC-1796308679",
+  "ts_kst": "2026-12-03 23:37",
+  "ts_utc": "2026-12-03T14:37:59+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "SILC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.3% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SILC 장중 급등 포착",
+  "body": "$38.045 (+15.3%) · 정규장 · 레벨 1 · 점수 14\n$46.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 571만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +15.3% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $38.000–$38.045 · 손절 $36.000 · 1차목표 $46.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 38.045,
+  "level": 1,
+  "score": 13.6,
+  "prob": 38.456237077877326,
+  "cp": 25.128570350062244,
+  "rl": 46.0,
+  "stop": 36.0,
+  "zone": [
+   38.0,
+   38.04499816894531
+  ],
+  "bp": null,
+  "tgt": 46.0,
+  "stp": 36.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19940228001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19940228001",
   "grade": "open"
  }
 ]
