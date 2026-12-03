@@ -1,47 +1,5 @@
 [
  {
-  "id": "NCPL-1793368128",
-  "ts_kst": "2026-10-30 22:48",
-  "ts_utc": "2026-10-30T13:48:48+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "NCPL",
-  "types": [
-   "cover"
-  ],
-  "msgs": [
-   "커버 압력 74/100"
-  ],
-  "title": "🚀 NCPL 커버 압력",
-  "body": "$2.265 (+27.2%) · 정규장 · 레벨 3 · 점수 47\n공매도 물량 대부분 손해 중, $2.40 넘으면 급등 가능성 ↑ · 시장에 도는 주식 785만 주뿐이라 쉽게 크게 움직임\n• 커버 압력 74/100\n10일 내 셋업 성공 확률(보정): 46%\n추천 매수가 $2.152 지정가(기준가 $2.265의 −5%) · 체결 가능성 약 81% · 손익분기 $2.178\n숏 지지구간 $1.900–$2.028 · 손절 $1.800 · 1차목표 $2.400\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.265,
-  "level": 3,
-  "score": 46.9,
-  "prob": 46.318377865205825,
-  "cp": 74.01495188158823,
-  "rl": 2.400000000000001,
-  "stop": 1.8000000000000005,
-  "zone": [
-   1.9000000000000006,
-   2.0277500367164616
-  ],
-  "bp": 2.1518,
-  "tgt": 2.400000000000001,
-  "stp": 1.8000000000000005,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220713002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220713002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.27752318933415365,
-  "graded_bars": 1
- },
- {
   "id": "MF-1793368128",
   "ts_kst": "2026-10-30 22:48",
   "ts_utc": "2026-10-30T13:48:48+00:00",
@@ -85537,6 +85495,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210726004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210726004",
+  "grade": "open"
+ },
+ {
+  "id": "QCLS-1796318690",
+  "ts_kst": "2026-12-04 02:24",
+  "ts_utc": "2026-12-03T17:24:50+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "QCLS",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +38.9% · 거래량 평소의 282.4배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 QCLS 장중 급등 포착 · 상위 확률 신호",
+  "body": "$0.398 (+38.9%) · 정규장 · 레벨 3 · 점수 53\n$0.500 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 862만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +38.9% · 거래량 평소의 282.4배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.378 지정가(기준가 $0.398의 −5%) · 체결 가능성 약 71% · 손익분기 $0.383\n숏 지지구간 $0.250–$0.398 · 손절 $0.199 · 1차목표 $0.500\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.398,
+  "level": 3,
+  "score": 53.1,
+  "prob": 53.03776288397153,
+  "cp": 27.20128197089688,
+  "rl": 0.5,
+  "stop": 0.19900000095367432,
+  "zone": [
+   0.25,
+   0.39800000190734863
+  ],
+  "bp": 0.3781,
+  "tgt": 0.5,
+  "stp": 0.19900000095367432,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210419007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210419007",
   "grade": "open"
  }
 ]
