@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "SPWR",
-  "form": "8-K",
-  "acc": "0001213900-26-124574",
-  "items": "3.01,7.01,9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:15:13+00:00",
-  "accepted_kst": "11/28 06:15",
-  "polarity": "neg",
-  "label": "상장 유지 기준 미달·상폐 위험",
-  "cats": [],
-  "negs": [
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed Filing of Quarterly Report on Form 10-Q for Third Quarter 2026 OREM, Utah (November 27, 20",
-  "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/0001213900-26-124574-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "EU",
   "form": "8-K",
   "acc": "0001193125-26-480288",
@@ -8749,5 +8730,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/916789/000091678926000162/0000916789-26-000162-index.htm",
   "seen_kst": "2026-12-04 00:46"
+ },
+ {
+  "ticker": "HELE",
+  "form": "4",
+  "acc": "0000916789-26-000164",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T15:47:16+00:00",
+  "accepted_kst": "12/04 00:47",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/916789/000091678926000164/0000916789-26-000164-index.htm",
+  "seen_kst": "2026-12-04 00:49"
  }
 ]
