@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BRBI",
-  "form": "6-K",
-  "acc": "0001213900-26-124387",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T16:12:07+00:00",
-  "accepted_kst": "11/28 01:12",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "BRBI BR PARTNERS S.A. Publicly Held Company with Authorized Share Capital CNPJ/MF nº 10.739.356/0001-03 | NIRE 35.300.366.727 Notice to the Market BRBI BR PARTN",
-  "url": "https://www.sec.gov/Archives/edgar/data/2058601/000121390026124387/0001213900-26-124387-index.htm",
-  "seen_kst": "2026-11-28 03:08"
- },
- {
   "ticker": "ITRG",
   "form": "6-K",
   "acc": "0001062993-26-006301",
@@ -8769,5 +8752,22 @@
   "headline": "IMC Rare Earths Delivers Landmark Resource Upgrade at Itarantim: First Indicated Resource and 76% Growth to 1.93 Billion Tonnes ● First indicated resource of 12",
   "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226055156/0001493152-26-055156-index.htm",
   "seen_kst": "2026-12-03 22:08"
+ },
+ {
+  "ticker": "QXL",
+  "form": "ARS",
+  "acc": "0001493152-26-054994",
+  "items": "",
+  "filed": "2026-12-02",
+  "accepted": "2026-12-02T21:05:24+00:00",
+  "accepted_kst": "12/03 06:05",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/797542/000149315226054994/0001493152-26-054994-index.htm",
+  "seen_kst": "2026-12-03 22:10"
  }
 ]
