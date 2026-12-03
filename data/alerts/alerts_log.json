@@ -1,47 +1,5 @@
 [
  {
-  "id": "CRMT-1793289009",
-  "ts_kst": "2026-10-30 00:50",
-  "ts_utc": "2026-10-29T15:50:09+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "CRMT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +32.1% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CRMT 장중 급등 포착",
-  "body": "$1.150 (+32.1%) · 정규장 · 레벨 2 · 점수 39\n$1.25 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 834만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +32.1% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.061 지정가(20일선, 기준가 대비 -7.7%) · 체결 가능성 약 70% · 손익분기 $1.074\n숏 지지구간 $0.805–$0.805 · 손절 $0.575 · 1차목표 $1.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.1495,
-  "level": 2,
-  "score": 38.9,
-  "prob": 53.42910260742021,
-  "cp": 47.94329340692311,
-  "rl": 1.25,
-  "stop": 0.5747500061988831,
-  "zone": [
-   0.8046500086784363,
-   0.8046500086784363
-  ],
-  "bp": 1.0615,
-  "tgt": 1.25,
-  "stp": 0.5747500061988831,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19931109001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19931109001",
-  "grade": "hit",
-  "grade_day": 7,
-  "grade_ret": 0.037714658547194475,
-  "graded_bars": 7
- },
- {
   "id": "PARA-1793289009",
   "ts_kst": "2026-10-30 00:50",
   "ts_utc": "2026-10-29T15:50:09+00:00",
@@ -85656,5 +85614,44 @@
    "accepted_kst": "12/03 21:32",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "QXL-1796302979",
+  "ts_kst": "2026-12-03 22:02",
+  "ts_utc": "2026-12-03T13:02:59+00:00",
+  "date_et": "2026-12-03",
+  "session": "pre",
+  "ticker": "QXL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "5분 +32.9% 급변 · 전일 대비 +103.3% — 추격 매수 주의"
+  ],
+  "title": "⚡ QXL 장중 급등 포착",
+  "body": "$4.067 (+103.3%) · 프리마켓 · 레벨 1 · 점수 22\n$4.75 넘으면 공매도 되사기 압박 ↑ · 한 달 고점 돌파\n• 5분 +32.9% 급변 · 전일 대비 +103.3% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $3.837 지정가(60일선, 기준가 대비 -5.7%) · 체결 가능성 약 70% · 손익분기 $3.883\n숏 지지구간 $4.000–$4.067 · 손절 $3.750 · 1차목표 $4.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.0667,
+  "level": 1,
+  "score": 21.5,
+  "prob": 45.01661129568107,
+  "cp": 30.06079638752092,
+  "rl": 4.75,
+  "stop": 3.75,
+  "zone": [
+   4.0,
+   4.0667
+  ],
+  "bp": 3.8368,
+  "tgt": 4.75,
+  "stp": 3.75,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250605004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250605004",
+  "grade": "open"
  }
 ]
