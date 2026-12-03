@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BOW",
-  "form": "POS AM",
-  "acc": "0001140361-26-046060",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T20:20:08+00:00",
-  "accepted_kst": "12/01 05:20",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2002473/000114036126046060/0001140361-26-046060-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
   "ticker": "XCUR",
   "form": "8-K",
   "acc": "0001193125-26-481733",
@@ -8716,5 +8699,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1794546/000195917326008561/0001959173-26-008561-index.htm",
   "seen_kst": "2026-12-04 05:17"
+ },
+ {
+  "ticker": "MNPR",
+  "form": "4",
+  "acc": "0001437749-26-038796",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T20:20:13+00:00",
+  "accepted_kst": "12/04 05:20",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926038796/0001437749-26-038796-index.htm",
+  "seen_kst": "2026-12-04 05:22"
  }
 ]
