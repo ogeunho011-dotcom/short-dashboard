@@ -1,51 +1,5 @@
 [
  {
-  "id": "CLGN-1793297857",
-  "ts_kst": "2026-10-30 03:17",
-  "ts_utc": "2026-10-29T18:17:37+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "CLGN",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +15.6% · 거래량 평소의 4.5배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 CLGN 장중 급등 포착 · 상위 확률 신호",
-  "body": "$4.565 (+15.6%) · 정규장 · 레벨 3 · 점수 42\n$5.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,280만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +15.6% · 거래량 평소의 4.5배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.337 지정가(기준가 $4.565의 −5%) · 체결 가능성 약 53% · 손익분기 $4.389\n숏 지지구간 $4.500–$4.565 · 손절 $4.000 · 1차목표 $5.000\n⚠ 역분할 2026-09-04\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.565,
-  "level": 3,
-  "score": 41.5,
-  "prob": 52.91666666666666,
-  "cp": 20.157375078869297,
-  "rl": 5.0,
-  "stop": 4.0,
-  "zone": [
-   4.5,
-   4.565000057220459
-  ],
-  "bp": 4.3368,
-  "tgt": 5.0,
-  "stp": 4.0,
-  "penalties": [
-   "역분할 2026-09-04"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180131001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180131001",
-  "grade": "miss",
-  "grade_day": 2,
-  "grade_ret": -0.1297677984665937,
-  "graded_bars": 2
- },
- {
   "id": "LHAI-1793298011",
   "ts_kst": "2026-10-30 03:20",
   "ts_utc": "2026-10-29T18:20:11+00:00",
@@ -85639,6 +85593,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19940228001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19940228001",
+  "grade": "open"
+ },
+ {
+  "id": "CISO-1796309304",
+  "ts_kst": "2026-12-03 23:48",
+  "ts_utc": "2026-12-03T14:48:24+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "CISO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.8% · 거래량 평소의 22.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CISO 장중 급등 포착",
+  "body": "$0.157 (+17.8%) · 정규장 · 레벨 2 · 점수 31\n$0.160 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 7배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +17.8% · 거래량 평소의 22.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 49%\n추천 매수가 $0.151 지정가(20일선, 기준가 대비 -4.2%) · 체결 가능성 약 76% · 손익분기 $0.153\n숏 지지구간 $0.140–$0.150 · 손절 $0.130 · 1차목표 $0.160\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.1575,
+  "level": 2,
+  "score": 31.0,
+  "prob": 49.28406816524195,
+  "cp": 40.07129971241274,
+  "rl": 0.15999999999999998,
+  "stop": 0.12999999999999998,
+  "zone": [
+   0.13999999999999999,
+   0.15
+  ],
+  "bp": 0.151,
+  "tgt": 0.15999999999999998,
+  "stp": 0.12999999999999998,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220114005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220114005",
   "grade": "open"
  }
 ]
