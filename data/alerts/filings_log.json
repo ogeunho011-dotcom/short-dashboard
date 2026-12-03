@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "SWVL",
-  "form": "6-K",
-  "acc": "0001104659-26-132612",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T12:30:11+00:00",
-  "accepted_kst": "11/30 21:30",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "Swvl Announces Q3 2026 Results; Revenue Up 34% to $8.7 Million; GCC Revenue Up 87%; Dollar-Pegged Revenue 37% of Total Revenue; Net Dollar Retention of 107% Rev",
-  "url": "https://www.sec.gov/Archives/edgar/data/1875609/000110465926132612/0001104659-26-132612-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
-  "ticker": "TARA",
-  "form": "8-K",
-  "acc": "0001213900-26-124694",
-  "items": "5.02,7.01,9.01",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T13:10:53+00:00",
-  "accepted_kst": "11/30 22:10",
-  "polarity": "neutral",
-  "label": "임원 변경 · IR 자료",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Protara Therapeutics Appoints Biopharma Industry Veteran, Barry Flannelly, Pharm.D., as CEO to Advance the Company’s Transition to Commercialization Dr. Flannel",
-  "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/0001213900-26-124694-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
   "ticker": "CHAI",
   "form": "6-K",
   "acc": "0001493152-26-054585",
@@ -8722,5 +8686,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038784/0001437749-26-038784-index.htm",
   "seen_kst": "2026-12-04 04:07"
+ },
+ {
+  "ticker": "RGCO",
+  "form": "4",
+  "acc": "0001437749-26-038786",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:07:21+00:00",
+  "accepted_kst": "12/04 04:07",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $150 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Miles Christen Brooke",
+  "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038786/0001437749-26-038786-index.htm",
+  "seen_kst": "2026-12-04 04:09"
+ },
+ {
+  "ticker": "RGCO",
+  "form": "4",
+  "acc": "0001437749-26-038788",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:08:31+00:00",
+  "accepted_kst": "12/04 04:08",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $300 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Oliver Lawrence T.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038788/0001437749-26-038788-index.htm",
+  "seen_kst": "2026-12-04 04:09"
  }
 ]
