@@ -2,23 +2,6 @@
  {
   "ticker": "PASG",
   "form": "3",
-  "acc": "0001193125-26-478766",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T23:29:22+00:00",
-  "accepted_kst": "11/26 08:29",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526478766/0001193125-26-478766-index.htm",
-  "seen_kst": "2026-11-27 03:25"
- },
- {
-  "ticker": "PASG",
-  "form": "3",
   "acc": "0001193125-26-478767",
   "items": "",
   "filed": "2026-11-25",
@@ -8769,5 +8752,24 @@
   "headline": "Item 8.01. Other Events. On December 3, 2026, Beta Bionics, Inc. (the “Company”) issued a press release announcing U.S. Food and Drug Administration (“FDA”) Cle",
   "url": "https://www.sec.gov/Archives/edgar/data/1674632/000117184326007873/0001171843-26-007873-index.htm",
   "seen_kst": "2026-12-03 21:35"
+ },
+ {
+  "ticker": "ARDX",
+  "form": "8-K",
+  "acc": "0001437402-26-000065",
+  "items": "2.05,7.01,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T12:37:19+00:00",
+  "accepted_kst": "12/03 21:37",
+  "polarity": "neg",
+  "label": "임상 실패·FDA 거절",
+  "cats": [],
+  "negs": [
+   "임상 실패·FDA 거절"
+  ],
+  "strength": 0,
+  "headline": "Item 2.05 Costs Associated with Exit or Disposal Activities. On December 1, 2026, the Board of Directors of Ardelyx, Inc. (the “Company”) approved a strategic r",
+  "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/0001437402-26-000065-index.htm",
+  "seen_kst": "2026-12-03 21:38"
  }
 ]
