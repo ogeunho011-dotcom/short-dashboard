@@ -1,47 +1,5 @@
 [
  {
-  "id": "GDYN-1793374908",
-  "ts_kst": "2026-10-31 00:41",
-  "ts_utc": "2026-10-30T15:41:48+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "GDYN",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +32.3% · 거래량 평소의 9.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ GDYN 장중 급등 포착",
-  "body": "$12.556 (+32.3%) · 정규장 · 레벨 2 · 점수 38\n공매도 물량 대부분 손해 중, $12.65 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +32.3% · 거래량 평소의 9.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $11.928 지정가(기준가 $12.556의 −5%) · 체결 가능성 약 28% · 손익분기 $12.072\n숏 지지구간 $11.000–$11.525 · 손절 $10.750 · 1차목표 $12.650\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 12.5555,
-  "level": 2,
-  "score": 38.2,
-  "prob": 53.44827586206896,
-  "cp": 67.07396317290116,
-  "rl": 12.650099754333496,
-  "stop": 10.75,
-  "zone": [
-   11.0,
-   11.525
-  ],
-  "bp": 11.9277,
-  "tgt": 12.650099754333496,
-  "stp": 10.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200306001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200306001",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.05090732992923531,
-  "graded_bars": 10
- },
- {
   "id": "GITS-1793374908",
   "ts_kst": "2026-10-31 00:41",
   "ts_utc": "2026-10-30T15:41:48+00:00",
@@ -85501,6 +85459,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250317003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250317003",
+  "grade": "open"
+ },
+ {
+  "id": "FCHL-1796328581",
+  "ts_kst": "2026-12-04 05:09",
+  "ts_utc": "2026-12-03T20:09:41+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "FCHL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "5분 +19.8% 급변 · 전일 대비 +21283.1% — 추격 매수 주의"
+  ],
+  "title": "⚡ FCHL 장중 급등 포착",
+  "body": "$1.390 (+21283.1%) · 정규장 · 레벨 3 · 점수 49\n공매도 물량 대부분 손해 중, $1.72 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,700만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +19.8% 급변 · 전일 대비 +21283.1% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.320 지정가(기준가 $1.390의 −5%) · 체결 가능성 약 72% · 손익분기 $1.336\n숏 지지구간 $0.973–$0.973 · 손절 $0.695 · 1차목표 $1.722\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/20)\n⚠ 역분할 2026-12-03\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.3899,
+  "level": 3,
+  "score": 48.6,
+  "prob": 45.01661129568107,
+  "cp": 49.01022104215042,
+  "rl": 1.7223999500274658,
+  "stop": 0.6949499845504761,
+  "zone": [
+   0.9729299783706664,
+   0.9729299783706664
+  ],
+  "bp": 1.3204,
+  "tgt": 1.7223999500274658,
+  "stp": 0.6949499845504761,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/20)",
+   "역분할 2026-12-03"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250904003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250904003",
   "grade": "open"
  }
 ]
