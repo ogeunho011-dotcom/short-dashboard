@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "CIRC",
-  "form": "8-K",
-  "acc": "0001213900-26-124626",
-  "items": "1.01,2.01,2.03,5.03,7.01,9.01",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T11:03:53+00:00",
-  "accepted_kst": "11/30 20:03",
-  "polarity": "neutral",
-  "label": "중요 계약 · 인수·매각 완료 · 2.03 · 5.03 · IR 자료",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "CIRCLE8 GROUP COMPLETES TRANSFORMATIONAL FINANCIAL RESTRUCTURING, RESOLVING APPROXIMATELY $173 MILLION IN LEGACY DEBT AND OBLIGATIONS Approximately $62 Million ",
-  "url": "https://www.sec.gov/Archives/edgar/data/1605888/000121390026124626/0001213900-26-124626-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
   "ticker": "RAYA",
   "form": "6-K",
   "acc": "0001185185-26-005672",
@@ -8726,5 +8709,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038777/0001437749-26-038777-index.htm",
   "seen_kst": "2026-12-04 04:00"
+ },
+ {
+  "ticker": "RGCO",
+  "form": "4",
+  "acc": "0001437749-26-038779",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:02:06+00:00",
+  "accepted_kst": "12/04 04:02",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038779/0001437749-26-038779-index.htm",
+  "seen_kst": "2026-12-04 04:04"
  }
 ]
