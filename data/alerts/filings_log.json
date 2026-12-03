@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "BNKK",
-  "form": "8-K",
-  "acc": "0001493152-26-054291",
-  "items": "1.01,9.01",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T22:13:19+00:00",
-  "accepted_kst": "11/26 07:13",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "Item 1.01 Entry into a Material Definitive Agreement On November 20, 2026, Bonk, Inc. (the “ Company ”) entered into a Securities Purchase Agreement (the “ Purc",
-  "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226054291/0001493152-26-054291-index.htm",
-  "seen_kst": "2026-11-26 07:14"
- },
- {
   "ticker": "UVE",
   "form": "4",
   "acc": "0001492959-26-000005",
@@ -8763,5 +8744,22 @@
   "headline": "Lands’ End Announces Third Quarter Fiscal 2026 Results",
   "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/0001193125-26-485898-index.htm",
   "seen_kst": "2026-12-03 20:50"
+ },
+ {
+  "ticker": "BBW",
+  "form": "8-K",
+  "acc": "0001437749-26-038742",
+  "items": "2.02,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T11:55:11+00:00",
+  "accepted_kst": "12/03 20:55",
+  "polarity": "neutral",
+  "label": "실적",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "and hereby incorporated by reference. * * * * * The Company reports its financial results in accordance with generally accepted accounting principles (“GAAP”).",
+  "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/0001437749-26-038742-index.htm",
+  "seen_kst": "2026-12-03 20:55"
  }
 ]
