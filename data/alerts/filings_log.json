@@ -1,42 +1,5 @@
 [
  {
-  "ticker": "LEDS",
-  "form": "10-K",
-  "acc": "0001193125-26-479479",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T15:36:26+00:00",
-  "accepted_kst": "11/28 00:36",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479479/0001193125-26-479479-index.htm",
-  "seen_kst": "2026-11-28 03:08"
- },
- {
-  "ticker": "PMI",
-  "form": "8-K",
-  "acc": "0001437749-26-038355",
-  "items": "4.01,9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T16:09:36+00:00",
-  "accepted_kst": "11/28 01:09",
-  "polarity": "neg",
-  "label": "계속기업 불확실성",
-  "cats": [],
-  "negs": [
-   "계속기업 불확실성",
-   "감사인 변경(항목 4.01)"
-  ],
-  "strength": 0,
-  "headline": "Item 4.01 - Changes in Registrant's Certifying Accountant (a) Dismissal of Previous Independent Registered Public Accounting Firm On November 21, 2026, the Audi",
-  "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926038355/0001437749-26-038355-index.htm",
-  "seen_kst": "2026-11-28 03:08"
- },
- {
   "ticker": "BRBI",
   "form": "6-K",
   "acc": "0001213900-26-124387",
@@ -8772,5 +8735,39 @@
   "headline": "EX-99.1 2 ex991clvtoverviewdec2026.htm EX-99.1 December 3, 2026 Clarivate Overview Safe Harbor Statement and Non-GAAP Financial Measures © 2026 Clarivate. All r",
   "url": "https://www.sec.gov/Archives/edgar/data/1764046/000176404626000130/0001764046-26-000130-index.htm",
   "seen_kst": "2026-12-03 22:05"
+ },
+ {
+  "ticker": "MDRR",
+  "form": "4",
+  "acc": "0001808471-26-000028",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T13:05:08+00:00",
+  "accepted_kst": "12/03 22:05",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $3,308 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Winn Charles Brent Jr.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1654595/000180847126000028/0001808471-26-000028-index.htm",
+  "seen_kst": "2026-12-03 22:08"
+ },
+ {
+  "ticker": "IMC",
+  "form": "6-K",
+  "acc": "0001493152-26-055156",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T13:05:33+00:00",
+  "accepted_kst": "12/03 22:05",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "IMC Rare Earths Delivers Landmark Resource Upgrade at Itarantim: First Indicated Resource and 76% Growth to 1.93 Billion Tonnes ● First indicated resource of 12",
+  "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226055156/0001493152-26-055156-index.htm",
+  "seen_kst": "2026-12-03 22:08"
  }
 ]
