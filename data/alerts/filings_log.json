@@ -1,23 +1,6 @@
 [
  {
   "ticker": "LEDS",
-  "form": "8-K",
-  "acc": "0001193125-26-479475",
-  "items": "2.02",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T15:30:57+00:00",
-  "accepted_kst": "11/28 00:30",
-  "polarity": "neutral",
-  "label": "실적",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "SemiLEDs Reports Fourth Quarter and Fiscal Year End 2026 Financial Results Hsinchu, Taiwan (November 27, 2026) — SemiLEDs Corporation (NASDAQ: LEDS), “SemiLEDs”",
-  "url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
-  "seen_kst": "2026-11-28 03:08"
- },
- {
-  "ticker": "LEDS",
   "form": "10-K",
   "acc": "0001193125-26-479479",
   "items": "",
@@ -8770,5 +8753,24 @@
   "headline": "IMC Rare Earths Ltd (the “Company”) is furnishing as Exhibit 96.1 to this report on Form 6-K the technical report summary titled “Initial Assessment and Technic",
   "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226055154/0001493152-26-055154-index.htm",
   "seen_kst": "2026-12-03 22:03"
+ },
+ {
+  "ticker": "CLVT",
+  "form": "8-K",
+  "acc": "0001764046-26-000130",
+  "items": "7.01,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T13:02:50+00:00",
+  "accepted_kst": "12/03 22:02",
+  "polarity": "pos",
+  "label": "자사주 매입",
+  "cats": [
+   "자사주 매입"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "EX-99.1 2 ex991clvtoverviewdec2026.htm EX-99.1 December 3, 2026 Clarivate Overview Safe Harbor Statement and Non-GAAP Financial Measures © 2026 Clarivate. All r",
+  "url": "https://www.sec.gov/Archives/edgar/data/1764046/000176404626000130/0001764046-26-000130-index.htm",
+  "seen_kst": "2026-12-03 22:05"
  }
 ]
