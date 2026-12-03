@@ -1,47 +1,5 @@
 [
  {
-  "id": "OSPN-1793374609",
-  "ts_kst": "2026-10-31 00:36",
-  "ts_utc": "2026-10-30T15:36:49+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "OSPN",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +26.0% · 거래량 평소의 9.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ OSPN 장중 급등 포착",
-  "body": "$25.385 (+26.0%) · 정규장 · 레벨 2 · 점수 34\n공매도 물량 대부분 손해 중, $27.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +26.0% · 거래량 평소의 9.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $25.000–$25.385 · 손절 $24.500 · 1차목표 $27.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 25.385,
-  "level": 2,
-  "score": 33.8,
-  "prob": 53.44827586206896,
-  "cp": 64.06352381423291,
-  "rl": 27.0,
-  "stop": 24.5,
-  "zone": [
-   25.0,
-   25.385000228881836
-  ],
-  "bp": null,
-  "tgt": 27.0,
-  "stp": 24.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180604001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180604001",
-  "grade": "miss",
-  "grade_day": 2,
-  "grade_ret": -0.04086310813472526,
-  "graded_bars": 2
- },
- {
   "id": "GDYN-1793374908",
   "ts_kst": "2026-10-31 00:41",
   "ts_utc": "2026-10-30T15:41:48+00:00",
@@ -85502,6 +85460,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "SAIQ-1796328441",
+  "ts_kst": "2026-12-04 05:07",
+  "ts_utc": "2026-12-03T20:07:21+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "SAIQ",
+  "types": [
+   "spike",
+   "rvol"
+  ],
+  "msgs": [
+   "전일 대비 +26.5% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의",
+   "5분 거래량 9k (당일 평균 5.5배)"
+  ],
+  "title": "🚀 SAIQ 장중 급등 포착 · 거래량 급증",
+  "body": "$3.580 (+26.5%) · 정규장 · 레벨 4 · 점수 58\n$4.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +26.5% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의\n• 5분 거래량 9k (당일 평균 5.5배)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $3.354 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -6.3%) · 체결 가능성 약 65% · 손익분기 $3.395\n숏 지지구간 $3.000–$3.500 · 손절 $2.750 · 1차목표 $4.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.58,
+  "level": 4,
+  "score": 58.2,
+  "prob": 47.808764940239065,
+  "cp": 16.280202100582333,
+  "rl": 4.0,
+  "stop": 2.75,
+  "zone": [
+   3.0,
+   3.5
+  ],
+  "bp": 3.3545,
+  "tgt": 4.0,
+  "stp": 2.75,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250317003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250317003",
   "grade": "open"
  }
 ]
