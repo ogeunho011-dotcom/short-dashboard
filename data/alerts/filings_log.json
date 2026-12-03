@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "CHAI",
-  "form": "6-K",
-  "acc": "0001493152-26-054585",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T13:12:07+00:00",
-  "accepted_kst": "11/30 22:12",
-  "polarity": "pos",
-  "label": "제휴·라이선스",
-  "cats": [
-   "제휴·라이선스"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Core AI Holdings Enters Joint Venture with Radiant Space to Develop Next-Generation Technologies for Orbital Data Centers Strategic partnership expands Core AI’",
-  "url": "https://www.sec.gov/Archives/edgar/data/1649009/000149315226054585/0001493152-26-054585-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
   "ticker": "OIO",
   "form": "6-K",
   "acc": "0001493152-26-054590",
@@ -8720,5 +8701,24 @@
   "headline": "Oliver Lawrence T.",
   "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038788/0001437749-26-038788-index.htm",
   "seen_kst": "2026-12-04 04:09"
+ },
+ {
+  "ticker": "BMEA",
+  "form": "8-K",
+  "acc": "0001193125-26-486680",
+  "items": "3.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:10:42+00:00",
+  "accepted_kst": "12/04 04:10",
+  "polarity": "neg",
+  "label": "상장 유지 기준 미달·상폐 위험",
+  "cats": [],
+  "negs": [
+   "상장 유지 기준 미달·상폐 위험"
+  ],
+  "strength": 0,
+  "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 2, 2026, Biomea Fusion, Inc. (the “ C",
+  "url": "https://www.sec.gov/Archives/edgar/data/1840439/000119312526486680/0001193125-26-486680-index.htm",
+  "seen_kst": "2026-12-04 04:12"
  }
 ]
