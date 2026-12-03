@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ACB",
-  "form": "SC14D9F/A",
-  "acc": "0001104659-26-132166",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T22:13:16+00:00",
-  "accepted_kst": "11/26 07:13",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1683541/000110465926132166/0001104659-26-132166-index.htm",
-  "seen_kst": "2026-11-26 07:14"
- },
- {
   "ticker": "BNKK",
   "form": "8-K",
   "acc": "0001493152-26-054291",
@@ -8763,5 +8746,22 @@
   "headline": "Canadian Solar Reports Third Quarter 2026 Results Kitchener, Ontario, December 3, 2026 – Canadian Solar Inc. (“Canadian Solar” or the “Company”) (NASDAQ: CSIQ)",
   "url": "https://www.sec.gov/Archives/edgar/data/1375877/000110465926134061/0001104659-26-134061-index.htm",
   "seen_kst": "2026-12-03 20:48"
+ },
+ {
+  "ticker": "LE",
+  "form": "8-K",
+  "acc": "0001193125-26-485898",
+  "items": "2.02,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T11:48:01+00:00",
+  "accepted_kst": "12/03 20:48",
+  "polarity": "neutral",
+  "label": "실적",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Lands’ End Announces Third Quarter Fiscal 2026 Results",
+  "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/0001193125-26-485898-index.htm",
+  "seen_kst": "2026-12-03 20:50"
  }
 ]
