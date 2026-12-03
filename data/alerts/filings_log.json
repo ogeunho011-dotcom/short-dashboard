@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "QMCO",
-  "form": "S-3ASR",
-  "acc": "0000709283-26-000012",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T19:57:09+00:00",
-  "accepted_kst": "11/28 04:57",
-  "polarity": "neg",
-  "label": "증자 서류(S-3ASR)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/709283/000070928326000012/0000709283-26-000012-index.htm",
-  "seen_kst": "2026-11-28 05:01"
- },
- {
   "ticker": "QTRX",
   "form": "4",
   "acc": "0001207928-26-000012",
@@ -8766,5 +8747,24 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526486111/0001193125-26-486111-index.htm",
   "seen_kst": "2026-12-03 23:27"
+ },
+ {
+  "ticker": "TMS",
+  "form": "424B3",
+  "acc": "0002048951-26-000060",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T14:27:05+00:00",
+  "accepted_kst": "12/03 23:27",
+  "polarity": "neg",
+  "label": "증자 서류(424B3)",
+  "cats": [],
+  "negs": [
+   "증자 서류"
+  ],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/2048951/000204895126000060/0002048951-26-000060-index.htm",
+  "seen_kst": "2026-12-03 23:30"
  }
 ]
