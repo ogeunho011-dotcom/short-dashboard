@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "GRDX",
-  "form": "8-K",
-  "acc": "0001104659-26-132481",
-  "items": "5.02,9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:05:26+00:00",
-  "accepted_kst": "11/28 06:05",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On",
-  "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926132481/0001104659-26-132481-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
-  "ticker": "PMCB",
-  "form": "8-K",
-  "acc": "0001683168-26-009159",
-  "items": "1.01,9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:05:33+00:00",
-  "accepted_kst": "11/28 06:05",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "Item 1.01 Entry into a Material Definitive Agreement. Omnibus Amendment Agreement On November 20, 2026, PharmaCyte Biotech, Inc. (the “Company”) entered into an",
-  "url": "https://www.sec.gov/Archives/edgar/data/1157075/000168316826009159/0001683168-26-009159-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "LTRN",
   "form": "8-K",
   "acc": "0001493152-26-054494",
@@ -8750,5 +8714,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/108385/000175517226000004/0001755172-26-000004-index.htm",
   "seen_kst": "2026-12-04 00:13"
+ },
+ {
+  "ticker": "WRLD",
+  "form": "4",
+  "acc": "0002108855-26-000008",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T15:12:40+00:00",
+  "accepted_kst": "12/04 00:12",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/108385/000210885526000008/0002108855-26-000008-index.htm",
+  "seen_kst": "2026-12-04 00:15"
+ },
+ {
+  "ticker": "LAES",
+  "form": "6-K",
+  "acc": "0001213900-26-126260",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T15:13:41+00:00",
+  "accepted_kst": "12/04 00:13",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "SEALSQ Celebrates Listing and Commencement of Trading on Euronext Growth Paris Dual listing on Nasdaq and Euronext Growth Paris strengthens SEALSQ’s European pr",
+  "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026126260/0001213900-26-126260-index.htm",
+  "seen_kst": "2026-12-04 00:15"
  }
 ]

@@ -1,91 +1,5 @@
 [
  {
-  "id": "AGMH-fil-0001185185-26-005064",
-  "ts_kst": "2026-10-30 05:07",
-  "ts_utc": "2026-10-29T20:07:57+00:00",
-  "date_et": "2026-10-29",
-  "session": "filing",
-  "ticker": "AGMH",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "6-K 자사주 매입"
-  ],
-  "title": "📢 AGMH 호재 공시",
-  "body": "6-K · 자사주 매입 (10/30 05:01 KST)\nOn October 28, 2026, at 9:00 a.m. Eastern Time, AGM Group Holdings Inc. (the “Company”) held a meeting of shareholders (the “Meeting”) virtu\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180418001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180418001",
-  "grade": "n/a",
-  "filing": {
-   "form": "6-K",
-   "acc": "0001185185-26-005064",
-   "items": "",
-   "label": "자사주 매입",
-   "cats": [
-    "자사주 매입"
-   ],
-   "strength": 4,
-   "headline": "On October 28, 2026, at 9:00 a.m. Eastern Time, AGM Group Holdings Inc. (the “Company”) held a meeting of shareholders (the “Meeting”) virtually via a video con",
-   "url": "https://www.sec.gov/Archives/edgar/data/1705402/000118518526005064/0001185185-26-005064-index.htm",
-   "accepted_kst": "10/30 05:01",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "FORR-fil-0001193125-26-437770",
-  "ts_kst": "2026-10-30 05:07",
-  "ts_utc": "2026-10-29T20:07:57+00:00",
-  "date_et": "2026-10-29",
-  "session": "filing",
-  "ticker": "FORR",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 자사주 매입"
-  ],
-  "title": "📢 FORR 호재 공시",
-  "body": "8-K · 자사주 매입 (10/30 05:05 KST)\nFOR IMMEDIATE RELEASE Forrester Research Reports 2026 Third-Quarter Financial Results\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19961127002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19961127002",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001193125-26-437770",
-   "items": "2.02,9.01",
-   "label": "자사주 매입",
-   "cats": [
-    "자사주 매입"
-   ],
-   "strength": 4,
-   "headline": "FOR IMMEDIATE RELEASE Forrester Research Reports 2026 Third-Quarter Financial Results",
-   "url": "https://www.sec.gov/Archives/edgar/data/1023313/000119312526437770/0001193125-26-437770-index.htm",
-   "accepted_kst": "10/30 05:05",
-   "polarity": "pos"
-  }
- },
- {
   "id": "FBIZ-fil-0001193125-26-437781",
   "ts_kst": "2026-10-30 05:07",
   "ts_utc": "2026-10-29T20:07:57+00:00",
@@ -85614,6 +85528,86 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250826004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250826004",
+  "grade": "open"
+ },
+ {
+  "id": "MVST-1796310940",
+  "ts_kst": "2026-12-04 00:15",
+  "ts_utc": "2026-12-03T15:15:40+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "MVST",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +33.1% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ MVST 장중 급등 포착",
+  "body": "$0.433 (+33.1%) · 정규장 · 레벨 1 · 점수 12\n$0.550 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 전일 대비 +33.1% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 33%\n추천 매수가 $0.412 지정가(기준가 $0.433의 −5%) · 체결 가능성 약 57% · 손익분기 $0.417\n숏 지지구간 $0.303–$0.303 · 손절 $0.217 · 1차목표 $0.550\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4333,
+  "level": 1,
+  "score": 11.7,
+  "prob": 33.1858407079646,
+  "cp": 23.06288193245078,
+  "rl": 0.5499999999999999,
+  "stop": 0.21664999425411224,
+  "zone": [
+   0.30330999195575714,
+   0.30330999195575714
+  ],
+  "bp": 0.4116,
+  "tgt": 0.5499999999999999,
+  "stp": 0.21664999425411224,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210726004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210726004",
+  "grade": "open"
+ },
+ {
+  "id": "PSQL-1796310940",
+  "ts_kst": "2026-12-04 00:15",
+  "ts_utc": "2026-12-03T15:15:40+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "PSQL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +18.0% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ PSQL 장중 급등 포착",
+  "body": "$5.345 (+18.0%) · 정규장 · 레벨 1 · 점수 23\n$6.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 435만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +18.0% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $5.078 지정가(기준가 $5.345의 −5%) · 체결 가능성 약 54% · 손익분기 $5.139\n숏 지지구간 $5.000–$5.345 · 손절 $4.000 · 1차목표 $6.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/09)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 5.345,
+  "level": 1,
+  "score": 22.9,
+  "prob": 47.808764940239065,
+  "cp": 28.24996490137039,
+  "rl": 6.0,
+  "stop": 4.0,
+  "zone": [
+   5.0,
+   5.34499979019165
+  ],
+  "bp": 5.0777,
+  "tgt": 6.0,
+  "stp": 4.0,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/09)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0260128001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0260128001",
   "grade": "open"
  }
 ]
