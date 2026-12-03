@@ -1,93 +1,5 @@
 [
  {
-  "id": "MASK-1793375353",
-  "ts_kst": "2026-10-31 00:49",
-  "ts_utc": "2026-10-30T15:49:13+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "MASK",
-  "types": [
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 75/100"
-  ],
-  "title": "🚀 MASK 상위 확률 신호 · 커버 압력",
-  "body": "$2.470 (+263.2%) · 정규장 · 레벨 3 · 점수 43\n공매도 물량 대부분 손해 중, $2.74 넘으면 급등 가능성 ↑ · 시장에 도는 주식 30만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 75/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.347 지정가(기준가 $2.470의 −5%) · 체결 가능성 약 60% · 손익분기 $2.375\n숏 지지구간 $1.400–$1.500 · 손절 $1.350 · 1차목표 $2.740\n⚠ 최근 악재 공시: 6-K 역분할 (10/29)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.47,
-  "level": 3,
-  "score": 42.8,
-  "prob": 52.91666666666666,
-  "cp": 75.41996054177943,
-  "rl": 2.740000009536743,
-  "stop": 1.3499999999999999,
-  "zone": [
-   1.4,
-   1.5
-  ],
-  "bp": 2.3465,
-  "tgt": 2.740000009536743,
-  "stp": 1.3499999999999999,
-  "penalties": [
-   "최근 악재 공시: 6-K 역분할 (10/29)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250108004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250108004",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.2448663986916485,
-  "graded_bars": 10
- },
- {
-  "id": "NCPL-1793375353",
-  "ts_kst": "2026-10-31 00:49",
-  "ts_utc": "2026-10-30T15:49:13+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "NCPL",
-  "types": [
-   "cover"
-  ],
-  "msgs": [
-   "커버 압력 74/100"
-  ],
-  "title": "🚀 NCPL 커버 압력",
-  "body": "$2.300 (+29.2%) · 정규장 · 레벨 3 · 점수 51\n공매도 물량 대부분 손해 중, $2.40 넘으면 급등 가능성 ↑ · 시장에 도는 주식 785만 주뿐이라 쉽게 크게 움직임\n• 커버 압력 74/100\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $2.185 지정가(기준가 $2.300의 −5%) · 체결 가능성 약 81% · 손익분기 $2.211\n숏 지지구간 $2.000–$2.105 · 손절 $1.900 · 1차목표 $2.400\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.3,
-  "level": 3,
-  "score": 50.8,
-  "prob": 41.15942028985507,
-  "cp": 74.34037567717726,
-  "rl": 2.400000000000001,
-  "stop": 1.9000000000000008,
-  "zone": [
-   2.000000000000001,
-   2.1049999833107
-  ],
-  "bp": 2.185,
-  "tgt": 2.400000000000001,
-  "stp": 1.9000000000000008,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220713002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220713002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.288608706018199,
-  "graded_bars": 1
- },
- {
   "id": "MF-1793375353",
   "ts_kst": "2026-10-31 00:49",
   "ts_utc": "2026-10-30T15:49:13+00:00",
@@ -85498,5 +85410,90 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171220002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171220002",
   "grade": "open"
+ },
+ {
+  "id": "EXYN-1796329787",
+  "ts_kst": "2026-12-04 05:29",
+  "ts_utc": "2026-12-03T20:29:47+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "EXYN",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +24.3% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ EXYN 장중 급등 포착",
+  "body": "$0.870 (+24.3%) · 정규장 · 레벨 1 · 점수 22\n시장에 도는 주식 795만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 6배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +24.3% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.827 지정가(기준가 $0.870의 −5%) · 체결 가능성 약 81% · 손익분기 $0.837\n숏 지지구간 $0.750–$0.870 · 손절 $0.625 · 1차목표 $1.750\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.8702,
+  "level": 1,
+  "score": 22.1,
+  "prob": 20.50473186119874,
+  "cp": 3.5839432479068027,
+  "rl": 1.75,
+  "stop": 0.625,
+  "zone": [
+   0.75,
+   0.870199978351593
+  ],
+  "bp": 0.8267,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "희석 위험 75/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2605015002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2605015002",
+  "grade": "n/a"
+ },
+ {
+  "id": "IRS-fil-0000933267-26-000090",
+  "ts_kst": "2026-12-04 05:30",
+  "ts_utc": "2026-12-03T20:30:02+00:00",
+  "date_et": "2026-12-03",
+  "session": "filing",
+  "ticker": "IRS",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "6-K 피인수·합병(주당 가격 제시) · 자사주 매입"
+  ],
+  "title": "📢 IRS 호재 공시",
+  "body": "6-K · 피인수·합병(주당 가격 제시) · 자사주 매입 (12/04 05:27 KST)\nIndicate by check mark whether the registrant by furnishing the information contained in this Form is also thereby furnishing the informatio\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a",
+  "filing": {
+   "form": "6-K",
+   "acc": "0000933267-26-000090",
+   "items": "",
+   "label": "피인수·합병(주당 가격 제시) · 자사주 매입",
+   "cats": [
+    "피인수·합병(주당 가격 제시)",
+    "자사주 매입"
+   ],
+   "strength": 5,
+   "headline": "Indicate by check mark whether the registrant by furnishing the information contained in this Form is also thereby furnishing the information to the Commission",
+   "url": "https://www.sec.gov/Archives/edgar/data/933267/000093326726000090/0000933267-26-000090-index.htm",
+   "accepted_kst": "12/04 05:27",
+   "polarity": "pos"
+  }
  }
 ]
