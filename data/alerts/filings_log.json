@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ZENA",
-  "form": "6-K",
-  "acc": "0001376474-26-000740",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:18:25+00:00",
-  "accepted_kst": "11/28 06:18",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "ZenaTech Secures Energy-Sector Survey Contracts Representing Nearly C$1 Million in Project Work Through Its Drone as a Service Business New projects with an est",
-  "url": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000740/0001376474-26-000740-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "ONEG",
   "form": "6-K",
   "acc": "0001213900-26-124585",
@@ -8743,5 +8726,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1981662/000121390026126297/0001213900-26-126297-index.htm",
   "seen_kst": "2026-12-04 01:55"
+ },
+ {
+  "ticker": "APOG",
+  "form": "4",
+  "acc": "0001331748-26-000016",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T16:56:45+00:00",
+  "accepted_kst": "12/04 01:56",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/6845/000133174826000016/0001331748-26-000016-index.htm",
+  "seen_kst": "2026-12-04 01:57"
  }
 ]
