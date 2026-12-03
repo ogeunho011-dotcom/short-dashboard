@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "AUUD",
-  "form": "S-1",
-  "acc": "0001683168-26-009163",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:48:28+00:00",
-  "accepted_kst": "11/28 06:48",
-  "polarity": "neg",
-  "label": "증자 서류(S-1)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009163/0001683168-26-009163-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "EVRL",
   "form": "8-K12B",
   "acc": "0001213900-26-124598",
@@ -8728,5 +8709,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/703604/000162828026076997/0001628280-26-076997-index.htm",
   "seen_kst": "2026-12-04 03:40"
+ },
+ {
+  "ticker": "ARQQ",
+  "form": "144",
+  "acc": "0001959173-26-008556",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T18:40:42+00:00",
+  "accepted_kst": "12/04 03:40",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1859690/000195917326008556/0001959173-26-008556-index.htm",
+  "seen_kst": "2026-12-04 03:42"
  }
 ]
