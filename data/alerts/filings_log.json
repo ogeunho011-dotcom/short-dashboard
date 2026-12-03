@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "IFBD",
-  "form": "6-K",
-  "acc": "0001731122-26-001499",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:30:04+00:00",
-  "accepted_kst": "11/28 06:30",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "When used in this Form 6-K, unless otherwise indicated, the terms “ the Company ,” “ Infobird ,” “ we ,” “ us ” and “ our ” refer to Infobird Co., Ltd and its s",
-  "url": "https://www.sec.gov/Archives/edgar/data/1815566/000173112226001499/0001731122-26-001499-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "LNSR",
   "form": "4",
   "acc": "0001193125-26-480323",
@@ -8743,5 +8724,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1005516/000213097426000002/0002130974-26-000002-index.htm",
   "seen_kst": "2026-12-04 02:15"
+ },
+ {
+  "ticker": "FMBH",
+  "form": "425",
+  "acc": "0001171843-26-007884",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T17:16:16+00:00",
+  "accepted_kst": "12/04 02:16",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326007884/0001171843-26-007884-index.htm",
+  "seen_kst": "2026-12-04 02:17"
  }
 ]

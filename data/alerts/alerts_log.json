@@ -1,47 +1,5 @@
 [
  {
-  "id": "ZNB-1793368128",
-  "ts_kst": "2026-10-30 22:48",
-  "ts_utc": "2026-10-30T13:48:48+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "ZNB",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +32.4% · 거래량 평소의 5.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ZNB 장중 급등 포착",
-  "body": "$0.675 (+32.4%) · 정규장 · 레벨 2 · 점수 26\n$0.750 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 전일 대비 +32.4% · 거래량 평소의 5.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $0.642 지정가(기준가 $0.675의 −5%) · 체결 가능성 약 74% · 손익분기 $0.649\n숏 지지구간 $0.473–$0.500 · 손절 $0.338 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.6753,
-  "level": 2,
-  "score": 26.3,
-  "prob": 24.587706146926536,
-  "cp": 39.449936239450224,
-  "rl": 0.75,
-  "stop": 0.33765000104904175,
-  "zone": [
-   0.47271000146865844,
-   0.5
-  ],
-  "bp": 0.6415,
-  "tgt": 0.75,
-  "stp": 0.33765000104904175,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20221101001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20221101001",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": -0.06079046109692537,
-  "graded_bars": 3
- },
- {
   "id": "NCPL-1793368128",
   "ts_kst": "2026-10-30 22:48",
   "ts_utc": "2026-10-30T13:48:48+00:00",
@@ -85540,6 +85498,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171129002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171129002",
+  "grade": "open"
+ },
+ {
+  "id": "MVST-1796318243",
+  "ts_kst": "2026-12-04 02:17",
+  "ts_utc": "2026-12-03T17:17:23+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "MVST",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +38.8% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ MVST 장중 급등 포착",
+  "body": "$0.452 (+38.8%) · 정규장 · 레벨 1 · 점수 19\n$0.550 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 전일 대비 +38.8% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.429 지정가(기준가 $0.452의 −5%) · 체결 가능성 약 57% · 손익분기 $0.435\n숏 지지구간 $0.350–$0.400 · 손절 $0.300 · 1차목표 $0.550\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.452,
+  "level": 1,
+  "score": 19.0,
+  "prob": 45.01661129568107,
+  "cp": 25.263170265750954,
+  "rl": 0.5499999999999999,
+  "stop": 0.3,
+  "zone": [
+   0.35,
+   0.39999999999999997
+  ],
+  "bp": 0.4294,
+  "tgt": 0.5499999999999999,
+  "stp": 0.3,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210726004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210726004",
   "grade": "open"
  }
 ]
