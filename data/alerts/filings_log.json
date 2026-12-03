@@ -2,23 +2,6 @@
  {
   "ticker": "CMP",
   "form": "4",
-  "acc": "0002149827-26-000005",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T18:45:26+00:00",
-  "accepted_kst": "11/28 03:45",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1227654/000214982726000005/0002149827-26-000005-index.htm",
-  "seen_kst": "2026-11-28 03:48"
- },
- {
-  "ticker": "CMP",
-  "form": "4",
   "acc": "0002090688-26-000003",
   "items": "",
   "filed": "2026-11-27",
@@ -8766,5 +8749,22 @@
   "headline": "Item 1.01. Entry into a Material Definitive Agreement and Item 3.02. Unregistered Sales of Equity Securities On December 2, 2026, Imunon, Inc., a Delaware corpo",
   "url": "https://www.sec.gov/Archives/edgar/data/749647/000149315226055166/0001493152-26-055166-index.htm",
   "seen_kst": "2026-12-03 22:43"
+ },
+ {
+  "ticker": "CTW",
+  "form": "6-K",
+  "acc": "0001213900-26-126221",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T13:45:01+00:00",
+  "accepted_kst": "12/03 22:45",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "CTW Reports Key Operating Metrics for First Quarter of Fiscal 2027 Gross in-game purchases increased 14.1% year-over-year to $26.9 million Paying monthly active",
+  "url": "https://www.sec.gov/Archives/edgar/data/2047148/000121390026126221/0001213900-26-126221-index.htm",
+  "seen_kst": "2026-12-03 22:48"
  }
 ]
