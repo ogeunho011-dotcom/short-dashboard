@@ -1,49 +1,5 @@
 [
  {
-  "id": "IVF-1793375651",
-  "ts_kst": "2026-10-31 00:54",
-  "ts_utc": "2026-10-30T15:54:11+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "IVF",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 IVF 상위 확률 신호",
-  "body": "$2.100 (+291.7%) · 정규장 · 레벨 3 · 점수 47\n$2.75 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 251만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.995 지정가(기준가 $2.100의 −5%) · 체결 가능성 약 54% · 손익분기 $2.019\n숏 지지구간 $2.000–$2.100 · 손절 $1.750 · 1차목표 $2.750\n⚠ 역분할 2026-10-30\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.1,
-  "level": 3,
-  "score": 47.0,
-  "prob": 53.15995625456454,
-  "cp": 42.081784817415226,
-  "rl": 2.75,
-  "stop": 1.75,
-  "zone": [
-   2.0,
-   2.0999999046325684
-  ],
-  "bp": 1.995,
-  "tgt": 2.75,
-  "stp": 1.75,
-  "penalties": [
-   "역분할 2026-10-30"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201113002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201113002",
-  "grade": "hit",
-  "grade_day": 8,
-  "grade_ret": 0.2773571434020996,
-  "graded_bars": 10
- },
- {
   "id": "NFE-1793375809",
   "ts_kst": "2026-10-31 00:56",
   "ts_utc": "2026-10-30T15:56:49+00:00",
@@ -85492,6 +85448,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210126005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210126005",
+  "grade": "open"
+ },
+ {
+  "id": "EDBL-1796331295",
+  "ts_kst": "2026-12-04 05:54",
+  "ts_utc": "2026-12-03T20:54:55+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "EDBL",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 37k (당일 평균 19.8배)"
+  ],
+  "title": "🚀 EDBL 거래량 급증",
+  "body": "$3.490 (+47.9%) · 정규장 · 레벨 3 · 점수 46\n$5.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 50만 주뿐이라 쉽게 크게 움직임\n• 5분 거래량 37k (당일 평균 19.8배)\n10일 내 셋업 성공 확률(보정): 43%\n추천 매수가 $3.316 지정가(기준가 $3.490의 −5%) · 체결 가능성 약 72% · 손익분기 $3.356\n숏 지지구간 $2.000–$3.000 · 손절 $1.745 · 1차목표 $5.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-17\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.49,
+  "level": 3,
+  "score": 45.9,
+  "prob": 43.46290946024526,
+  "cp": 24.976590842927468,
+  "rl": 5.0,
+  "stop": 1.7450000047683716,
+  "zone": [
+   2.0,
+   3.0
+  ],
+  "bp": 3.3155,
+  "tgt": 5.0,
+  "stp": 1.7450000047683716,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-11-17",
+   "희석 위험 60/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230126004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230126004",
   "grade": "open"
  }
 ]
