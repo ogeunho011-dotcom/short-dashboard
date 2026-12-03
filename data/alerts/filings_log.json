@@ -1,42 +1,5 @@
 [
  {
-  "ticker": "LTRN",
-  "form": "8-K",
-  "acc": "0001493152-26-054494",
-  "items": "1.01,2.03",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:05:35+00:00",
-  "accepted_kst": "11/28 06:05",
-  "polarity": "neutral",
-  "label": "중요 계약 · 2.03",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 1.01 Entry Into a Material Definitive Agreement. On November 20, 2026, Lantern Pharma Inc. (the “Company”) entered into a Confidential Settlement Agreement",
-  "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226054494/0001493152-26-054494-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
-  "ticker": "RMCF",
-  "form": "8-K",
-  "acc": "0001213900-26-124560",
-  "items": "3.01,5.02,9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:05:35+00:00",
-  "accepted_kst": "11/28 06:05",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할",
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 24, 2026, Rocky Mountain Chocolate F",
-  "url": "https://www.sec.gov/Archives/edgar/data/1616262/000121390026124560/0001213900-26-124560-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "CEPV",
   "form": "8-K",
   "acc": "0001213900-26-124561",
@@ -8748,5 +8711,41 @@
   "headline": "SEALSQ Celebrates Listing and Commencement of Trading on Euronext Growth Paris Dual listing on Nasdaq and Euronext Growth Paris strengthens SEALSQ’s European pr",
   "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026126260/0001213900-26-126260-index.htm",
   "seen_kst": "2026-12-04 00:15"
+ },
+ {
+  "ticker": "HOV",
+  "form": "8-K",
+  "acc": "0001753926-26-002308",
+  "items": "2.02,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T15:28:10+00:00",
+  "accepted_kst": "12/04 00:28",
+  "polarity": "neutral",
+  "label": "실적",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "HOVNANIAN ENTERPRISES, INC. News Release Contact: Brad G. O’Connor Jeffrey T. O’Keefe Chief Financial Officer Vice President, Investor Relations 732-747-7800 73",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626002308/0001753926-26-002308-index.htm",
+  "seen_kst": "2026-12-04 00:30"
+ },
+ {
+  "ticker": "JEM",
+  "form": "6-K",
+  "acc": "0001493152-26-055185",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T15:30:01+00:00",
+  "accepted_kst": "12/04 00:30",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "SECURITIES PURCHASE AGREEMENT 707 Cayman Holdings Limited an exempted company incorporated in the Cayman Islands with limited liability This Securities Purchase",
+  "url": "https://www.sec.gov/Archives/edgar/data/2018222/000149315226055185/0001493152-26-055185-index.htm",
+  "seen_kst": "2026-12-04 00:30"
  }
 ]
