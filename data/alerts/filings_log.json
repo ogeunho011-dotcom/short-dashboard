@@ -2,23 +2,6 @@
  {
   "ticker": "PASG",
   "form": "3",
-  "acc": "0001193125-26-478732",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T23:09:43+00:00",
-  "accepted_kst": "11/26 08:09",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526478732/0001193125-26-478732-index.htm",
-  "seen_kst": "2026-11-27 03:25"
- },
- {
-  "ticker": "PASG",
-  "form": "3",
   "acc": "0001193125-26-478733",
   "items": "",
   "filed": "2026-11-25",
@@ -8763,5 +8746,22 @@
   "headline": "Exchange Note On November 24, 2026, Founder Group Limited, a business company incorporated in the British Virgin Islands (the “Company”), entered into an exchan",
   "url": "https://www.sec.gov/Archives/edgar/data/1989930/000121390026126141/0001213900-26-126141-index.htm",
   "seen_kst": "2026-12-03 21:06"
+ },
+ {
+  "ticker": "GCO",
+  "form": "8-K",
+  "acc": "0001193125-26-485933",
+  "items": "2.02,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T12:04:41+00:00",
+  "accepted_kst": "12/03 21:04",
+  "polarity": "neutral",
+  "label": "실적",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "GENESCO INC. REPORTS FISCAL 2027 THIRD QUARTER RESULTS --Operating Income Improves on Gross Margin Expansion-- --EPS Exceeds Expectations and Last Year’s Compar",
+  "url": "https://www.sec.gov/Archives/edgar/data/18498/000119312526485933/0001193125-26-485933-index.htm",
+  "seen_kst": "2026-12-03 21:08"
  }
 ]

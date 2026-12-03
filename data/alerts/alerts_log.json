@@ -1,46 +1,5 @@
 [
  {
-  "id": "INLF-1793288260",
-  "ts_kst": "2026-10-30 00:37",
-  "ts_utc": "2026-10-29T15:37:40+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "INLF",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +32.8% · 거래량 평소의 150.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ INLF 장중 급등 포착",
-  "body": "$0.239 (+32.8%) · 정규장 · 레벨 2 · 점수 32\n시장에 도는 주식 640만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +32.8% · 거래량 평소의 150.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.185 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -22.8%) · 체결 가능성 약 81% · 손익분기 $0.187\n숏 지지구간 $0.167–$0.239 · 손절 $0.119 · 1차목표 $0.358\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/20)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.239,
-  "level": 2,
-  "score": 32.3,
-  "prob": 21.428571428571427,
-  "cp": 2.0,
-  "rl": 1.0,
-  "stop": 0.11949999630451202,
-  "zone": [
-   0.16729999482631683,
-   0.23899999260902405
-  ],
-  "bp": 0.1845,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/20)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250102004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250102004",
-  "grade": "n/a"
- },
- {
   "id": "TDOC-1793288260",
   "ts_kst": "2026-10-30 00:37",
   "ts_utc": "2026-10-29T15:37:40+00:00",
@@ -85660,5 +85619,47 @@
    "accepted_kst": "12/03 21:00",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "SMX-1796299678",
+  "ts_kst": "2026-12-03 21:07",
+  "ts_utc": "2026-12-03T12:07:58+00:00",
+  "date_et": "2026-12-03",
+  "session": "pre",
+  "ticker": "SMX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "5분 +11.1% 급변 · 전일 대비 +11.2% — 추격 매수 주의"
+  ],
+  "title": "⚡ SMX 장중 급등 포착",
+  "body": "$3.880 (+11.2%) · 프리마켓 · 레벨 2 · 점수 25\n시장에 도는 주식 180만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +11.1% 급변 · 전일 대비 +11.2% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $3.686 지정가(기준가 $3.880의 −5%) · 체결 가능성 약 79% · 손익분기 $3.730\n숏 지지구간 $2.716–$3.880 · 손절 $1.940 · 1차목표 $10.000\n⚠ 424B 증자 설명서 3건 (30일 내, 최근 11/23)\n⚠ 역분할 2026-11-09\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.88,
+  "level": 2,
+  "score": 25.0,
+  "prob": 31.25,
+  "cp": 19.274483699133583,
+  "rl": 10.0,
+  "stop": 1.94,
+  "zone": [
+   2.7159999999999997,
+   3.88
+  ],
+  "bp": 3.686,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 3건 (30일 내, 최근 11/23)",
+   "역분할 2026-11-09"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230308004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230308004",
+  "grade": "n/a"
  }
 ]
