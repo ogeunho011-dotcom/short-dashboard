@@ -2,23 +2,6 @@
  {
   "ticker": "PASG",
   "form": "4",
-  "acc": "0001193125-26-478786",
-  "items": "",
-  "filed": "2026-11-25",
-  "accepted": "2026-11-25T23:42:19+00:00",
-  "accepted_kst": "11/26 08:42",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526478786/0001193125-26-478786-index.htm",
-  "seen_kst": "2026-11-27 03:25"
- },
- {
-  "ticker": "PASG",
-  "form": "4",
   "acc": "0001193125-26-478788",
   "items": "",
   "filed": "2026-11-25",
@@ -8771,5 +8754,22 @@
   "headline": "BERNAU JAMES W",
   "url": "https://www.sec.gov/Archives/edgar/data/838875/000119983526000426/0001199835-26-000426-index.htm",
   "seen_kst": "2026-12-03 21:53"
+ },
+ {
+  "ticker": "OXBR",
+  "form": "4",
+  "acc": "0000897069-26-002027",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T12:52:39+00:00",
+  "accepted_kst": "12/03 21:52",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $42,375 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "TIMOTHY WRENDON",
+  "url": "https://www.sec.gov/Archives/edgar/data/1584831/000089706926002027/0000897069-26-002027-index.htm",
+  "seen_kst": "2026-12-03 21:55"
  }
 ]
