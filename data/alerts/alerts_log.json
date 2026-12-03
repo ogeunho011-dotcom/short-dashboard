@@ -1,49 +1,5 @@
 [
  {
-  "id": "NCPL-1793288106",
-  "ts_kst": "2026-10-30 00:35",
-  "ts_utc": "2026-10-29T15:35:06+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "NCPL",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +55.0% · 거래량 평소의 6.9배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 NCPL 장중 급등 포착 · 상위 확률 신호",
-  "body": "$1.705 (+55.0%) · 정규장 · 레벨 4 · 점수 60\n$1.80 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 785만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +55.0% · 거래량 평소의 6.9배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.537 지정가(20일선, 기준가 대비 -9.8%) · 체결 가능성 약 77% · 손익분기 $1.556\n숏 지지구간 $1.500–$1.600 · 손절 $1.400 · 1차목표 $1.800\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.705,
-  "level": 4,
-  "score": 59.6,
-  "prob": 52.91666666666666,
-  "cp": 36.677106743035964,
-  "rl": 1.8000000000000005,
-  "stop": 1.4000000000000004,
-  "zone": [
-   1.5000000000000004,
-   1.6000000000000005
-  ],
-  "bp": 1.5373,
-  "tgt": 1.8000000000000005,
-  "stp": 1.4000000000000004,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220713002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220713002",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.09957180695519757,
-  "graded_bars": 2
- },
- {
   "id": "INLF-1793288260",
   "ts_kst": "2026-10-30 00:37",
   "ts_utc": "2026-10-29T15:37:40+00:00",
@@ -85661,5 +85617,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241023004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241023004",
   "grade": "n/a"
+ },
+ {
+  "id": "KMDA-fil-0001213900-26-126186",
+  "ts_kst": "2026-12-03 21:03",
+  "ts_utc": "2026-12-03T12:03:24+00:00",
+  "date_et": "2026-12-03",
+  "session": "filing",
+  "ticker": "KMDA",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "6-K FDA 승인·허가"
+  ],
+  "title": "📢 KMDA 호재 공시",
+  "body": "6-K · FDA 승인·허가 (12/03 21:00 KST)\nKamada Acquires MYHIBBIN ® for the U.S. Market, an FDA-Approved Ready-To-Use Oral Suspension for the Prevention of Organ Transplant Rejectio\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20130531002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20130531002",
+  "grade": "n/a",
+  "filing": {
+   "form": "6-K",
+   "acc": "0001213900-26-126186",
+   "items": "",
+   "label": "FDA 승인·허가",
+   "cats": [
+    "FDA 승인·허가"
+   ],
+   "strength": 5,
+   "headline": "Kamada Acquires MYHIBBIN ® for the U.S. Market, an FDA-Approved Ready-To-Use Oral Suspension for the Prevention of Organ Transplant Rejection Synergistic Transa",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026126186/0001213900-26-126186-index.htm",
+   "accepted_kst": "12/03 21:00",
+   "polarity": "pos"
+  }
  }
 ]
