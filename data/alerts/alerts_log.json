@@ -1,47 +1,5 @@
 [
  {
-  "id": "ACCO-1793375217",
-  "ts_kst": "2026-10-31 00:46",
-  "ts_utc": "2026-10-30T15:46:57+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "ACCO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.2% · 거래량 평소의 14.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ACCO 장중 급등 포착",
-  "body": "$5.065 (+16.2%) · 정규장 · 레벨 2 · 점수 33\n공매도 물량 대부분 손해 중, $5.30 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증\n• 전일 대비 +16.2% · 거래량 평소의 14.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $5.000–$5.065 · 손절 $4.950 · 1차목표 $5.300\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.065,
-  "level": 2,
-  "score": 33.4,
-  "prob": 53.44827586206896,
-  "cp": 69.52990079469666,
-  "rl": 5.300000000000002,
-  "stop": 4.950000000000002,
-  "zone": [
-   5.000000000000002,
-   5.065000057220459
-  ],
-  "bp": null,
-  "tgt": 5.300000000000002,
-  "stp": 4.950000000000002,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19991109001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19991109001",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 0.032993093597924246,
-  "graded_bars": 5
- },
- {
   "id": "MASK-1793375353",
   "ts_kst": "2026-10-31 00:49",
   "ts_utc": "2026-10-30T15:49:13+00:00",
@@ -85500,6 +85458,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200925004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200925004",
+  "grade": "open"
+ },
+ {
+  "id": "LX-1796329489",
+  "ts_kst": "2026-12-04 05:24",
+  "ts_utc": "2026-12-03T20:24:49+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "LX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +24.5% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ LX 장중 급등 포착",
+  "body": "$0.661 (+24.5%) · 정규장 · 레벨 1 · 점수 19\n$0.700 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +24.5% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.628 지정가(기준가 $0.661의 −5%) · 체결 가능성 약 50% · 손익분기 $0.635\n숏 지지구간 $0.450–$0.524 · 손절 $0.400 · 1차목표 $0.700\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6606,
+  "level": 1,
+  "score": 19.1,
+  "prob": 53.11558025958154,
+  "cp": 39.780272708422125,
+  "rl": 0.7,
+  "stop": 0.4,
+  "zone": [
+   0.45,
+   0.5237100023031235
+  ],
+  "bp": 0.6276,
+  "tgt": 0.7,
+  "stp": 0.4,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171220002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171220002",
   "grade": "open"
  }
 ]
