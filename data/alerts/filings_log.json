@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "AIRI",
-  "form": "8-K",
-  "acc": "0001213900-26-124575",
-  "items": "8.01,9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:15:29+00:00",
-  "accepted_kst": "11/28 06:15",
-  "polarity": "neutral",
-  "label": "기타 중요 사항",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 8.01 Other Events. Special Meeting of Stockholders Air Industries Group (the “Company”) wishes to remind its stockholders that its special meeting of stock",
-  "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026124575/0001213900-26-124575-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "YSWY",
   "form": "4",
   "acc": "0001104659-26-132490",
@@ -8744,5 +8727,25 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/916789/000091678926000166/0000916789-26-000166-index.htm",
   "seen_kst": "2026-12-04 00:52"
+ },
+ {
+  "ticker": "CIGL",
+  "form": "6-K",
+  "acc": "0001213900-26-126279",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T16:00:27+00:00",
+  "accepted_kst": "12/04 01:00",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)",
+   "역분할"
+  ],
+  "strength": 0,
+  "headline": "Concorde International Group Ltd. Announces 15-for-1 Reverse Stock Split Singapore, December 3, 2026 —— Concorde International Group Ltd. (hereinafter referred",
+  "url": "https://www.sec.gov/Archives/edgar/data/2001794/000121390026126279/0001213900-26-126279-index.htm",
+  "seen_kst": "2026-12-04 01:02"
  }
 ]
