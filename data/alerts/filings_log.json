@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "LNSR",
-  "form": "4",
-  "acc": "0001193125-26-480322",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:30:03+00:00",
-  "accepted_kst": "11/28 06:30",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1320350/000119312526480322/0001193125-26-480322-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "IFBD",
   "form": "6-K",
   "acc": "0001731122-26-001499",
@@ -8743,5 +8726,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1958086/000119312526486315/0001193125-26-486315-index.htm",
   "seen_kst": "2026-12-04 02:04"
+ },
+ {
+  "ticker": "BOSC",
+  "form": "4",
+  "acc": "0002130974-26-000002",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T17:13:06+00:00",
+  "accepted_kst": "12/04 02:13",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1005516/000213097426000002/0002130974-26-000002-index.htm",
+  "seen_kst": "2026-12-04 02:15"
  }
 ]

@@ -1,51 +1,5 @@
 [
  {
-  "id": "MASK-1793368128",
-  "ts_kst": "2026-10-30 22:48",
-  "ts_utc": "2026-10-30T13:48:48+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "MASK",
-  "types": [
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 82/100"
-  ],
-  "title": "🚀 MASK 상위 확률 신호 · 커버 압력",
-  "body": "$2.740 (+302.9%) · 정규장 · 레벨 3 · 점수 47\n공매도 물량 대부분 손해 중 · 한 달 고점 돌파\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 82/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.603 지정가(기준가 $2.740의 −5%) · 체결 가능성 약 56% · 손익분기 $2.634\n숏 지지구간 $1.918–$1.918 · 손절 $1.370\n⚠ 최근 악재 공시: 6-K 역분할 (10/29)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.74,
-  "level": 3,
-  "score": 47.1,
-  "prob": 53.036299001079534,
-  "cp": 81.99935044777695,
-  "rl": 2.740000009536743,
-  "stop": 1.3700000047683716,
-  "zone": [
-   1.9180000066757201,
-   1.9180000066757201
-  ],
-  "bp": 2.603,
-  "tgt": 3.1510000109672545,
-  "stp": 1.3700000047683716,
-  "penalties": [
-   "최근 악재 공시: 6-K 역분할 (10/29)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250108004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250108004",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.3198686148789678,
-  "graded_bars": 10
- },
- {
   "id": "ZNB-1793368128",
   "ts_kst": "2026-10-30 22:48",
   "ts_utc": "2026-10-30T13:48:48+00:00",
@@ -85543,6 +85497,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200109002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200109002",
+  "grade": "open"
+ },
+ {
+  "id": "RETO-1796318098",
+  "ts_kst": "2026-12-04 02:14",
+  "ts_utc": "2026-12-03T17:14:58+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "RETO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +65.5% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ RETO 장중 급등 포착",
+  "body": "$51.273 (+65.5%) · 정규장 · 레벨 2 · 점수 40\n공매도 물량 대부분 손해 중 · 시장에 도는 주식 189만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +65.5% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $48.709 지정가(기준가 $51.273의 −5%) · 체결 가능성 약 74% · 손익분기 $49.297\n숏 지지구간 $50.000–$51.273 · 손절 $25.637 · 1차목표 $100.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/12)\n⚠ 역분할 2026-11-02\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 51.2731,
+  "level": 2,
+  "score": 39.7,
+  "prob": 38.456237077877326,
+  "cp": 52.79932877213141,
+  "rl": 100.0,
+  "stop": 25.636550903320312,
+  "zone": [
+   50.0,
+   51.273101806640625
+  ],
+  "bp": 48.7094,
+  "tgt": 100.0,
+  "stp": 25.636550903320312,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/12)",
+   "역분할 2026-11-02",
+   "희석 위험 85/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171129002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171129002",
   "grade": "open"
  }
 ]
