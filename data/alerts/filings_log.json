@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "MLR",
-  "form": "8-K",
-  "acc": "0001104659-26-132489",
-  "items": "3.01,9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:15:34+00:00",
-  "accepted_kst": "11/28 06:15",
-  "polarity": "neg",
-  "label": "상장 유지 기준 미달·상폐 위험",
-  "cats": [],
-  "negs": [
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 27, 2026, Miller Industries, Inc. (th",
-  "url": "https://www.sec.gov/Archives/edgar/data/924822/000110465926132489/0001104659-26-132489-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "CNXU",
   "form": "424B3",
   "acc": "0001062993-26-006307",
@@ -8747,5 +8728,22 @@
   "headline": "FIRST UNITED CORPORATION ANNOUNCES FIRST QUARTER 2027 DIVIDEND Oakland, Maryland, December 2, 2026 – First United Corporation (NASDAQ: FUNC) announces that its",
   "url": "https://www.sec.gov/Archives/edgar/data/763907/000110465926134192/0001104659-26-134192-index.htm",
   "seen_kst": "2026-12-04 01:12"
+ },
+ {
+  "ticker": "JOUT",
+  "form": "4",
+  "acc": "0001042167-26-000070",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T16:17:43+00:00",
+  "accepted_kst": "12/04 01:17",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/788329/000104216726000070/0001042167-26-000070-index.htm",
+  "seen_kst": "2026-12-04 01:20"
  }
 ]
