@@ -1,47 +1,5 @@
 [
  {
-  "id": "CPRI-1793368128",
-  "ts_kst": "2026-10-30 22:48",
-  "ts_utc": "2026-10-30T13:48:48+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "CPRI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.5% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CPRI 장중 급등 포착",
-  "body": "$18.710 (+16.5%) · 정규장 · 레벨 1 · 점수 20\n공매도 물량 대부분 손해 중, $19.50 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +16.5% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $17.774 지정가(기준가 $18.710의 −5%) · 체결 가능성 약 27% · 손익분기 $17.989\n숏 지지구간 $17.000–$17.598 · 손절 $16.500 · 1차목표 $19.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 18.71,
-  "level": 1,
-  "score": 20.2,
-  "prob": 53.44827586206896,
-  "cp": 62.59219583756668,
-  "rl": 19.5,
-  "stop": 16.5,
-  "zone": [
-   17.0,
-   17.59849967956543
-  ],
-  "bp": 17.7745,
-  "tgt": 19.5,
-  "stp": 16.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190102005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190102005",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.07684341148486551,
-  "graded_bars": 10
- },
- {
   "id": "NFE-1793368584",
   "ts_kst": "2026-10-30 22:56",
   "ts_utc": "2026-10-30T13:56:24+00:00",
@@ -85532,6 +85490,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "KBSX-1796320933",
+  "ts_kst": "2026-12-04 03:02",
+  "ts_utc": "2026-12-03T18:02:13+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "KBSX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +21.8% · 거래량 평소의 10.8배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ KBSX 장중 급등 포착",
+  "body": "$1.340 (+21.8%) · 정규장 · 레벨 1 · 점수 14\n$1.40 넘으면 공매도 되사기 압박 ↑\n• 전일 대비 +21.8% · 거래량 평소의 10.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 49%\n추천 매수가 $1.273 지정가(기준가 $1.340의 −5%) · 체결 가능성 약 44% · 손익분기 $1.288\n숏 지지구간 $1.150–$1.217 · 손절 $1.100 · 1차목표 $1.400\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.34,
+  "level": 1,
+  "score": 13.9,
+  "prob": 49.05265629741975,
+  "cp": 74.31485987070727,
+  "rl": 1.4000000000000006,
+  "stop": 1.1000000000000003,
+  "zone": [
+   1.1500000000000004,
+   1.2165000116825107
+  ],
+  "bp": 1.273,
+  "tgt": 1.4000000000000006,
+  "stp": 1.1000000000000003,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220317007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220317007",
   "grade": "open"
  }
 ]
