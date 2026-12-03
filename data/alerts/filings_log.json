@@ -2,23 +2,6 @@
  {
   "ticker": "MPAA",
   "form": "4",
-  "acc": "0001160863-26-000003",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T19:11:56+00:00",
-  "accepted_kst": "11/28 04:11",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/918251/000116086326000003/0001160863-26-000003-index.htm",
-  "seen_kst": "2026-11-28 04:13"
- },
- {
-  "ticker": "MPAA",
-  "form": "4",
   "acc": "0001794944-26-000003",
   "items": "",
   "filed": "2026-11-27",
@@ -8762,5 +8745,24 @@
   "headline": "Caleres Reports Third Quarter 2026 Results ​ Allen Edmonds Cillian Apron-toe Derby Dress Shoe ​ ​ ​ ● Reported third quarter net sales of $792.2 million, up 0.3",
   "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000172/0000014707-26-000172-index.htm",
   "seen_kst": "2026-12-03 23:03"
+ },
+ {
+  "ticker": "LOBO",
+  "form": "6-K",
+  "acc": "0001493152-26-055178",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T14:05:16+00:00",
+  "accepted_kst": "12/03 23:05",
+  "polarity": "neg",
+  "label": "상장 유지 기준 미달·상폐 위험",
+  "cats": [],
+  "negs": [
+   "상장 유지 기준 미달·상폐 위험"
+  ],
+  "strength": 0,
+  "headline": "LOBO TECHNOLOGIES LTD. Regains Compliance with Nasdaq Minimum Closing Bid Price Rule",
+  "url": "https://www.sec.gov/Archives/edgar/data/1932072/000149315226055178/0001493152-26-055178-index.htm",
+  "seen_kst": "2026-12-03 23:05"
  }
 ]
