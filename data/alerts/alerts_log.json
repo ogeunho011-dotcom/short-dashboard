@@ -1,88 +1,5 @@
 [
  {
-  "id": "MESO-1793289009",
-  "ts_kst": "2026-10-30 00:50",
-  "ts_utc": "2026-10-29T15:50:09+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "MESO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.8% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ MESO 장중 급등 포착",
-  "body": "$15.510 (+15.8%) · 정규장 · 레벨 2 · 점수 30\n공매도 물량 대부분 손해 중, $16.00 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +15.8% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $14.735 지정가(기준가 $15.510의 −5%) · 체결 가능성 약 25% · 손익분기 $14.912\n숏 지지구간 $13.000–$13.879 · 손절 $12.500 · 1차목표 $16.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 15.51,
-  "level": 2,
-  "score": 29.6,
-  "prob": 53.44827586206896,
-  "cp": 82.44925884503692,
-  "rl": 16.0,
-  "stop": 12.5,
-  "zone": [
-   13.0,
-   13.878500080108642
-  ],
-  "bp": 14.7345,
-  "tgt": 16.0,
-  "stp": 12.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20151111001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20151111001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.15332428230369266,
-  "graded_bars": 10
- },
- {
-  "id": "CRIS-1793289908",
-  "ts_kst": "2026-10-30 01:05",
-  "ts_utc": "2026-10-29T16:05:08+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "CRIS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.2% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CRIS 장중 급등 포착",
-  "body": "$0.523 (+16.2%) · 정규장 · 레벨 2 · 점수 35\n시장에 도는 주식 209만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +16.2% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.497 지정가(기준가 $0.523의 −5%) · 체결 가능성 약 69% · 손익분기 $0.503\n숏 지지구간 $0.366–$0.500 · 손절 $0.261 · 1차목표 $0.860\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.5228,
-  "level": 2,
-  "score": 34.8,
-  "prob": 38.456237077877326,
-  "cp": 5.628704134980105,
-  "rl": 5.0,
-  "stop": 0.2614000141620636,
-  "zone": [
-   0.365960019826889,
-   0.5
-  ],
-  "bp": 0.4967,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000801001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000801001",
-  "grade": "n/a"
- },
- {
   "id": "CLGN-fil-0001213900-26-113674",
   "ts_kst": "2026-10-30 01:10",
   "ts_utc": "2026-10-29T16:10:12+00:00",
@@ -85646,6 +85563,92 @@
    "headline": "Eco Wave Power, SEALCOIN, SEALSQ and WISeQey Advance Toward End-to-End Autonomous Energy Transactions Following Quantum Days Demonstration Upcoming live demonst",
    "url": "https://www.sec.gov/Archives/edgar/data/1846715/000121390026126215/0001213900-26-126215-index.htm",
    "accepted_kst": "12/03 22:30",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "GPRE-fil-0001628280-26-076933",
+  "ts_kst": "2026-12-03 22:38",
+  "ts_utc": "2026-12-03T13:38:04+00:00",
+  "date_et": "2026-12-03",
+  "session": "filing",
+  "ticker": "GPRE",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "4 내부자 장내 매수 $105,460"
+  ],
+  "title": "📢 GPRE 호재 공시",
+  "body": "4 · 내부자 장내 매수 $105,460 (12/03 22:35 KST)\nHavasi Imre\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20060315001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20060315001",
+  "grade": "n/a",
+  "filing": {
+   "form": "4",
+   "acc": "0001628280-26-076933",
+   "items": "",
+   "label": "내부자 장내 매수 $105,460",
+   "cats": [
+    "내부자 장내 매수"
+   ],
+   "strength": 4,
+   "headline": "Havasi Imre",
+   "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076933/0001628280-26-076933-index.htm",
+   "accepted_kst": "12/03 22:35",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "GPRE-fil-0001628280-26-076934",
+  "ts_kst": "2026-12-03 22:38",
+  "ts_utc": "2026-12-03T13:38:04+00:00",
+  "date_et": "2026-12-03",
+  "session": "filing",
+  "ticker": "GPRE",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "4 내부자 장내 매수 $116,900"
+  ],
+  "title": "📢 GPRE 호재 공시",
+  "body": "4 · 내부자 장내 매수 $116,900 (12/03 22:36 KST)\nGRASSI CARL J.\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20060315001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20060315001",
+  "grade": "n/a",
+  "filing": {
+   "form": "4",
+   "acc": "0001628280-26-076934",
+   "items": "",
+   "label": "내부자 장내 매수 $116,900",
+   "cats": [
+    "내부자 장내 매수"
+   ],
+   "strength": 4,
+   "headline": "GRASSI CARL J.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076934/0001628280-26-076934-index.htm",
+   "accepted_kst": "12/03 22:36",
    "polarity": "pos"
   }
  }
