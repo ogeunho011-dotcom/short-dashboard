@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "LENZ",
-  "form": "4",
-  "acc": "0001373604-26-000085",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T18:22:39+00:00",
-  "accepted_kst": "11/28 03:22",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $395,577",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Leonard Braden Michael",
-  "url": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000085/0001373604-26-000085-index.htm",
-  "seen_kst": "2026-11-28 03:23"
- },
- {
-  "ticker": "UFG",
-  "form": "6-K",
-  "acc": "0001493152-26-054443",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T14:33:02+00:00",
-  "accepted_kst": "11/27 23:33",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Uni-Fuels Reports Strong First Nine Months of 2026 Results and Raises FY2026 Revenue Guidance to US$410M-US$430M Revenue increased 62% to US$307.8 million Gross",
-  "url": "https://www.sec.gov/Archives/edgar/data/2021688/000149315226054443/0001493152-26-054443-index.htm",
-  "seen_kst": "2026-11-28 03:28"
- },
- {
   "ticker": "LKFN",
   "form": "4",
   "acc": "0001434936-26-000004",
@@ -8758,5 +8722,39 @@
   "headline": "Anderson James D",
   "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076930/0001628280-26-076930-index.htm",
   "seen_kst": "2026-12-03 22:32"
+ },
+ {
+  "ticker": "GPRE",
+  "form": "4",
+  "acc": "0001628280-26-076931",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T13:32:44+00:00",
+  "accepted_kst": "12/03 22:32",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $49,986 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Osowski Chris",
+  "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076931/0001628280-26-076931-index.htm",
+  "seen_kst": "2026-12-03 22:35"
+ },
+ {
+  "ticker": "GPRE",
+  "form": "4",
+  "acc": "0001628280-26-076932",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T13:33:35+00:00",
+  "accepted_kst": "12/03 22:33",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $15,076 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Reis Ann",
+  "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076932/0001628280-26-076932-index.htm",
+  "seen_kst": "2026-12-03 22:35"
  }
 ]
