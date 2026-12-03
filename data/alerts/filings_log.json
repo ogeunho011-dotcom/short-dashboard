@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BOW",
-  "form": "25-NSE",
-  "acc": "0000876661-26-000969",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T15:16:32+00:00",
-  "accepted_kst": "12/01 00:16",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2002473/000087666126000969/0000876661-26-000969-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
   "ticker": "ZDGE",
   "form": "DEF 14A",
   "acc": "0001213900-26-124748",
@@ -8720,5 +8703,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1474627/000147793226007383/0001477932-26-007383-index.htm",
   "seen_kst": "2026-12-04 04:35"
+ },
+ {
+  "ticker": "ZD",
+  "form": "4",
+  "acc": "0001214659-26-015062",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T19:51:15+00:00",
+  "accepted_kst": "12/04 04:51",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1084048/000121465926015062/0001214659-26-015062-index.htm",
+  "seen_kst": "2026-12-04 04:52"
  }
 ]
