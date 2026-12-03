@@ -1,48 +1,5 @@
 [
  {
-  "id": "SLGB-fil-0001213900-26-113895",
-  "ts_kst": "2026-10-30 06:24",
-  "ts_utc": "2026-10-29T21:24:09+00:00",
-  "date_et": "2026-10-29",
-  "session": "filing",
-  "ticker": "SLGB",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "6-K 상장 유지 기준 회복"
-  ],
-  "title": "📢 SLGB 호재 공시",
-  "body": "6-K · 상장 유지 기준 회복 (10/30 06:02 KST)\nSmart Logistics Global Limited Receives Additional 180-Day Nasdaq Compliance Period\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251015002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251015002",
-  "grade": "n/a",
-  "filing": {
-   "form": "6-K",
-   "acc": "0001213900-26-113895",
-   "items": "",
-   "label": "상장 유지 기준 회복",
-   "cats": [
-    "상장 유지 기준 회복"
-   ],
-   "strength": 4,
-   "headline": "Smart Logistics Global Limited Receives Additional 180-Day Nasdaq Compliance Period",
-   "url": "https://www.sec.gov/Archives/edgar/data/1987189/000121390026113895/0001213900-26-113895-index.htm",
-   "accepted_kst": "10/30 06:02",
-   "polarity": "pos"
-  }
- },
- {
   "id": "CLMB-1793350617",
   "ts_kst": "2026-10-30 17:56",
   "ts_utc": "2026-10-30T08:56:57+00:00",
@@ -85589,6 +85546,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FAMX0221121001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FAMX0221121001",
+  "grade": "open"
+ },
+ {
+  "id": "CTOR-1796313877",
+  "ts_kst": "2026-12-04 01:04",
+  "ts_utc": "2026-12-03T16:04:37+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "CTOR",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +21.9% · 거래량 평소의 15.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CTOR 장중 급등 포착",
+  "body": "$0.740 (+21.9%) · 정규장 · 레벨 1 · 점수 15\n공매도 물량 대부분 손해 중, $0.750 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 6배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +21.9% · 거래량 평소의 15.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.703 지정가(기준가 $0.740의 −5%) · 체결 가능성 약 58% · 손익분기 $0.711\n숏 지지구간 $0.650–$0.700 · 손절 $0.600 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.74,
+  "level": 1,
+  "score": 15.1,
+  "prob": 52.91666666666666,
+  "cp": 53.49406547408031,
+  "rl": 0.75,
+  "stop": 0.5999999999999999,
+  "zone": [
+   0.6499999999999999,
+   0.7
+  ],
+  "bp": 0.703,
+  "tgt": 0.75,
+  "stp": 0.5999999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221208004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221208004",
   "grade": "open"
  }
 ]
