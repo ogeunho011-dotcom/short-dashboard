@@ -1,51 +1,5 @@
 [
  {
-  "id": "WKHS-1793368128",
-  "ts_kst": "2026-10-30 22:48",
-  "ts_utc": "2026-10-30T13:48:48+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "WKHS",
-  "types": [
-   "spike",
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "전일 대비 +20.8% · 거래량 평소의 49.8배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 91/100"
-  ],
-  "title": "🚀 WKHS 장중 급등 포착 · 상위 확률 신호 · 커버 압력",
-  "body": "$3.080 (+20.8%) · 정규장 · 레벨 3 · 점수 42\n공매도 물량 대부분 손해 중, $3.20 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,093만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +20.8% · 거래량 평소의 49.8배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 91/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.926 지정가(기준가 $3.080의 −5%) · 체결 가능성 약 30% · 손익분기 $2.961\n숏 지지구간 $2.600–$2.768 · 손절 $2.550 · 1차목표 $3.200\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.0799,
-  "level": 3,
-  "score": 41.6,
-  "prob": 53.44827586206896,
-  "cp": 90.6300365963866,
-  "rl": 3.200000000000001,
-  "stop": 2.5500000000000007,
-  "zone": [
-   2.6000000000000005,
-   2.767965009212494
-  ],
-  "bp": 2.9259,
-  "tgt": 3.200000000000001,
-  "stp": 2.5500000000000007,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20160107001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20160107001",
-  "grade": "hit",
-  "grade_day": 4,
-  "grade_ret": 0.013497386278775508,
-  "graded_bars": 4
- },
- {
   "id": "CPRI-1793368128",
   "ts_kst": "2026-10-30 22:48",
   "ts_utc": "2026-10-30T13:48:48+00:00",
@@ -85540,5 +85494,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220107005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220107005",
   "grade": "n/a"
+ },
+ {
+  "id": "WYY-1796320348",
+  "ts_kst": "2026-12-04 02:52",
+  "ts_utc": "2026-12-03T17:52:28+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "WYY",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ WYY 장중 급등 포착",
+  "body": "$8.260 (+23.3%) · 정규장 · 레벨 1 · 점수 24\n공매도 물량 대부분 손해 중, $8.50 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,002만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $7.847 지정가(기준가 $8.260의 −5%) · 체결 가능성 약 48% · 손익분기 $7.941\n숏 지지구간 $7.500–$8.000 · 손절 $7.000 · 1차목표 $8.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 8.2597,
+  "level": 1,
+  "score": 23.5,
+  "prob": 53.19479041962045,
+  "cp": 49.515921264757104,
+  "rl": 8.5,
+  "stop": 7.0,
+  "zone": [
+   7.5,
+   8.0
+  ],
+  "bp": 7.8467,
+  "tgt": 8.5,
+  "stp": 7.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
  }
 ]
