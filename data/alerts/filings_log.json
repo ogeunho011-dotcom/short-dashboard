@@ -1,23 +1,6 @@
 [
  {
   "ticker": "BOW",
-  "form": "POS AM",
-  "acc": "0001140361-26-046063",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T20:22:18+00:00",
-  "accepted_kst": "12/01 05:22",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2002473/000114036126046063/0001140361-26-046063-index.htm",
-  "seen_kst": "2026-12-01 06:30"
- },
- {
-  "ticker": "BOW",
   "form": "S-8 POS",
   "acc": "0001140361-26-046068",
   "items": "",
@@ -8717,5 +8700,24 @@
   "headline": "Indicate by check mark whether the registrant by furnishing the information contained in this Form is also thereby furnishing the information to the Commission",
   "url": "https://www.sec.gov/Archives/edgar/data/933267/000093326726000090/0000933267-26-000090-index.htm",
   "seen_kst": "2026-12-04 05:30"
+ },
+ {
+  "ticker": "COSM",
+  "form": "4",
+  "acc": "0001477932-26-007386",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T20:31:18+00:00",
+  "accepted_kst": "12/04 05:31",
+  "polarity": "pos",
+  "label": "내부자 장내 매수 $165,000",
+  "cats": [
+   "내부자 장내 매수"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "Siokas Grigorios",
+  "url": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007386/0001477932-26-007386-index.htm",
+  "seen_kst": "2026-12-04 05:32"
  }
 ]
