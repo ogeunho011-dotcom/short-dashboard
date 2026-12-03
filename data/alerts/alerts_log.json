@@ -1,46 +1,5 @@
 [
  {
-  "id": "FRGT-1793373676",
-  "ts_kst": "2026-10-31 00:21",
-  "ts_utc": "2026-10-30T15:21:16+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "FRGT",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 164k (당일 평균 5.5배)"
-  ],
-  "title": "🚀 FRGT 거래량 급증",
-  "body": "$1.160 (+23.1%) · 정규장 · 레벨 3 · 점수 55\n시장에 도는 주식 166만 주뿐이라 쉽게 크게 움직임 · $1 다시 회복\n• 5분 거래량 164k (당일 평균 5.5배)\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $1.213 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 +4.5%) · 체결 가능성 약 85% · 손익분기 $1.227\n숏 지지구간 $0.812–$1.160 · 손절 $0.580 · 1차목표 $1.740\n⚠ 역분할 2026-10-19\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.16,
-  "level": 3,
-  "score": 54.8,
-  "prob": 31.25,
-  "cp": 22.0,
-  "rl": 10.0,
-  "stop": 0.5799999833106995,
-  "zone": [
-   0.8119999766349792,
-   1.159999966621399
-  ],
-  "bp": 1.2127,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "역분할 2026-10-19"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230324003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230324003",
-  "grade": "n/a"
- },
- {
   "id": "ASUR-1793374451",
   "ts_kst": "2026-10-31 00:34",
   "ts_utc": "2026-10-30T15:34:11+00:00",
@@ -85509,6 +85468,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210419007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210419007",
+  "grade": "open"
+ },
+ {
+  "id": "BKYI-1796326189",
+  "ts_kst": "2026-12-04 04:29",
+  "ts_utc": "2026-12-03T19:29:49+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "BKYI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +31.3% · 거래량 평소의 17.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ BKYI 장중 급등 포착",
+  "body": "$2.534 (+31.3%) · 정규장 · 레벨 2 · 점수 31\n$2.75 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 204만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +31.3% · 거래량 평소의 17.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 51%\n추천 매수가 $2.407 지정가(기준가 $2.534의 −5%) · 체결 가능성 약 51% · 손익분기 $2.436\n숏 지지구간 $2.500–$2.534 · 손절 $2.375 · 1차목표 $2.750\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.5336,
+  "level": 2,
+  "score": 31.0,
+  "prob": 51.115500878978935,
+  "cp": 17.965928025828575,
+  "rl": 2.75,
+  "stop": 2.375,
+  "zone": [
+   2.5,
+   2.533600091934204
+  ],
+  "bp": 2.4069,
+  "tgt": 2.75,
+  "stp": 2.375,
+  "penalties": [
+   "희석 위험 65/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20170725002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20170725002",
   "grade": "open"
  }
 ]
