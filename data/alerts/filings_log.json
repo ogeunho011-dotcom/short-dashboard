@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "ALMR",
-  "form": "4",
-  "acc": "0001231919-26-001649",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:31:20+00:00",
-  "accepted_kst": "11/28 06:31",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2104204/000123191926001649/0001231919-26-001649-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
-  "ticker": "IPST",
-  "form": "8-K",
-  "acc": "0001788230-26-000098",
-  "items": "3.01,9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:34:33+00:00",
-  "accepted_kst": "11/28 06:34",
-  "polarity": "pos",
-  "label": "상장 유지 기준 회복",
-  "cats": [
-   "상장 유지 기준 회복"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "IP Strategy Receives Nasdaq Notification Regarding Delayed Form 10-Q Filing",
-  "url": "https://www.sec.gov/Archives/edgar/data/1788230/000178823026000098/0001788230-26-000098-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "PPBT",
   "form": "6-K/A",
   "acc": "0001614744-26-000013",
@@ -8738,5 +8702,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1854963/000194975126000004/0001949751-26-000004-index.htm",
   "seen_kst": "2026-12-04 03:22"
+ },
+ {
+  "ticker": "DSGR",
+  "form": "4",
+  "acc": "0001628280-26-076979",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T18:29:06+00:00",
+  "accepted_kst": "12/04 03:29",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/703604/000162828026076979/0001628280-26-076979-index.htm",
+  "seen_kst": "2026-12-04 03:32"
+ },
+ {
+  "ticker": "DSGR",
+  "form": "4",
+  "acc": "0001628280-26-076981",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T18:31:07+00:00",
+  "accepted_kst": "12/04 03:31",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/703604/000162828026076981/0001628280-26-076981-index.htm",
+  "seen_kst": "2026-12-04 03:32"
  }
 ]
