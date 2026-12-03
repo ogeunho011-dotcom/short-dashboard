@@ -1,47 +1,5 @@
 [
  {
-  "id": "GIGM-1793371462",
-  "ts_kst": "2026-10-30 23:44",
-  "ts_utc": "2026-10-30T14:44:22+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "GIGM",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +17.9% · 거래량 평소의 42.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ GIGM 장중 급등 포착",
-  "body": "$1.450 (+17.9%) · 정규장 · 레벨 2 · 점수 30\n공매도 물량 대부분 손해 중, $1.54 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,105만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +17.9% · 거래량 평소의 42.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.385 지정가(60일선, 기준가 대비 -4.5%) · 체결 가능성 약 30% · 손익분기 $1.401\n숏 지지구간 $1.240–$1.314 · 손절 $1.230 · 1차목표 $1.540\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.45,
-  "level": 2,
-  "score": 29.5,
-  "prob": 53.14941705135167,
-  "cp": 53.16095679295765,
-  "rl": 1.5400000000000005,
-  "stop": 1.2300000000000002,
-  "zone": [
-   1.2400000000000002,
-   1.3135000166893007
-  ],
-  "bp": 1.3847,
-  "tgt": 1.5400000000000005,
-  "stp": 1.2300000000000002,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000218001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000218001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.06117241050457133,
-  "graded_bars": 10
- },
- {
   "id": "SER-1793371745",
   "ts_kst": "2026-10-30 23:49",
   "ts_utc": "2026-10-30T14:49:05+00:00",
@@ -85517,6 +85475,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "EZGO-1796323046",
+  "ts_kst": "2026-12-04 03:37",
+  "ts_utc": "2026-12-03T18:37:26+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "EZGO",
+  "types": [
+   "cover"
+  ],
+  "msgs": [
+   "커버 압력 70/100"
+  ],
+  "title": "🚀 EZGO 커버 압력",
+  "body": "$4.910 (-7.7%) · 정규장 · 레벨 3 · 점수 42\n공매도 물량 대부분 손해 중, $5.00 넘으면 급등 가능성 ↑ · 최근 회사 공시 있음\n• 커버 압력 70/100\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $4.664 지정가(기준가 $4.910의 −5%) · 체결 가능성 약 71% · 손익분기 $4.721\n숏 지지구간 $4.000–$4.318 · 손절 $3.750 · 1차목표 $5.000\n⚠ 역분할 2026-11-05\n⚠ 최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/02)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.91,
+  "level": 3,
+  "score": 41.5,
+  "prob": 38.456237077877326,
+  "cp": 70.059145623523,
+  "rl": 5.0,
+  "stop": 3.75,
+  "zone": [
+   4.0,
+   4.318499946594239
+  ],
+  "bp": 4.6645,
+  "tgt": 5.0,
+  "stp": 3.75,
+  "penalties": [
+   "역분할 2026-11-05",
+   "최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/02)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210126005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210126005",
   "grade": "open"
  }
 ]

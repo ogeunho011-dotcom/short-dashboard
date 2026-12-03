@@ -1,60 +1,5 @@
 [
  {
-  "ticker": "VVOS",
-  "form": "8-K",
-  "acc": "0001493152-26-054507",
-  "items": "3.01,9.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:39:13+00:00",
-  "accepted_kst": "11/28 06:39",
-  "polarity": "neg",
-  "label": "상장 유지 기준 미달·상폐 위험",
-  "cats": [],
-  "negs": [
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on June 5, 2026, Vivos T",
-  "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226054507/0001493152-26-054507-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
-  "ticker": "SXTP",
-  "form": "8-K",
-  "acc": "0001213900-26-124592",
-  "items": "3.01,7.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:39:18+00:00",
-  "accepted_kst": "11/28 06:39",
-  "polarity": "neg",
-  "label": "상장 유지 기준 미달·상폐 위험",
-  "cats": [],
-  "negs": [
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing On November 27, 2026, 60 Degrees Pharmaceuticals,",
-  "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026124592/0001213900-26-124592-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
-  "ticker": "ETD",
-  "form": "4",
-  "acc": "0001437749-26-038376",
-  "items": "",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T21:39:26+00:00",
-  "accepted_kst": "11/28 06:39",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/896156/000143774926038376/0001437749-26-038376-index.htm",
-  "seen_kst": "2026-11-28 06:54"
- },
- {
   "ticker": "GURE",
   "form": "8-K",
   "acc": "0001493152-26-054508",
@@ -8734,5 +8679,56 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/703604/000162828026076987/0001628280-26-076987-index.htm",
   "seen_kst": "2026-12-04 03:35"
+ },
+ {
+  "ticker": "DSGR",
+  "form": "4",
+  "acc": "0001628280-26-076989",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T18:34:42+00:00",
+  "accepted_kst": "12/04 03:34",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/703604/000162828026076989/0001628280-26-076989-index.htm",
+  "seen_kst": "2026-12-04 03:37"
+ },
+ {
+  "ticker": "DSGR",
+  "form": "4",
+  "acc": "0001628280-26-076991",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T18:35:32+00:00",
+  "accepted_kst": "12/04 03:35",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/703604/000162828026076991/0001628280-26-076991-index.htm",
+  "seen_kst": "2026-12-04 03:37"
+ },
+ {
+  "ticker": "DSGR",
+  "form": "4",
+  "acc": "0001628280-26-076993",
+  "items": "",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T18:36:27+00:00",
+  "accepted_kst": "12/04 03:36",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/703604/000162828026076993/0001628280-26-076993-index.htm",
+  "seen_kst": "2026-12-04 03:37"
  }
 ]
