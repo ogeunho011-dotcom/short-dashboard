@@ -1,47 +1,5 @@
 [
  {
-  "id": "MF-1793368128",
-  "ts_kst": "2026-10-30 22:48",
-  "ts_utc": "2026-10-30T13:48:48+00:00",
-  "date_et": "2026-10-30",
-  "session": "regular",
-  "ticker": "MF",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.3% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ MF 장중 급등 포착",
-  "body": "$8.000 (+22.3%) · 정규장 · 레벨 1 · 점수 12\n$10.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 83만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +22.3% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 13%\n추천 매수가 $7.317 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -8.5%) · 체결 가능성 약 75% · 손익분기 $7.406\n숏 지지구간 $6.000–$7.000 · 손절 $5.000 · 1차목표 $10.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 8.0,
-  "level": 1,
-  "score": 11.9,
-  "prob": 12.916666666666668,
-  "cp": 34.474000522841095,
-  "rl": 10.0,
-  "stop": 5.0,
-  "zone": [
-   6.0,
-   7.0
-  ],
-  "bp": 7.3173,
-  "tgt": 10.0,
-  "stp": 5.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240327005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240327005",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 0.119,
-  "graded_bars": 3
- },
- {
   "id": "CVEO-1793368128",
   "ts_kst": "2026-10-30 22:48",
   "ts_utc": "2026-10-30T13:48:48+00:00",
@@ -85539,5 +85497,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210419007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210419007",
   "grade": "open"
+ },
+ {
+  "id": "IPW-1796318845",
+  "ts_kst": "2026-12-04 02:27",
+  "ts_utc": "2026-12-03T17:27:25+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "IPW",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +29.7% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ IPW 장중 급등 포착",
+  "body": "$1.732 (+29.7%) · 정규장 · 레벨 2 · 점수 37\n시장에 도는 주식 80만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 4배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +29.7% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.645 지정가(기준가 $1.732의 −5%) · 체결 가능성 약 49% · 손익분기 $1.665\n숏 지지구간 $1.212–$1.732 · 손절 $0.866 · 1차목표 $5.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/05)\n⚠ 역분할 2026-10-26\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.7317,
+  "level": 2,
+  "score": 37.2,
+  "prob": 45.01661129568107,
+  "cp": 2.0,
+  "rl": 5.0,
+  "stop": 0.8658499717712402,
+  "zone": [
+   1.2121899604797362,
+   1.7316999435424805
+  ],
+  "bp": 1.6451,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/05)",
+   "역분할 2026-10-26",
+   "희석 위험 85/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210506001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210506001",
+  "grade": "n/a"
  }
 ]
