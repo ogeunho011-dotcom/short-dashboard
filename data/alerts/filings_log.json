@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "MEDS",
-  "form": "8-K",
-  "acc": "0001493152-26-054450",
-  "items": "8.01",
-  "filed": "2026-11-27",
-  "accepted": "2026-11-27T16:59:27+00:00",
-  "accepted_kst": "11/28 01:59",
-  "polarity": "neutral",
-  "label": "기타 중요 사항",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 8.01. Other Events. On November 27, 2026, Gerald Commissiong, the Co-Chief Executive Officer of DataMEDS AI, Inc. (the “Company”) purchased 5,000 shares of",
-  "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054450/0001493152-26-054450-index.htm",
-  "seen_kst": "2026-11-28 03:08"
- },
- {
   "ticker": "JAGX",
   "form": "8-K",
   "acc": "0001193125-26-479783",
@@ -8769,5 +8752,22 @@
   "headline": "For immediate release Powering Rural Connectivity: NuRAN Integrates Renewable Energy and Next-Generation Backhaul Into Africa’s Telecom Infrastructure Ahead of",
   "url": "https://www.sec.gov/Archives/edgar/data/1680637/000149315226055160/0001493152-26-055160-index.htm",
   "seen_kst": "2026-12-03 22:15"
+ },
+ {
+  "ticker": "SXTP",
+  "form": "8-K",
+  "acc": "0001213900-26-126203",
+  "items": "1.01,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T13:15:24+00:00",
+  "accepted_kst": "12/03 22:15",
+  "polarity": "neutral",
+  "label": "중요 계약",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 1.01 Entry into a Material Definitive Agreement. On December 1, 2026, 60 Degrees Pharmaceuticals, Inc. (the “Company”) entered into a Third Amendment to th",
+  "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026126203/0001213900-26-126203-index.htm",
+  "seen_kst": "2026-12-03 22:18"
  }
 ]
