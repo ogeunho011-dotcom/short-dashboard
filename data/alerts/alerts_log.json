@@ -1,97 +1,5 @@
 [
  {
-  "id": "XCH-1793302498",
-  "ts_kst": "2026-10-30 04:34",
-  "ts_utc": "2026-10-29T19:34:58+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "XCH",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 68k (당일 평균 13.9배)"
-  ],
-  "title": "🚀 XCH 거래량 급증",
-  "body": "$3.638 (+49.1%) · 정규장 · 레벨 3 · 점수 50\n시장에 도는 주식 129만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 5분 거래량 68k (당일 평균 13.9배)\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $3.435 지정가(60일선, 기준가 대비 -5.6%) · 체결 가능성 약 75% · 손익분기 $3.477\n숏 지지구간 $2.547–$2.547 · 손절 $1.819 · 1차목표 $6.000\n⚠ 역분할 2026-08-21\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.638,
-  "level": 3,
-  "score": 50.0,
-  "prob": 28.834355828220865,
-  "cp": 31.63309416816122,
-  "rl": 6.0,
-  "stop": 1.819000005722046,
-  "zone": [
-   2.546600008010864,
-   2.546600008010864
-  ],
-  "bp": 3.4354,
-  "tgt": 6.0,
-  "stp": 1.819000005722046,
-  "penalties": [
-   "역분할 2026-08-21"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240910009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240910009",
-  "grade": "hit",
-  "grade_day": 4,
-  "grade_ret": 0.4074689370900344,
-  "graded_bars": 10
- },
- {
-  "id": "PARA-1793303560",
-  "ts_kst": "2026-10-30 04:52",
-  "ts_utc": "2026-10-29T19:52:40+00:00",
-  "date_et": "2026-10-29",
-  "session": "regular",
-  "ticker": "PARA",
-  "types": [
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 74/100"
-  ],
-  "title": "🚀 PARA 상위 확률 신호 · 커버 압력",
-  "body": "$4.237 (+26.1%) · 정규장 · 레벨 3 · 점수 46\n공매도 물량 대부분 손해 중, $4.75 넘으면 급등 가능성 ↑ · 시장에 도는 주식 269만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 74/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.026 지정가(기준가 $4.237의 −5%) · 체결 가능성 약 59% · 손익분기 $4.074\n숏 지지구간 $2.750–$3.013 · 손절 $2.500 · 1차목표 $4.750\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-27\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.2374,
-  "level": 3,
-  "score": 45.8,
-  "prob": 53.055288761352706,
-  "cp": 74.19732592220991,
-  "rl": 4.75,
-  "stop": 2.5,
-  "zone": [
-   2.75,
-   3.0125
-  ],
-  "bp": 4.0255,
-  "tgt": 4.75,
-  "stp": 2.5,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-10-27",
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210212007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210212007",
-  "grade": "miss",
-  "grade_day": 2,
-  "grade_ret": -0.4160155755888044,
-  "graded_bars": 2
- },
- {
   "id": "AGMH-fil-0001185185-26-005064",
   "ts_kst": "2026-10-30 05:07",
   "ts_utc": "2026-10-29T20:07:57+00:00",
@@ -85624,6 +85532,88 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0260130007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0260130007",
+  "grade": "open"
+ },
+ {
+  "id": "RETO-1796310788",
+  "ts_kst": "2026-12-04 00:13",
+  "ts_utc": "2026-12-03T15:13:08+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "RETO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +52.8% · 거래량 평소의 7.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ RETO 장중 급등 포착",
+  "body": "$47.340 (+52.8%) · 정규장 · 레벨 2 · 점수 37\n공매도 물량 대부분 손해 중, $50.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 189만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +52.8% · 거래량 평소의 7.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $44.973 지정가(기준가 $47.340의 −5%) · 체결 가능성 약 69% · 손익분기 $45.516\n숏 지지구간 $33.138–$33.138 · 손절 $23.670 · 1차목표 $50.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/12)\n⚠ 역분할 2026-11-02\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 47.34,
+  "level": 2,
+  "score": 36.9,
+  "prob": 45.01661129568107,
+  "cp": 68.97824874171825,
+  "rl": 50.0,
+  "stop": 23.670000076293945,
+  "zone": [
+   33.138000106811525,
+   33.138000106811525
+  ],
+  "bp": 44.973,
+  "tgt": 50.0,
+  "stp": 23.670000076293945,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/12)",
+   "역분할 2026-11-02",
+   "희석 위험 85/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171129002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171129002",
+  "grade": "open"
+ },
+ {
+  "id": "CURX-1796310788",
+  "ts_kst": "2026-12-04 00:13",
+  "ts_utc": "2026-12-03T15:13:08+00:00",
+  "date_et": "2026-12-03",
+  "session": "regular",
+  "ticker": "CURX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +21.4% · 거래량 평소의 36.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CURX 장중 급등 포착",
+  "body": "$4.250 (+21.4%) · 정규장 · 레벨 1 · 점수 23\n$4.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 157만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +21.4% · 거래량 평소의 36.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 24%\n추천 매수가 $4.037 지정가(기준가 $4.250의 −5%) · 체결 가능성 약 61% · 손익분기 $4.086\n숏 지지구간 $3.750–$4.000 · 손절 $3.625 · 1차목표 $4.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.25,
+  "level": 1,
+  "score": 22.9,
+  "prob": 23.692478128026593,
+  "cp": 41.39167760486036,
+  "rl": 4.5,
+  "stop": 3.625,
+  "zone": [
+   3.75,
+   4.0
+  ],
+  "bp": 4.0375,
+  "tgt": 4.5,
+  "stp": 3.625,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250826004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250826004",
   "grade": "open"
  }
 ]
