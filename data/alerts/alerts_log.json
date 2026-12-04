@@ -1,46 +1,5 @@
 [
  {
-  "id": "ABOS-1793633269",
-  "ts_kst": "2026-11-03 00:27",
-  "ts_utc": "2026-11-02T15:27:49+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "ABOS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.8% · 거래량 평소의 20.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ABOS 장중 급등 포착",
-  "body": "$0.243 (+15.8%) · 정규장 · 레벨 1 · 점수 20\n오늘 거래량 평소의 6배 이상, 관심 급증 · 최근 회사 공시 있음 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +15.8% · 거래량 평소의 20.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.231 지정가(기준가 $0.243의 −5%) · 체결 가능성 약 85% · 손익분기 $0.234\n숏 지지구간 $0.170–$0.243 · 손절 $0.122 · 1차목표 $0.500\n⚠ 최근 악재 공시: 8-K 임상 실패·FDA 거절 (10/30)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2432,
-  "level": 1,
-  "score": 20.3,
-  "prob": 38.456237077877326,
-  "cp": 26.161843740366454,
-  "rl": 0.5,
-  "stop": 0.12160000205039978,
-  "zone": [
-   0.17024000287055968,
-   0.24320000410079956
-  ],
-  "bp": 0.231,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "최근 악재 공시: 8-K 임상 실패·FDA 거절 (10/30)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210630001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210630001",
-  "grade": "n/a"
- },
- {
   "id": "ACH-1793633565",
   "ts_kst": "2026-11-03 00:32",
   "ts_utc": "2026-11-02T15:32:45+00:00",
@@ -85568,6 +85527,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220616002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220616002",
+  "grade": "open"
+ },
+ {
+  "id": "GSIW-1796415755",
+  "ts_kst": "2026-12-05 05:22",
+  "ts_utc": "2026-12-04T20:22:35+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "GSIW",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +51.3% · 거래량 평소의 442.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ GSIW 장중 급등 포착",
+  "body": "$14.070 (+51.3%) · 정규장 · 레벨 2 · 점수 34\n$15.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 928만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +51.3% · 거래량 평소의 442.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $13.366 지정가(기준가 $14.070의 −5%) · 체결 가능성 약 58% · 손익분기 $13.528\n숏 지지구간 $13.000–$14.000 · 손절 $12.000 · 1차목표 $15.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 14.0699,
+  "level": 2,
+  "score": 34.4,
+  "prob": 52.91666666666666,
+  "cp": 46.36819251966407,
+  "rl": 15.0,
+  "stop": 12.0,
+  "zone": [
+   13.0,
+   14.0
+  ],
+  "bp": 13.3664,
+  "tgt": 15.0,
+  "stp": 12.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0231201002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0231201002",
   "grade": "open"
  }
 ]
