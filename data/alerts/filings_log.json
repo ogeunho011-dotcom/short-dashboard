@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "PCSA",
-  "form": "8-K",
-  "acc": "0001140361-26-046193",
-  "items": "5.07,9.01",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:37:55+00:00",
-  "accepted_kst": "12/01 22:37",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할"
-  ],
-  "strength": 0,
-  "headline": "Item 5.07 Submission of Matters to a Vote of Security Holders. On November 30, 2026, Processa Pharmaceuticals, Inc. (the “Company”) held its Special Meeting of",
-  "url": "https://www.sec.gov/Archives/edgar/data/1533743/000114036126046193/0001140361-26-046193-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "SLNH",
   "form": "8-K",
   "acc": "0001493152-26-054783",
@@ -8685,5 +8666,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1041368/000132232526000006/0001322325-26-000006-index.htm",
   "seen_kst": "2026-12-05 05:12"
+ },
+ {
+  "ticker": "BKKT",
+  "form": "4",
+  "acc": "0001628280-26-077414",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T20:17:07+00:00",
+  "accepted_kst": "12/05 05:17",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1820302/000162828026077414/0001628280-26-077414-index.htm",
+  "seen_kst": "2026-12-05 05:17"
  }
 ]
