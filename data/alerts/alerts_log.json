@@ -1,46 +1,5 @@
 [
  {
-  "id": "INLF-1793631165",
-  "ts_kst": "2026-11-02 23:52",
-  "ts_utc": "2026-11-02T14:52:45+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "INLF",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +59.9% · 거래량 평소의 63.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ INLF 장중 급등 포착",
-  "body": "$0.296 (+59.9%) · 정규장 · 레벨 2 · 점수 40\n시장에 도는 주식 640만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 19배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +59.9% · 거래량 평소의 63.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.258 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -12.7%) · 체결 가능성 약 83% · 손익분기 $0.262\n숏 지지구간 $0.207–$0.296 · 손절 $0.148 · 1차목표 $0.444\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/20)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2959,
-  "level": 2,
-  "score": 39.5,
-  "prob": 21.428571428571427,
-  "cp": 2.0,
-  "rl": 1.0,
-  "stop": 0.14794999361038208,
-  "zone": [
-   0.2071299910545349,
-   0.29589998722076416
-  ],
-  "bp": 0.2584,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/20)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250102004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250102004",
-  "grade": "n/a"
- },
- {
   "id": "PERI-1793631165",
   "ts_kst": "2026-11-02 23:52",
   "ts_utc": "2026-11-02T14:52:45+00:00",
@@ -80177,7 +80136,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210325011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210325011",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "CMND-1796310493",
@@ -85582,5 +85544,46 @@
    "accepted_kst": "12/05 04:01",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "IZM-1796412607",
+  "ts_kst": "2026-12-05 04:30",
+  "ts_utc": "2026-12-04T19:30:07+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "IZM",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 44k (당일 평균 23.0배)"
+  ],
+  "title": "🚀 IZM 거래량 급증",
+  "body": "$0.626 (+35.4%) · 정규장 · 레벨 4 · 점수 58\n$0.700 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 155만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 5분 거래량 44k (당일 평균 23.0배)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.594 지정가(기준가 $0.626의 −5%) · 체결 가능성 약 81% · 손익분기 $0.601\n숏 지지구간 $0.400–$0.500 · 손절 $0.350 · 1차목표 $0.700\n⚠ 역분할 2026-09-15\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6255,
+  "level": 4,
+  "score": 58.2,
+  "prob": 47.79583621224095,
+  "cp": 27.556150939196954,
+  "rl": 0.7000000000000002,
+  "stop": 0.3500000000000001,
+  "zone": [
+   0.4000000000000001,
+   0.5000000000000001
+  ],
+  "bp": 0.5942,
+  "tgt": 0.7000000000000002,
+  "stp": 0.3500000000000001,
+  "penalties": [
+   "역분할 2026-09-15"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230315002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230315002",
+  "grade": "open"
  }
 ]
