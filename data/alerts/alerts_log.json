@@ -1,49 +1,5 @@
 [
  {
-  "id": "INO-1793403961",
-  "ts_kst": "2026-10-31 08:46",
-  "ts_utc": "2026-10-30T23:46:01+00:00",
-  "date_et": "2026-10-30",
-  "session": "post",
-  "ticker": "INO",
-  "types": [
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 74/100"
-  ],
-  "title": "🚀 INO 상위 확률 신호 · 커버 압력",
-  "body": "$2.009 (+160.9%) · 애프터마켓 · 레벨 3 · 점수 54\n공매도 물량 대부분 손해 중 · 오늘 거래량 평소의 6배 이상, 관심 급증\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 74/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.909 지정가(기준가 $2.009의 −5%) · 체결 가능성 약 46% · 손익분기 $1.932\n숏 지지구간 $1.250–$1.320 · 손절 $1.200\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.009,
-  "level": 3,
-  "score": 54.4,
-  "prob": 53.44827586206896,
-  "cp": 73.87169399999999,
-  "rl": 1.2300000190734863,
-  "stop": 1.2000000000000006,
-  "zone": [
-   1.2500000000000007,
-   1.3200000000000007
-  ],
-  "bp": 1.9085,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "희석 위험 75/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140915002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140915002",
-  "grade": "n/a"
- },
- {
   "id": "LYCA-fil-0001231919-26-001519",
   "ts_kst": "2026-10-31 08:46",
   "ts_utc": "2026-10-30T23:46:03+00:00",
@@ -85619,6 +85575,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250605004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250605004",
+  "grade": "open"
+ },
+ {
+  "id": "MNY-1796407207",
+  "ts_kst": "2026-12-05 03:00",
+  "ts_utc": "2026-12-04T18:00:07+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "MNY",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +19.9% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ MNY 장중 급등 포착",
+  "body": "$0.671 (+19.9%) · 정규장 · 레벨 2 · 점수 38\n공매도 물량 대부분 손해 중, $0.700 넘으면 급등 가능성 ↑ · 한 달 고점 돌파 · $1 미만, 상장폐지 주의\n• 전일 대비 +19.9% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.638 지정가(기준가 $0.671의 −5%) · 체결 가능성 약 40% · 손익분기 $0.646\n숏 지지구간 $0.600–$0.650 · 손절 $0.550 · 1차목표 $0.700\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6715,
+  "level": 2,
+  "score": 38.0,
+  "prob": 53.44827586206896,
+  "cp": 49.234954033224284,
+  "rl": 0.7,
+  "stop": 0.5499999999999999,
+  "zone": [
+   0.6,
+   0.65
+  ],
+  "bp": 0.6379,
+  "tgt": 0.7,
+  "stp": 0.5499999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201207001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201207001",
   "grade": "open"
  }
 ]
