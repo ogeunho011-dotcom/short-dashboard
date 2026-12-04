@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "MRM",
-  "form": "6-K",
-  "acc": "0001193125-26-483004",
-  "items": "",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:30:03+00:00",
-  "accepted_kst": "12/01 22:30",
-  "polarity": "pos",
-  "label": "제휴·라이선스",
-  "cats": [
-   "제휴·라이선스"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "December 1, 2026 MEDIROM MOTHER Labs Inc. (MEDIROM Group, Nasdaq: MRM) MEDIROM Group's MOTHER Labs Partners with Photosynth to Build Infrastructure for Monitori",
-  "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526483004/0001193125-26-483004-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "FFR",
   "form": "8-K",
   "acc": "0001493152-26-054777",
@@ -8694,5 +8675,22 @@
   "headline": "CAMPANELLI JOSEPH P",
   "url": "https://www.sec.gov/Archives/edgar/data/1979330/000110465926134740/0001104659-26-134740-index.htm",
   "seen_kst": "2026-12-05 04:02"
+ },
+ {
+  "ticker": "AQST",
+  "form": "4",
+  "acc": "0001214659-26-015090",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T19:16:36+00:00",
+  "accepted_kst": "12/05 04:16",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1398733/000121465926015090/0001214659-26-015090-index.htm",
+  "seen_kst": "2026-12-05 04:17"
  }
 ]
