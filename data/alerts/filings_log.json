@@ -1,23 +1,6 @@
 [
  {
   "ticker": "LOOP",
-  "form": "SCHEDULE 13D/A",
-  "acc": "0001569866-26-000017",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T23:00:03+00:00",
-  "accepted_kst": "12/01 08:00",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1504678/000156986626000017/0001569866-26-000017-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
-  "ticker": "LOOP",
   "form": "4",
   "acc": "0001733547-26-000004",
   "items": "",
@@ -8704,5 +8687,22 @@
   "headline": "Indicate by check mark if the registrant is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1): Note: Regulation S-T Rule 101(b)(1)",
   "url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326007905/0001171843-26-007905-index.htm",
   "seen_kst": "2026-12-05 02:02"
+ },
+ {
+  "ticker": "NC",
+  "form": "4",
+  "acc": "0000789933-26-000230",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T17:03:10+00:00",
+  "accepted_kst": "12/05 02:03",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000230/0000789933-26-000230-index.htm",
+  "seen_kst": "2026-12-05 02:04"
  }
 ]
