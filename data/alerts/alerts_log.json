@@ -1,96 +1,5 @@
 [
  {
-  "id": "CLRO-1793610971",
-  "ts_kst": "2026-11-02 18:16",
-  "ts_utc": "2026-11-02T09:16:11+00:00",
-  "date_et": "2026-11-02",
-  "session": "pre",
-  "ticker": "CLRO",
-  "types": [
-   "pregap"
-  ],
-  "msgs": [
-   "프리마켓 갭 +74.5%"
-  ],
-  "title": "🚀 CLRO 프리마켓 갭",
-  "body": "$5.950 (+74.5%) · 프리마켓 · 레벨 3 · 점수 45\n공매도 물량 대부분 손해 중, $6.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 268만 주뿐이라 쉽게 크게 움직임\n• 프리마켓 갭 +74.5%\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $5.369 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -9.8%) · 체결 가능성 약 62% · 손익분기 $5.434\n숏 지지구간 $4.165–$4.165 · 손절 $2.975 · 1차목표 $6.000\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.9503,
-  "level": 3,
-  "score": 44.7,
-  "prob": 45.01661129568107,
-  "cp": 53.17833193868935,
-  "rl": 6.0,
-  "stop": 2.97515,
-  "zone": [
-   4.16521,
-   4.16521
-  ],
-  "bp": 5.369,
-  "tgt": 6.0,
-  "stp": 2.97515,
-  "penalties": [
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19950818001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19950818001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.24637443810790827,
-  "graded_bars": 10
- },
- {
-  "id": "INO-1793630971",
-  "ts_kst": "2026-11-02 23:49",
-  "ts_utc": "2026-11-02T14:49:31+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "INO",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +180.8% · 거래량 평소의 67.7배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 INO 장중 급등 포착 · 상위 확률 신호",
-  "body": "$1.685 (+180.8%) · 정규장 · 레벨 3 · 점수 46\n$2.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 20배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +180.8% · 거래량 평소의 67.7배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.601 지정가(기준가 $1.685의 −5%) · 체결 가능성 약 70% · 손익분기 $1.620\n숏 지지구간 $1.600–$1.685 · 손절 $1.550 · 1차목표 $2.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.685,
-  "level": 3,
-  "score": 46.5,
-  "prob": 53.44827586206896,
-  "cp": 42.09594745149055,
-  "rl": 1.9999999999999996,
-  "stop": 1.5499999999999996,
-  "zone": [
-   1.5999999999999996,
-   1.684999942779541
-  ],
-  "bp": 1.6007,
-  "tgt": 1.9999999999999996,
-  "stp": 1.5499999999999996,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "희석 위험 75/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140915002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140915002",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.08302075877882942,
-  "graded_bars": 2
- },
- {
   "id": "CLRO-1793630971",
   "ts_kst": "2026-11-02 23:49",
   "ts_utc": "2026-11-02T14:49:31+00:00",
@@ -85601,6 +85510,88 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140416001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140416001",
+  "grade": "open"
+ },
+ {
+  "id": "OXBR-1796409153",
+  "ts_kst": "2026-12-05 03:32",
+  "ts_utc": "2026-12-04T18:32:33+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "OXBR",
+  "types": [
+   "prob",
+   "cover",
+   "rvol"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "커버 압력 71/100",
+   "5분 거래량 43k (당일 평균 13.4배)"
+  ],
+  "title": "🚀 OXBR 상위 확률 신호 · 커버 압력 · 거래량 급증",
+  "body": "$1.030 (+28.7%) · 정규장 · 레벨 3 · 점수 41\n공매도 물량 대부분 손해 중 · 시장에 도는 주식 818만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 71/100\n• 5분 거래량 43k (당일 평균 13.4배)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.969 지정가(60일선, 기준가 대비 -6.0%) · 체결 가능성 약 64% · 손익분기 $0.980\n숏 지지구간 $0.700–$0.800 · 손절 $0.600\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.03,
+  "level": 3,
+  "score": 40.9,
+  "prob": 52.91666666666666,
+  "cp": 70.8840422673783,
+  "rl": 1.0299999713897705,
+  "stop": 0.6,
+  "zone": [
+   0.7,
+   0.7999999999999999
+  ],
+  "bp": 0.9686,
+  "tgt": 1.184499967098236,
+  "stp": 0.6,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140512002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140512002",
+  "grade": "open"
+ },
+ {
+  "id": "MIRA-1796409153",
+  "ts_kst": "2026-12-05 03:32",
+  "ts_utc": "2026-12-04T18:32:33+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "MIRA",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.0% · 거래량 평소의 136.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ MIRA 장중 급등 포착",
+  "body": "$0.171 (+15.0%) · 정규장 · 레벨 3 · 점수 44\n$0.250 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +15.0% · 거래량 평소의 136.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 30%\n추천 매수가 $0.183 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 +6.9%) · 체결 가능성 약 85% · 손익분기 $0.185\n숏 지지구간 $0.150–$0.171 · 손절 $0.125 · 1차목표 $0.250\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.1709,
+  "level": 3,
+  "score": 43.9,
+  "prob": 30.22436509819915,
+  "cp": 8.15573086681419,
+  "rl": 0.25000000000000006,
+  "stop": 0.12500000000000003,
+  "zone": [
+   0.15000000000000002,
+   0.17090000212192535
+  ],
+  "bp": 0.1826,
+  "tgt": 0.25000000000000006,
+  "stp": 0.12500000000000003,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230803001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230803001",
   "grade": "open"
  }
 ]
