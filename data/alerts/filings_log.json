@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "AMBR",
-  "form": "6-K",
-  "acc": "0001104659-26-133082",
-  "items": "",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T12:40:47+00:00",
-  "accepted_kst": "12/01 21:40",
-  "polarity": "pos",
-  "label": "자사주 매입",
-  "cats": [
-   "자사주 매입"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Amber International Holding Limited Reports Third Quarter 2026 Unaudited Results: Agentic Revenue Grew 22% QoQ to Two-Thirds of Total Revenue, Record Operating",
-  "url": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926133082/0001104659-26-133082-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "BGL",
   "form": "6-K",
   "acc": "0001213900-26-125194",
@@ -8702,5 +8683,22 @@
   "headline": "to this Report on Form 6-K is hereby incorporated by reference as an exhibit to the Registration Statement on Form F-10 (File No. 333-295084). DOCUMENTS FILED A",
   "url": "https://www.sec.gov/Archives/edgar/data/1823255/000110465926134711/0001104659-26-134711-index.htm",
   "seen_kst": "2026-12-05 02:35"
+ },
+ {
+  "ticker": "FCCO",
+  "form": "4",
+  "acc": "0000932781-26-000057",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T17:41:01+00:00",
+  "accepted_kst": "12/05 02:41",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $20,352 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Berry Shell Knox",
+  "url": "https://www.sec.gov/Archives/edgar/data/932781/000093278126000057/0000932781-26-000057-index.htm",
+  "seen_kst": "2026-12-05 02:42"
  }
 ]
