@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "GDHG",
-  "form": "6-K",
-  "acc": "0001213900-26-125226",
-  "items": "",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:37:36+00:00",
-  "accepted_kst": "12/01 22:37",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Golden Heaven Group Holdings Ltd. (incorporated under the laws of the Cayman Islands) (NASDAQ: GDHG) NOTICE OF EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS NOT",
-  "url": "https://www.sec.gov/Archives/edgar/data/1928340/000121390026125226/0001213900-26-125226-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "PCSA",
   "form": "8-K",
   "acc": "0001140361-26-046193",
@@ -8685,5 +8668,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1041368/000171397426000004/0001713974-26-000004-index.htm",
   "seen_kst": "2026-12-05 05:10"
+ },
+ {
+  "ticker": "RVSB",
+  "form": "4",
+  "acc": "0001322325-26-000006",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T20:11:01+00:00",
+  "accepted_kst": "12/05 05:11",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1041368/000132232526000006/0001322325-26-000006-index.htm",
+  "seen_kst": "2026-12-05 05:12"
  }
 ]
