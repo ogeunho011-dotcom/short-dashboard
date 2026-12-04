@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "AIRI",
-  "form": "DEFA14A",
-  "acc": "0001213900-26-125182",
-  "items": "",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T12:08:09+00:00",
-  "accepted_kst": "12/01 21:08",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026125182/0001213900-26-125182-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "AMBR",
   "form": "6-K",
   "acc": "0001104659-26-133082",
@@ -8702,5 +8685,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1823255/000114036126046862/0001140361-26-046862-index.htm",
   "seen_kst": "2026-12-05 02:32"
+ },
+ {
+  "ticker": "MINE",
+  "form": "6-K",
+  "acc": "0001104659-26-134711",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T17:31:43+00:00",
+  "accepted_kst": "12/05 02:31",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "to this Report on Form 6-K is hereby incorporated by reference as an exhibit to the Registration Statement on Form F-10 (File No. 333-295084). DOCUMENTS FILED A",
+  "url": "https://www.sec.gov/Archives/edgar/data/1823255/000110465926134711/0001104659-26-134711-index.htm",
+  "seen_kst": "2026-12-05 02:35"
  }
 ]
