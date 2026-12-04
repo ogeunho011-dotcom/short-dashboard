@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "NUR",
-  "form": "6-K",
-  "acc": "0001493152-26-054776",
-  "items": "",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:17:53+00:00",
-  "accepted_kst": "12/01 22:17",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "For immediate release NuRAN 4G Pilot Points to 62% Projected Revenue Increase; Company Targets Self-Funded 4G Upgrade of 70 Towers in Cameroon Estimated payback",
-  "url": "https://www.sec.gov/Archives/edgar/data/1680637/000149315226054776/0001493152-26-054776-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "SRTM",
   "form": "8-K",
   "acc": "0001213900-26-125205",
@@ -8692,5 +8675,22 @@
   "headline": "SHAW THOMAS J",
   "url": "https://www.sec.gov/Archives/edgar/data/946563/000117456726000005/0001174567-26-000005-index.htm",
   "seen_kst": "2026-12-05 03:10"
+ },
+ {
+  "ticker": "FSP",
+  "form": "8-K",
+  "acc": "0001104659-26-134572",
+  "items": "1.01,5.02,7.01,9.01",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T12:00:31+00:00",
+  "accepted_kst": "12/04 21:00",
+  "polarity": "neutral",
+  "label": "중요 계약 · 임원 변경 · IR 자료",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "PRESS RELEASE Franklin Street Properties Corp. 401 Edgewater Place · Suite 200 · Wakefield, Massachusetts 01880 · (781) 557-1300 · www.fspreit.com Contact: Geor",
+  "url": "https://www.sec.gov/Archives/edgar/data/1031316/000110465926134572/0001104659-26-134572-index.htm",
+  "seen_kst": "2026-12-05 03:17"
  }
 ]
