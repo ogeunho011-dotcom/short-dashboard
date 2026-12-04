@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "TPST",
-  "form": "4",
-  "acc": "0001213900-26-124971",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T21:59:09+00:00",
-  "accepted_kst": "12/01 06:59",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $1,000,000",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Angel Matthew",
-  "url": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026124971/0001213900-26-124971-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
-  "ticker": "LOOP",
-  "form": "4",
-  "acc": "0001213900-26-125033",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T22:25:32+00:00",
-  "accepted_kst": "12/01 07:25",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1504678/000121390026125033/0001213900-26-125033-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "LOOP",
   "form": "SCHEDULE 13D/A",
   "acc": "0001569866-26-000017",
@@ -8702,5 +8666,43 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000228/0000789933-26-000228-index.htm",
   "seen_kst": "2026-12-05 01:57"
+ },
+ {
+  "ticker": "ALVO",
+  "form": "6-K",
+  "acc": "0001171843-26-007899",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T12:00:05+00:00",
+  "accepted_kst": "12/04 21:00",
+  "polarity": "pos",
+  "label": "FDA 승인·허가",
+  "cats": [
+   "FDA 승인·허가"
+  ],
+  "negs": [],
+  "strength": 5,
+  "headline": "Indicate by check mark if the registrant is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1): Note: Regulation S-T Rule 101(b)(1)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326007899/0001171843-26-007899-index.htm",
+  "seen_kst": "2026-12-05 02:02"
+ },
+ {
+  "ticker": "ALVO",
+  "form": "6-K",
+  "acc": "0001171843-26-007905",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T17:00:07+00:00",
+  "accepted_kst": "12/05 02:00",
+  "polarity": "pos",
+  "label": "FDA 승인·허가",
+  "cats": [
+   "FDA 승인·허가"
+  ],
+  "negs": [],
+  "strength": 5,
+  "headline": "Indicate by check mark if the registrant is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1): Note: Regulation S-T Rule 101(b)(1)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326007905/0001171843-26-007905-index.htm",
+  "seen_kst": "2026-12-05 02:02"
  }
 ]
