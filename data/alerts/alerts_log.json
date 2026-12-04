@@ -1,50 +1,5 @@
 [
  {
-  "id": "FTFT-1793632056",
-  "ts_kst": "2026-11-03 00:07",
-  "ts_utc": "2026-11-02T15:07:36+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "FTFT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +19.8% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ FTFT 장중 급등 포착",
-  "body": "$3.497 (+19.8%) · 정규장 · 레벨 2 · 점수 36\n$3.50 넘으면 공매도 되사기 압박 ↑ · $3 다시 회복\n• 전일 대비 +19.8% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $3.180 지정가(60일선, 기준가 대비 -9.1%) · 체결 가능성 약 49% · 손익분기 $3.219\n숏 지지구간 $2.000–$2.524 · 손절 $1.749 · 1차목표 $3.500\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-08-31\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.4973,
-  "level": 2,
-  "score": 35.7,
-  "prob": 31.25,
-  "cp": 54.67839504732298,
-  "rl": 3.5,
-  "stop": 1.7486499547958374,
-  "zone": [
-   2.0,
-   2.524054968357086
-  ],
-  "bp": 3.1803,
-  "tgt": 5.0,
-  "stp": 1.7486499547958374,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-08-31"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20170612003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20170612003",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": 0.029084175094810767,
-  "graded_bars": 10
- },
- {
   "id": "ANVS-1793632056",
   "ts_kst": "2026-11-03 00:07",
   "ts_utc": "2026-11-02T15:07:36+00:00",
@@ -85578,5 +85533,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0231005003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0231005003",
   "grade": "n/a"
+ },
+ {
+  "id": "FOFO-1796414103",
+  "ts_kst": "2026-12-05 04:55",
+  "ts_utc": "2026-12-04T19:55:03+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "FOFO",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 19k (당일 평균 38.6배)"
+  ],
+  "title": "🚀 FOFO 거래량 급증",
+  "body": "$2.860 (+27.7%) · 정규장 · 레벨 3 · 점수 41\n$3.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 757만 주뿐이라 쉽게 크게 움직임\n• 5분 거래량 19k (당일 평균 38.6배)\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $2.717 지정가(기준가 $2.860의 −5%) · 체결 가능성 약 77% · 손익분기 $2.750\n숏 지지구간 $2.500–$2.750 · 손절 $2.250 · 1차목표 $3.000\n⚠ 최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/03)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.86,
+  "level": 3,
+  "score": 41.3,
+  "prob": 38.456237077877326,
+  "cp": 40.248642776989435,
+  "rl": 3.0,
+  "stop": 2.25,
+  "zone": [
+   2.5,
+   2.75
+  ],
+  "bp": 2.717,
+  "tgt": 3.0,
+  "stp": 2.25,
+  "penalties": [
+   "최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/03)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250912005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250912005",
+  "grade": "open"
  }
 ]
