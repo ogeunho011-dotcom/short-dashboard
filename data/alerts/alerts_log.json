@@ -1,49 +1,5 @@
 [
  {
-  "id": "ASUR-1793610971",
-  "ts_kst": "2026-11-02 18:16",
-  "ts_utc": "2026-11-02T09:16:11+00:00",
-  "date_et": "2026-11-02",
-  "session": "pre",
-  "ticker": "ASUR",
-  "types": [
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 75/100"
-  ],
-  "title": "🚀 ASUR 상위 확률 신호 · 커버 압력",
-  "body": "$9.315 (-0.3%) · 프리마켓 · 레벨 3 · 점수 41\n공매도 물량 대부분 손해 중, $9.75 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 20배 이상, 관심 급증\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 75/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $9.250–$9.410 · 손절 $9.000 · 1차목표 $9.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 9.3149,
-  "level": 3,
-  "score": 41.0,
-  "prob": 53.44827586206896,
-  "cp": 74.84042766505064,
-  "rl": 9.75,
-  "stop": 9.0,
-  "zone": [
-   9.25,
-   9.40999984741211
-  ],
-  "bp": null,
-  "tgt": 9.75,
-  "stp": 9.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19930804001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19930804001",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 0.027553746169218248,
-  "graded_bars": 3
- },
- {
   "id": "CLRO-1793610971",
   "ts_kst": "2026-11-02 18:16",
   "ts_utc": "2026-11-02T09:16:11+00:00",
@@ -85606,6 +85562,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210419014%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210419014",
+  "grade": "open"
+ },
+ {
+  "id": "SPWH-1796408860",
+  "ts_kst": "2026-12-05 03:27",
+  "ts_utc": "2026-12-04T18:27:40+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "SPWH",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +19.3% · 거래량 평소의 3.8배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SPWH 장중 급등 포착",
+  "body": "$1.659 (+19.3%) · 정규장 · 레벨 1 · 점수 18\n공매도 물량 대부분 손해 중, $1.67 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +19.3% · 거래량 평소의 3.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.576 지정가(기준가 $1.659의 −5%) · 체결 가능성 약 31% · 손익분기 $1.595\n숏 지지구간 $1.550–$1.600 · 손절 $1.525 · 1차목표 $1.670\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.6588,
+  "level": 1,
+  "score": 18.1,
+  "prob": 53.44827586206896,
+  "cp": 61.39180324276145,
+  "rl": 1.6699999570846558,
+  "stop": 1.5250000000000006,
+  "zone": [
+   1.5500000000000005,
+   1.6000000000000005
+  ],
+  "bp": 1.5759,
+  "tgt": 1.6699999570846558,
+  "stp": 1.5250000000000006,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140416001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140416001",
   "grade": "open"
  }
 ]
