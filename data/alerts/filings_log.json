@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "PSIX",
-  "form": "8-K",
-  "acc": "0001193125-26-483015",
-  "items": "5.02",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:35:12+00:00",
-  "accepted_kst": "12/01 22:35",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. (b)",
-  "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526483015/0001193125-26-483015-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "GDHG",
   "form": "6-K",
   "acc": "0001213900-26-125226",
@@ -8685,5 +8668,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1041368/000160207926000004/0001602079-26-000004-index.htm",
   "seen_kst": "2026-12-05 05:07"
+ },
+ {
+  "ticker": "RVSB",
+  "form": "4",
+  "acc": "0001713974-26-000004",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T20:08:06+00:00",
+  "accepted_kst": "12/05 05:08",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1041368/000171397426000004/0001713974-26-000004-index.htm",
+  "seen_kst": "2026-12-05 05:10"
  }
 ]
