@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "IPSC",
-  "form": "8-K",
-  "acc": "0001104659-26-133096",
-  "items": "7.01,9.01",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:07:59+00:00",
-  "accepted_kst": "12/01 22:07",
-  "polarity": "neutral",
-  "label": "IR 자료",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Century Therapeutics’ CNTY-308 Enters the Clinic in Phase 1 Basket Trial Across Ten B-Cell-Mediated Autoimmune Diseases CNTY-308 is a CD19-targeted CD4⁺/CD8⁺ αβ",
-  "url": "https://www.sec.gov/Archives/edgar/data/1850119/000110465926133096/0001104659-26-133096-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "NUR",
   "form": "6-K",
   "acc": "0001493152-26-054776",
@@ -8692,5 +8675,22 @@
   "headline": "Item 8.01 Other Events. As previously disclosed, on June 26, 2026, Inflection Point Acquisition Corp. VII (formerly Columbus Circle Capital Corp. II) (the “SPAC",
   "url": "https://www.sec.gov/Archives/edgar/data/1270436/000110465926134715/0001104659-26-134715-index.htm",
   "seen_kst": "2026-12-05 03:02"
+ },
+ {
+  "ticker": "RVP",
+  "form": "4",
+  "acc": "0001174567-26-000005",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T18:07:24+00:00",
+  "accepted_kst": "12/05 03:07",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $1,580 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "SHAW THOMAS J",
+  "url": "https://www.sec.gov/Archives/edgar/data/946563/000117456726000005/0001174567-26-000005-index.htm",
+  "seen_kst": "2026-12-05 03:10"
  }
 ]
