@@ -1,48 +1,5 @@
 [
  {
-  "id": "OMER-fil-0001552781-26-000531",
-  "ts_kst": "2026-10-31 06:47",
-  "ts_utc": "2026-10-30T21:47:58+00:00",
-  "date_et": "2026-10-30",
-  "session": "filing",
-  "ticker": "OMER",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K FDA 승인·허가"
-  ],
-  "title": "📢 OMER 호재 공시",
-  "body": "8-K · FDA 승인·허가 (10/31 06:01 KST)\nItem 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of \n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20091008001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20091008001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001552781-26-000531",
-   "items": "5.02,9.01",
-   "label": "FDA 승인·허가",
-   "cats": [
-    "FDA 승인·허가"
-   ],
-   "strength": 5,
-   "headline": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On",
-   "url": "https://www.sec.gov/Archives/edgar/data/1285819/000155278126000531/0001552781-26-000531-index.htm",
-   "accepted_kst": "10/31 06:01",
-   "polarity": "pos"
-  }
- },
- {
   "id": "INO-1793403961",
   "ts_kst": "2026-10-31 08:46",
   "ts_utc": "2026-10-30T23:46:01+00:00",
@@ -85623,6 +85580,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2605020004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2605020004",
+  "grade": "open"
+ },
+ {
+  "id": "QXL-1796405995",
+  "ts_kst": "2026-12-05 02:39",
+  "ts_utc": "2026-12-04T17:39:55+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "QXL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +18.6% · 거래량 평소의 5.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ QXL 장중 급등 포착",
+  "body": "$4.980 (+18.6%) · 정규장 · 레벨 2 · 점수 36\n$5.25 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증\n• 전일 대비 +18.6% · 거래량 평소의 5.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $4.852 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -2.6%) · 체결 가능성 약 83% · 손익분기 $4.911\n숏 지지구간 $4.250–$4.506 · 손절 $4.000 · 1차목표 $5.250\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.98,
+  "level": 2,
+  "score": 35.7,
+  "prob": 45.01661129568107,
+  "cp": 63.376134185768635,
+  "rl": 5.25,
+  "stop": 4.0,
+  "zone": [
+   4.25,
+   4.50550000667572
+  ],
+  "bp": 4.8524,
+  "tgt": 5.25,
+  "stp": 4.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250605004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250605004",
   "grade": "open"
  }
 ]
