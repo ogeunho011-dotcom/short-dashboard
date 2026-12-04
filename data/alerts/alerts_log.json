@@ -1,47 +1,5 @@
 [
  {
-  "id": "CAPR-1793633269",
-  "ts_kst": "2026-11-03 00:27",
-  "ts_utc": "2026-11-02T15:27:49+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "CAPR",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.5% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CAPR 장중 급등 포착",
-  "body": "$7.430 (+16.5%) · 정규장 · 레벨 1 · 점수 21\n$8.00 넘으면 공매도 되사기 압박 ↑\n• 전일 대비 +16.5% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $7.058 지정가(기준가 $7.430의 −5%) · 체결 가능성 약 50% · 손익분기 $7.144\n숏 지지구간 $5.000–$6.000 · 손절 $4.000 · 1차목표 $8.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 7.43,
-  "level": 1,
-  "score": 21.4,
-  "prob": 52.91666666666666,
-  "cp": 37.82715910315307,
-  "rl": 8.0,
-  "stop": 4.0,
-  "zone": [
-   5.0,
-   6.0
-  ],
-  "bp": 7.0585,
-  "tgt": 8.0,
-  "stp": 4.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150309001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150309001",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.09527858486663288,
-  "graded_bars": 10
- },
- {
   "id": "ABOS-1793633269",
   "ts_kst": "2026-11-03 00:27",
   "ts_utc": "2026-11-02T15:27:49+00:00",
@@ -85572,5 +85530,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171130001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171130001",
   "grade": "n/a"
+ },
+ {
+  "id": "ALVO-1796415605",
+  "ts_kst": "2026-12-05 05:20",
+  "ts_utc": "2026-12-04T20:20:05+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "ALVO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +20.4% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ALVO 장중 급등 포착",
+  "body": "$4.245 (+20.4%) · 정규장 · 레벨 1 · 점수 20\n$4.75 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 8배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +20.4% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.033 지정가(기준가 $4.245의 −5%) · 체결 가능성 약 53% · 손익분기 $4.081\n숏 지지구간 $4.000–$4.245 · 손절 $3.750 · 1차목표 $4.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.245,
+  "level": 1,
+  "score": 19.9,
+  "prob": 52.91666666666666,
+  "cp": 37.074370413384806,
+  "rl": 4.75,
+  "stop": 3.75,
+  "zone": [
+   4.0,
+   4.244999885559082
+  ],
+  "bp": 4.0327,
+  "tgt": 4.75,
+  "stp": 3.75,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220616002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220616002",
+  "grade": "open"
  }
 ]
