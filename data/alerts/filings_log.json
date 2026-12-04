@@ -1,25 +1,5 @@
 [
  {
-  "ticker": "FFR",
-  "form": "8-K",
-  "acc": "0001493152-26-054777",
-  "items": "8.01,9.01",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:30:26+00:00",
-  "accepted_kst": "12/01 22:30",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)",
-   "계약·합병 해지"
-  ],
-  "strength": 0,
-  "headline": "FF EAI Robotics Ecosystem (FFR) Announces Termination of Unused $10 Million Common Stock Purchase Agreement (an “equity line of credit” or “ELOC”) with Horberg",
-  "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226054777/0001493152-26-054777-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "BIAF",
   "form": "8-K",
   "acc": "0001493152-26-054778",
@@ -8692,5 +8672,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1398733/000121465926015090/0001214659-26-015090-index.htm",
   "seen_kst": "2026-12-05 04:17"
+ },
+ {
+  "ticker": "PHOS",
+  "form": "6-K",
+  "acc": "0001753926-26-002337",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T19:17:24+00:00",
+  "accepted_kst": "12/05 04:17",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "First Phosphate Announces Engagement of Investor Relations Firms Saguenay, Quebec – December 2, 2026 – First Phosphate Corp. (“ First Phosphate ” or the “ Compa",
+  "url": "https://www.sec.gov/Archives/edgar/data/1490078/000175392626002337/0001753926-26-002337-index.htm",
+  "seen_kst": "2026-12-05 04:20"
  }
 ]
