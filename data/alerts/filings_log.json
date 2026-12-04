@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "BGL",
-  "form": "6-K",
-  "acc": "0001213900-26-125194",
-  "items": "",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:00:01+00:00",
-  "accepted_kst": "12/01 22:00",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할"
-  ],
-  "strength": 0,
-  "headline": "Blue Gold Shareholders Approve Resolutions at Extraordinary General Meeting",
-  "url": "https://www.sec.gov/Archives/edgar/data/2019435/000121390026125194/0001213900-26-125194-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "TRUG",
   "form": "8-K",
   "acc": "0001493152-26-054772",
@@ -8700,5 +8681,22 @@
   "headline": "Berry Shell Knox",
   "url": "https://www.sec.gov/Archives/edgar/data/932781/000093278126000057/0000932781-26-000057-index.htm",
   "seen_kst": "2026-12-05 02:42"
+ },
+ {
+  "ticker": "CWBC",
+  "form": "4",
+  "acc": "0001628280-26-077381",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T17:43:22+00:00",
+  "accepted_kst": "12/05 02:43",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $93,450 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "BARTLEIN ROBERT",
+  "url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077381/0001628280-26-077381-index.htm",
+  "seen_kst": "2026-12-05 02:45"
  }
 ]
