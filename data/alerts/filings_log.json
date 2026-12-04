@@ -1,25 +1,6 @@
 [
  {
   "ticker": "LOOP",
-  "form": "4",
-  "acc": "0001733547-26-000004",
-  "items": "",
-  "filed": "2026-11-30",
-  "accepted": "2026-11-30T23:00:06+00:00",
-  "accepted_kst": "12/01 08:00",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $121,021",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "GEYGAN JEFFREY RICHART",
-  "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
-  "ticker": "LOOP",
   "form": "4/A",
   "acc": "0001733547-26-000006",
   "items": "",
@@ -8704,5 +8685,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000230/0000789933-26-000230-index.htm",
   "seen_kst": "2026-12-05 02:04"
+ },
+ {
+  "ticker": "NC",
+  "form": "4",
+  "acc": "0000789933-26-000235",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T17:11:55+00:00",
+  "accepted_kst": "12/05 02:11",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000235/0000789933-26-000235-index.htm",
+  "seen_kst": "2026-12-05 02:15"
  }
 ]
