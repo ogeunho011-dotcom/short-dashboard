@@ -1,47 +1,5 @@
 [
  {
-  "id": "PLCE-1793631295",
-  "ts_kst": "2026-11-02 23:54",
-  "ts_utc": "2026-11-02T14:54:55+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "PLCE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.7% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PLCE 장중 급등 포착",
-  "body": "$0.490 (+16.7%) · 정규장 · 레벨 1 · 점수 9\n$1 미만, 상장폐지 주의\n• 전일 대비 +16.7% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.466 지정가(기준가 $0.490의 −5%) · 체결 가능성 약 81% · 손익분기 $0.471\n숏 지지구간 $0.343–$0.490 · 손절 $0.245 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.49,
-  "level": 1,
-  "score": 8.7,
-  "prob": 31.25,
-  "cp": 43.428550030296826,
-  "rl": 0.75,
-  "stop": 0.24500000476837158,
-  "zone": [
-   0.34300000667572017,
-   0.49000000953674316
-  ],
-  "bp": 0.4655,
-  "tgt": 0.75,
-  "stp": 0.24500000476837158,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19970919001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19970919001",
-  "grade": "miss",
-  "grade_day": 2,
-  "grade_ret": -0.5059999902686294,
-  "graded_bars": 2
- },
- {
   "id": "GSIW-1793631902",
   "ts_kst": "2026-11-03 00:05",
   "ts_utc": "2026-11-02T15:05:02+00:00",
@@ -85578,6 +85536,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19961211001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19961211001",
+  "grade": "open"
+ },
+ {
+  "id": "QXL-1796413205",
+  "ts_kst": "2026-12-05 04:40",
+  "ts_utc": "2026-12-04T19:40:05+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "QXL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +19.9% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ QXL 장중 급등 포착",
+  "body": "$5.035 (+19.9%) · 정규장 · 레벨 3 · 점수 42\n$5.25 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 6배 이상, 관심 급증\n• 전일 대비 +19.9% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 46%\n추천 매수가 $4.852 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -3.6%) · 체결 가능성 약 79% · 손익분기 $4.911\n숏 지지구간 $4.250–$4.525 · 손절 $4.000 · 1차목표 $5.250\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 5.035,
+  "level": 3,
+  "score": 42.2,
+  "prob": 45.57689457452576,
+  "cp": 64.15974866363953,
+  "rl": 5.25,
+  "stop": 4.0,
+  "zone": [
+   4.25,
+   4.5247499465942385
+  ],
+  "bp": 4.8524,
+  "tgt": 5.25,
+  "stp": 4.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250605004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250605004",
   "grade": "open"
  }
 ]
