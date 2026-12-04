@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BTQ",
-  "form": "6-K",
-  "acc": "0001279569-26-001109",
-  "items": "",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:29:38+00:00",
-  "accepted_kst": "12/01 22:29",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "BTQ Technologies CEO Calls for Crypto-Agile Hardware and Networks Following CIRG Assessment of Anthropic's Lattice Cryptography Findings Open letter examines CI",
-  "url": "https://www.sec.gov/Archives/edgar/data/1821866/000127956926001109/0001279569-26-001109-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "MRM",
   "form": "6-K",
   "acc": "0001193125-26-483004",
@@ -8692,5 +8675,24 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1090009/000109000926000112/0001090009-26-000112-index.htm",
   "seen_kst": "2026-12-05 03:47"
+ },
+ {
+  "ticker": "NBBK",
+  "form": "4",
+  "acc": "0001104659-26-134740",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T19:01:21+00:00",
+  "accepted_kst": "12/05 04:01",
+  "polarity": "pos",
+  "label": "내부자 장내 매수 $103,600",
+  "cats": [
+   "내부자 장내 매수"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "CAMPANELLI JOSEPH P",
+  "url": "https://www.sec.gov/Archives/edgar/data/1979330/000110465926134740/0001104659-26-134740-index.htm",
+  "seen_kst": "2026-12-05 04:02"
  }
 ]
