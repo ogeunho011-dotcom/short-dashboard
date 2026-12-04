@@ -1,51 +1,5 @@
 [
  {
-  "id": "NXH-1793631295",
-  "ts_kst": "2026-11-02 23:54",
-  "ts_utc": "2026-11-02T14:54:55+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "NXH",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.6% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ NXH 장중 급등 포착",
-  "body": "$1.815 (+18.6%) · 정규장 · 레벨 1 · 점수 8\n$2.00 넘으면 공매도 되사기 압박 ↑ · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +18.6% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.724 지정가(기준가 $1.815의 −5%) · 체결 가능성 약 58% · 손익분기 $1.745\n숏 지지구간 $1.250–$1.500 · 손절 $1.000 · 1차목표 $2.000\n⚠ 424B 증자 설명서 2건 (30일 내, 최근 10/06)\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.815,
-  "level": 1,
-  "score": 8.2,
-  "prob": 47.808764940239065,
-  "cp": 32.59794053614458,
-  "rl": 2.0,
-  "stop": 1.0,
-  "zone": [
-   1.25,
-   1.5
-  ],
-  "bp": 1.7243,
-  "tgt": 2.0,
-  "stp": 1.0,
-  "penalties": [
-   "424B 증자 설명서 2건 (30일 내, 최근 10/06)",
-   "역분할 관련 8-K (90일 내)",
-   "희석 위험 75/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20020530001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20020530001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.3531074695429526,
-  "graded_bars": 10
- },
- {
   "id": "PLCE-1793631295",
   "ts_kst": "2026-11-02 23:54",
   "ts_utc": "2026-11-02T14:54:55+00:00",
@@ -85583,6 +85537,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250701002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250701002",
+  "grade": "open"
+ },
+ {
+  "id": "HIHO-1796413054",
+  "ts_kst": "2026-12-05 04:37",
+  "ts_utc": "2026-12-04T19:37:34+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "HIHO",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 68k (당일 평균 5.2배)"
+  ],
+  "title": "🚀 HIHO 거래량 급증",
+  "body": "$0.862 (+25.9%) · 정규장 · 레벨 3 · 점수 45\n$0.900 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 463만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 5분 거래량 68k (당일 평균 5.2배)\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.819 지정가(기준가 $0.862의 −5%) · 체결 가능성 약 83% · 손익분기 $0.829\n숏 지지구간 $0.700–$0.800 · 손절 $0.650 · 1차목표 $0.900\n⚠ 최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/03)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.8621,
+  "level": 3,
+  "score": 44.9,
+  "prob": 31.25,
+  "cp": 30.56003311534787,
+  "rl": 0.9,
+  "stop": 0.65,
+  "zone": [
+   0.7000000000000001,
+   0.8
+  ],
+  "bp": 0.819,
+  "tgt": 0.9,
+  "stp": 0.65,
+  "penalties": [
+   "최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/03)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19961211001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19961211001",
   "grade": "open"
  }
 ]
