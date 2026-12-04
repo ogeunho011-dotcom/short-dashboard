@@ -1,44 +1,5 @@
 [
  {
-  "id": "WETO-1793632505",
-  "ts_kst": "2026-11-03 00:15",
-  "ts_utc": "2026-11-02T15:15:05+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "WETO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "5분 +12.6% 급변 · 전일 대비 +30.9% — 추격 매수 주의"
-  ],
-  "title": "⚡ WETO 장중 급등 포착",
-  "body": "$0.969 (+30.9%) · 정규장 · 레벨 2 · 점수 29\n갭 상승 후 버티는 중 · $1 미만, 상장폐지 주의\n• 5분 +12.6% 급변 · 전일 대비 +30.9% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.957 지정가(20일선, 기준가 대비 -1.2%) · 체결 가능성 약 85% · 손익분기 $0.969\n숏 지지구간 $0.678–$0.969 · 손절 $0.484 · 1차목표 $1.460\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.9688,
-  "level": 2,
-  "score": 29.4,
-  "prob": 21.428571428571427,
-  "cp": 2.0,
-  "rl": 10.0,
-  "stop": 0.4844000041484833,
-  "zone": [
-   0.6781600058078765,
-   0.9688000082969666
-  ],
-  "bp": 0.957,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250227006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250227006",
-  "grade": "n/a"
- },
- {
   "id": "ULCC-1793632662",
   "ts_kst": "2026-11-03 00:17",
   "ts_utc": "2026-11-02T15:17:42+00:00",
@@ -85571,6 +85532,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230327002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230327002",
+  "grade": "open"
+ },
+ {
+  "id": "FSP-1796414708",
+  "ts_kst": "2026-12-05 05:05",
+  "ts_utc": "2026-12-04T20:05:08+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "FSP",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +21.9% · 거래량 평소의 7.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ FSP 장중 급등 포착",
+  "body": "$0.468 (+21.9%) · 정규장 · 레벨 1 · 점수 18\n공매도 물량 대부분 손해 중, $0.480 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 13배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +21.9% · 거래량 평소의 7.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.445 지정가(기준가 $0.468의 −5%) · 체결 가능성 약 44% · 손익분기 $0.450\n숏 지지구간 $0.420–$0.437 · 손절 $0.410 · 1차목표 $0.480\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4681,
+  "level": 1,
+  "score": 18.2,
+  "prob": 53.44827586206896,
+  "cp": 64.08636527592311,
+  "rl": 0.48000000000000015,
+  "stop": 0.4100000000000001,
+  "zone": [
+   0.4200000000000001,
+   0.4368350039720536
+  ],
+  "bp": 0.4447,
+  "tgt": 0.48000000000000015,
+  "stp": 0.4100000000000001,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
