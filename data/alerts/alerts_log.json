@@ -1,47 +1,5 @@
 [
  {
-  "id": "PERI-1793631165",
-  "ts_kst": "2026-11-02 23:52",
-  "ts_utc": "2026-11-02T14:52:45+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "PERI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +30.9% · 거래량 평소의 132.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PERI 장중 급등 포착",
-  "body": "$11.390 (+30.9%) · 정규장 · 레벨 2 · 점수 28\n공매도 물량 대부분 손해 중, $11.50 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 21배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +30.9% · 거래량 평소의 132.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $11.250–$11.390 · 손절 $11.125 · 1차목표 $11.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 11.39,
-  "level": 2,
-  "score": 27.5,
-  "prob": 53.44827586206896,
-  "cp": 70.12232083085655,
-  "rl": 11.5,
-  "stop": 11.125,
-  "zone": [
-   11.25,
-   11.390000343322754
-  ],
-  "bp": null,
-  "tgt": 11.5,
-  "stp": 11.125,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20060131002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20060131002",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.029266022827041265,
-  "graded_bars": 10
- },
- {
   "id": "NXH-1793631295",
   "ts_kst": "2026-11-02 23:54",
   "ts_utc": "2026-11-02T14:54:55+00:00",
@@ -85584,6 +85542,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230315002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230315002",
+  "grade": "open"
+ },
+ {
+  "id": "GRAN-1796412758",
+  "ts_kst": "2026-12-05 04:32",
+  "ts_utc": "2026-12-04T19:32:38+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "GRAN",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +40.0% · 거래량 평소의 17.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ GRAN 장중 급등 포착",
+  "body": "$1.890 (+40.0%) · 정규장 · 레벨 3 · 점수 49\n공매도 물량 대부분 손해 중, $2.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 471만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +40.0% · 거래량 평소의 17.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.795 지정가(기준가 $1.890의 −5%) · 체결 가능성 약 71% · 손익분기 $1.817\n숏 지지구간 $1.800–$1.890 · 손절 $1.700 · 1차목표 $2.000\n⚠ 최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/04)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.8899,
+  "level": 3,
+  "score": 49.1,
+  "prob": 47.808764940239065,
+  "cp": 62.9501920839431,
+  "rl": 2.0,
+  "stop": 1.6999999999999997,
+  "zone": [
+   1.7999999999999998,
+   1.8898999691009521
+  ],
+  "bp": 1.7954,
+  "tgt": 2.0,
+  "stp": 1.6999999999999997,
+  "penalties": [
+   "최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/04)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250701002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250701002",
   "grade": "open"
  }
 ]
