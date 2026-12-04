@@ -1,23 +1,6 @@
 [
  {
   "ticker": "AIRI",
-  "form": "8-K",
-  "acc": "0001213900-26-125178",
-  "items": "8.01,9.01",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T12:02:01+00:00",
-  "accepted_kst": "12/01 21:02",
-  "polarity": "neutral",
-  "label": "기타 중요 사항",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "TENAX AEROSPACE ACQUISITION, LLC November 25, 2026 Air Industries Group 1460 Fifth Avenue Bay Shore, New York 11706 Attention: Scott Glassman, Acting Chief Exec",
-  "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026125178/0001213900-26-125178-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
-  "ticker": "AIRI",
   "form": "425",
   "acc": "0001213900-26-125180",
   "items": "",
@@ -8702,5 +8685,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000239/0000789933-26-000239-index.htm",
   "seen_kst": "2026-12-05 02:22"
+ },
+ {
+  "ticker": "NC",
+  "form": "4",
+  "acc": "0000789933-26-000241",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T17:24:19+00:00",
+  "accepted_kst": "12/05 02:24",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000241/0000789933-26-000241-index.htm",
+  "seen_kst": "2026-12-05 02:27"
  }
 ]

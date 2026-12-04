@@ -1,47 +1,5 @@
 [
  {
-  "id": "CHOW-1793394151",
-  "ts_kst": "2026-10-31 06:02",
-  "ts_utc": "2026-10-30T21:02:31+00:00",
-  "date_et": "2026-10-30",
-  "session": "post",
-  "ticker": "CHOW",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 CHOW 상위 확률 신호",
-  "body": "$4.085 (+91.8%) · 애프터마켓 · 레벨 4 · 점수 55\n공매도 물량 대부분 손해 중, $5.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 42배 이상, 관심 급증\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.881 지정가(기준가 $4.085의 −5%) · 체결 가능성 약 75% · 손익분기 $3.928\n숏 지지구간 $3.500–$4.000 · 손절 $3.250 · 1차목표 $5.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.0849,
-  "level": 4,
-  "score": 55.3,
-  "prob": 53.07232261779554,
-  "cp": 62.48179849589178,
-  "rl": 5.0,
-  "stop": 3.25,
-  "zone": [
-   3.5,
-   4.0
-  ],
-  "bp": 3.8807,
-  "tgt": 5.0,
-  "stp": 3.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FAMX0250916003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FAMX0250916003",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.07603382141170056,
-  "graded_bars": 2
- },
- {
   "id": "SLGB-1793394151",
   "ts_kst": "2026-10-31 06:02",
   "ts_utc": "2026-10-30T21:02:31+00:00",
@@ -85626,6 +85584,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2609010014%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2609010014",
+  "grade": "open"
+ },
+ {
+  "id": "BDRX-1796405277",
+  "ts_kst": "2026-12-05 02:27",
+  "ts_utc": "2026-12-04T17:27:57+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "BDRX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +20.0% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ BDRX 장중 급등 포착",
+  "body": "$2.700 (+20.0%) · 정규장 · 레벨 2 · 점수 32\n오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +20.0% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $2.565 지정가(기준가 $2.700의 −5%) · 체결 가능성 약 66% · 손익분기 $2.596\n숏 지지구간 $2.500–$2.700 · 손절 $2.250 · 1차목표 $4.500\n⚠ 역분할 2026-10-26\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.7,
+  "level": 2,
+  "score": 32.5,
+  "prob": 28.643216080402006,
+  "cp": 22.371536295448834,
+  "rl": 4.5,
+  "stop": 2.25,
+  "zone": [
+   2.5,
+   2.700000047683716
+  ],
+  "bp": 2.565,
+  "tgt": 4.5,
+  "stp": 2.25,
+  "penalties": [
+   "역분할 2026-10-26",
+   "희석 위험 65/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230327002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230327002",
   "grade": "open"
  }
 ]
