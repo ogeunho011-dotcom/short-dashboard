@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "ABTC",
-  "form": "8-K",
-  "acc": "0001193125-26-482829",
-  "items": "1.01,1.02,7.01,9.01",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T11:30:16+00:00",
-  "accepted_kst": "12/01 20:30",
-  "polarity": "neg",
-  "label": "중요 계약 해지(항목 1.02)",
-  "cats": [],
-  "negs": [
-   "중요 계약 해지(항목 1.02)"
-  ],
-  "strength": 0,
-  "headline": "EX-99.1 4 abtc-ex99_1.htm EX-99.1 American Bitcoin Announces up to ~$460M Transaction to Monetize Site Interests, Retain Its Mining Fleet and Gain Operating Aut",
-  "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "AIRI",
   "form": "8-K",
   "acc": "0001213900-26-125178",
@@ -8704,5 +8685,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000238/0000789933-26-000238-index.htm",
   "seen_kst": "2026-12-05 02:17"
+ },
+ {
+  "ticker": "NC",
+  "form": "4",
+  "acc": "0000789933-26-000239",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T17:20:12+00:00",
+  "accepted_kst": "12/05 02:20",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000239/0000789933-26-000239-index.htm",
+  "seen_kst": "2026-12-05 02:22"
  }
 ]
