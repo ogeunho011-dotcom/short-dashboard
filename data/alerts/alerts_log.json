@@ -1,47 +1,5 @@
 [
  {
-  "id": "GNTA-1793633860",
-  "ts_kst": "2026-11-03 00:37",
-  "ts_utc": "2026-11-02T15:37:40+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "GNTA",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +17.3% · 거래량 평소의 68.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ GNTA 장중 급등 포착",
-  "body": "$0.725 (+17.3%) · 정규장 · 레벨 1 · 점수 19\n$0.800 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 16배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +17.3% · 거래량 평소의 68.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.675 지정가(20일선, 기준가 대비 -6.9%) · 체결 가능성 약 32% · 손익분기 $0.683\n숏 지지구간 $0.600–$0.700 · 손절 $0.550 · 1차목표 $0.800\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.7247,
-  "level": 1,
-  "score": 18.8,
-  "prob": 45.01661129568107,
-  "cp": 28.620385692665216,
-  "rl": 0.7999999999999999,
-  "stop": 0.5499999999999999,
-  "zone": [
-   0.6,
-   0.7
-  ],
-  "bp": 0.675,
-  "tgt": 0.7999999999999999,
-  "stp": 0.5499999999999999,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211214006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211214006",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.07072140794703763,
-  "graded_bars": 2
- },
- {
   "id": "GITS-1793634010",
   "ts_kst": "2026-11-03 00:40",
   "ts_utc": "2026-11-02T15:40:10+00:00",
@@ -85568,5 +85526,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140512002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140512002",
   "grade": "open"
+ },
+ {
+  "id": "FGL-1796417109",
+  "ts_kst": "2026-12-05 05:45",
+  "ts_utc": "2026-12-04T20:45:09+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "FGL",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 1,741k (당일 평균 410.6배)"
+  ],
+  "title": "🚀 FGL 거래량 급증",
+  "body": "$1.950 (+67.1%) · 정규장 · 레벨 3 · 점수 44\n시장에 도는 주식 173만 주뿐이라 쉽게 크게 움직임 · 한 달 고점 돌파\n• 5분 거래량 1,741k (당일 평균 410.6배)\n10일 내 셋업 성공 확률(보정): 27%\n추천 매수가 $1.853 지정가(기준가 $1.950의 −5%) · 체결 가능성 약 76% · 손익분기 $1.875\n숏 지지구간 $1.365–$1.950 · 손절 $0.975 · 1차목표 $1.970\n⚠ 최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/03)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.9501,
+  "level": 3,
+  "score": 44.4,
+  "prob": 26.97488482713977,
+  "cp": 22.0,
+  "rl": 30.0,
+  "stop": 0.9750499725341797,
+  "zone": [
+   1.3650699615478514,
+   1.9500999450683594
+  ],
+  "bp": 1.8526,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (12/03)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241023004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241023004",
+  "grade": "n/a"
  }
 ]
