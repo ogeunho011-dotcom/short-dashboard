@@ -1,47 +1,5 @@
 [
  {
-  "id": "GITS-1793634010",
-  "ts_kst": "2026-11-03 00:40",
-  "ts_utc": "2026-11-02T15:40:10+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "GITS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.7% · 거래량 평소의 10.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ GITS 장중 급등 포착",
-  "body": "$1.900 (+18.7%) · 정규장 · 레벨 2 · 점수 31\n$1.90 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 420만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +18.7% · 거래량 평소의 10.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.834 지정가(60일선, 기준가 대비 -3.5%) · 체결 가능성 약 69% · 손익분기 $1.856\n숏 지지구간 $1.700–$1.800 · 손절 $1.600 · 1차목표 $1.900\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.8999,
-  "level": 2,
-  "score": 31.0,
-  "prob": 38.456237077877326,
-  "cp": 31.340867232886012,
-  "rl": 1.9000000000000008,
-  "stop": 1.6000000000000005,
-  "zone": [
-   1.7000000000000006,
-   1.8000000000000007
-  ],
-  "bp": 1.8335,
-  "tgt": 2.300000000000001,
-  "stp": 1.6000000000000005,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230801002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230801002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.16385041317964077,
-  "graded_bars": 1
- },
- {
   "id": "BESS-1793634452",
   "ts_kst": "2026-11-03 00:47",
   "ts_utc": "2026-11-02T15:47:32+00:00",
@@ -85566,6 +85524,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241023004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241023004",
+  "grade": "n/a"
+ },
+ {
+  "id": "NCI-1796417262",
+  "ts_kst": "2026-12-05 05:47",
+  "ts_utc": "2026-12-04T20:47:42+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "NCI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.5% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ NCI 장중 급등 포착",
+  "body": "$3.780 (+23.5%) · 정규장 · 레벨 2 · 점수 31\n시장에 도는 주식 29만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 7배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +23.5% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $3.591 지정가(기준가 $3.780의 −5%) · 체결 가능성 약 78% · 손익분기 $3.634\n숏 지지구간 $2.646–$3.780 · 손절 $1.890 · 1차목표 $10.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/17)\n⚠ 역분할 2026-11-10\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.78,
+  "level": 2,
+  "score": 31.2,
+  "prob": 24.587706146926536,
+  "cp": 23.086190873860065,
+  "rl": 10.0,
+  "stop": 1.8899999856948853,
+  "zone": [
+   2.645999979972839,
+   3.7799999713897705
+  ],
+  "bp": 3.591,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/17)",
+   "역분할 2026-11-10"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240423003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240423003",
   "grade": "n/a"
  }
 ]
