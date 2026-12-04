@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "DJT",
-  "form": "425",
-  "acc": "0001437749-26-038510",
-  "items": "",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:46:25+00:00",
-  "accepted_kst": "12/01 22:46",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038510/0001437749-26-038510-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "RGNT",
   "form": "6-K",
   "acc": "0001493152-26-054787",
@@ -8683,5 +8666,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/76282/000162828026077419/0001628280-26-077419-index.htm",
   "seen_kst": "2026-12-05 05:35"
+ },
+ {
+  "ticker": "JAGX",
+  "form": "S-8",
+  "acc": "0001193125-26-488263",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T20:25:29+00:00",
+  "accepted_kst": "12/05 05:25",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526488263/0001193125-26-488263-index.htm",
+  "seen_kst": "2026-12-05 05:37"
  }
 ]
