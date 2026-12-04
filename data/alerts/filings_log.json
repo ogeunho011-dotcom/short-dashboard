@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "SRTM",
-  "form": "8-K",
-  "acc": "0001213900-26-125205",
-  "items": "2.02,9.01",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:19:01+00:00",
-  "accepted_kst": "12/01 22:19",
-  "polarity": "neutral",
-  "label": "실적",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Stratum Reports Improved Third Quarter 2026 Operating Performance as it Advances Strategy to Build Recurring AI Infrastructure Revenue Third Quarter Operating L",
-  "url": "https://www.sec.gov/Archives/edgar/data/1879403/000121390026125205/0001213900-26-125205-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "MBRX",
   "form": "8-K",
   "acc": "0001437749-26-038502",
@@ -8692,5 +8675,22 @@
   "headline": "PRESS RELEASE Franklin Street Properties Corp. 401 Edgewater Place · Suite 200 · Wakefield, Massachusetts 01880 · (781) 557-1300 · www.fspreit.com Contact: Geor",
   "url": "https://www.sec.gov/Archives/edgar/data/1031316/000110465926134572/0001104659-26-134572-index.htm",
   "seen_kst": "2026-12-05 03:17"
+ },
+ {
+  "ticker": "MIRA",
+  "form": "8-K",
+  "acc": "0001493152-26-055248",
+  "items": "7.01,9.01",
+  "filed": "2026-12-03",
+  "accepted": "2026-12-03T21:01:43+00:00",
+  "accepted_kst": "12/04 06:01",
+  "polarity": "neutral",
+  "label": "IR 자료",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "MIRA Pharmaceuticals Reports Favorable Human Blood Stability and Metabolism Results for MIRA-55, Its Oral Non-Opioid Drug Candidate for Inflammatory Pain New Fi",
+  "url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226055248/0001493152-26-055248-index.htm",
+  "seen_kst": "2026-12-05 03:37"
  }
 ]
