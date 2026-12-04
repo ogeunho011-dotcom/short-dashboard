@@ -1,47 +1,5 @@
 [
  {
-  "id": "CWD-1793632822",
-  "ts_kst": "2026-11-03 00:20",
-  "ts_utc": "2026-11-02T15:20:22+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "CWD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.9% · 거래량 평소의 4.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CWD 장중 급등 포착",
-  "body": "$0.498 (+16.9%) · 정규장 · 레벨 1 · 점수 21\n시장에 도는 주식 1,038만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +16.9% · 거래량 평소의 4.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.473 지정가(기준가 $0.498의 −5%) · 체결 가능성 약 53% · 손익분기 $0.479\n숏 지지구간 $0.400–$0.450 · 손절 $0.375 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.498,
-  "level": 1,
-  "score": 20.6,
-  "prob": 28.643216080402006,
-  "cp": 7.854364128010078,
-  "rl": 0.75,
-  "stop": 0.375,
-  "zone": [
-   0.4,
-   0.45
-  ],
-  "bp": 0.4731,
-  "tgt": 0.75,
-  "stp": 0.375,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230517004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230517004",
-  "grade": "miss",
-  "grade_day": 9,
-  "grade_ret": -0.2529879518072289,
-  "graded_bars": 9
- },
- {
   "id": "CAPR-1793633269",
   "ts_kst": "2026-11-03 00:27",
   "ts_utc": "2026-11-02T15:27:49+00:00",
@@ -85571,5 +85529,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230330007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230330007",
   "grade": "open"
+ },
+ {
+  "id": "BOXL-1796415305",
+  "ts_kst": "2026-12-05 05:15",
+  "ts_utc": "2026-12-04T20:15:05+00:00",
+  "date_et": "2026-12-04",
+  "session": "regular",
+  "ticker": "BOXL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.2% · 거래량 평소의 27.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ BOXL 장중 급등 포착",
+  "body": "$0.314 (+17.2%) · 정규장 · 레벨 2 · 점수 36\n공매도 물량 대부분 손해 중 · 시장에 도는 주식 84만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +17.2% · 거래량 평소의 27.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 42%\n추천 매수가 $0.298 지정가(기준가 $0.314의 −5%) · 체결 가능성 약 85% · 손익분기 $0.302\n숏 지지구간 $0.220–$0.314 · 손절 $0.157 · 1차목표 $0.471\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/20)\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.314,
+  "level": 2,
+  "score": 36.2,
+  "prob": 41.509433962264154,
+  "cp": 32.896984832885934,
+  "rl": 1.0,
+  "stop": 0.15700000524520874,
+  "zone": [
+   0.21980000734329222,
+   0.3140000104904175
+  ],
+  "bp": 0.2983,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/20)",
+   "역분할 관련 8-K (90일 내)",
+   "희석 위험 75/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171130001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171130001",
+  "grade": "n/a"
  }
 ]
