@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BIAF",
-  "form": "8-K",
-  "acc": "0001493152-26-054778",
-  "items": "8.01,9.01",
-  "filed": "2026-12-01",
-  "accepted": "2026-12-01T13:30:27+00:00",
-  "accepted_kst": "12/01 22:30",
-  "polarity": "neutral",
-  "label": "기타 중요 사항",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "News Release bioAffinity Technologies Receives Notice of Allowance for Canadian Patent Expanding Global Protection of Method under Development to Treat Multiple",
-  "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/0001493152-26-054778-index.htm",
-  "seen_kst": "2026-12-02 01:03"
- },
- {
   "ticker": "NRSN",
   "form": "6-K",
   "acc": "0001213900-26-125222",
@@ -8689,5 +8672,22 @@
   "headline": "First Phosphate Announces Engagement of Investor Relations Firms Saguenay, Quebec – December 2, 2026 – First Phosphate Corp. (“ First Phosphate ” or the “ Compa",
   "url": "https://www.sec.gov/Archives/edgar/data/1490078/000175392626002337/0001753926-26-002337-index.htm",
   "seen_kst": "2026-12-05 04:20"
+ },
+ {
+  "ticker": "NEGG",
+  "form": "4",
+  "acc": "0001493152-26-055383",
+  "items": "",
+  "filed": "2026-12-04",
+  "accepted": "2026-12-04T19:51:02+00:00",
+  "accepted_kst": "12/05 04:51",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1474627/000149315226055383/0001493152-26-055383-index.htm",
+  "seen_kst": "2026-12-05 04:52"
  }
 ]
