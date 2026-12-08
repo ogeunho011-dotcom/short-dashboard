@@ -1,39 +1,5 @@
 [
  {
-  "ticker": "NVCR",
-  "form": "8-K",
-  "acc": "0001645113-26-000088",
-  "items": "7.01,9.01",
-  "filed": "2026-12-03",
-  "accepted": "2026-12-03T12:00:25+00:00",
-  "accepted_kst": "12/03 21:00",
-  "polarity": "neutral",
-  "label": "IR 자료",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 7.01 Regulation FD Disclosure. On December 3, 2026, NovoCure Limited (“Novocure”) issued a press release announcing that it has completed enrollment in the",
-  "url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000088/0001645113-26-000088-index.htm",
-  "seen_kst": "2026-12-03 21:03"
- },
- {
-  "ticker": "AVR",
-  "form": "8-K",
-  "acc": "0001140361-26-046727",
-  "items": "5.07",
-  "filed": "2026-12-03",
-  "accepted": "2026-12-03T12:01:21+00:00",
-  "accepted_kst": "12/03 21:01",
-  "polarity": "neutral",
-  "label": "주총 결과",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.07 Submission of Matters to a Vote of Security Holders On December 2, 2026, Anteris Technologies Global Corp. (the “Company”) held its Annual Meeting of",
-  "url": "https://www.sec.gov/Archives/edgar/data/2011514/000114036126046727/0001140361-26-046727-index.htm",
-  "seen_kst": "2026-12-03 21:03"
- },
- {
   "ticker": "FGL",
   "form": "6-K",
   "acc": "0001213900-26-126141",
@@ -8717,5 +8683,41 @@
   "headline": "is a press release dated December 7, 2026, of Diana Shipping Inc. (the \"Company\"), announcing that, through a separate wholly-owned subsidiary, it has entered i",
   "url": "https://www.sec.gov/Archives/edgar/data/1318885/000091957426008380/0000919574-26-008380-index.htm",
   "seen_kst": "2026-12-08 06:54"
+ },
+ {
+  "ticker": "CHGA",
+  "form": "S-1",
+  "acc": "0001213900-26-127362",
+  "items": "",
+  "filed": "2026-12-07",
+  "accepted": "2026-12-07T22:16:52+00:00",
+  "accepted_kst": "12/08 07:16",
+  "polarity": "neg",
+  "label": "증자 서류(S-1)",
+  "cats": [],
+  "negs": [
+   "증자 서류"
+  ],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026127362/0001213900-26-127362-index.htm",
+  "seen_kst": "2026-12-08 19:55"
+ },
+ {
+  "ticker": "LABT",
+  "form": "SCHEDULE 13G",
+  "acc": "0001213900-26-127367",
+  "items": "",
+  "filed": "2026-12-07",
+  "accepted": "2026-12-07T22:18:02+00:00",
+  "accepted_kst": "12/08 07:18",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026127367/0001213900-26-127367-index.htm",
+  "seen_kst": "2026-12-08 19:55"
  }
 ]

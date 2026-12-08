@@ -1,47 +1,5 @@
 [
  {
-  "id": "BGLC-1793641103",
-  "ts_kst": "2026-11-03 02:38",
-  "ts_utc": "2026-11-02T17:38:23+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "BGLC",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.5% · 거래량 평소의 6.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BGLC 장중 급등 포착",
-  "body": "$1.060 (+15.5%) · 정규장 · 레벨 1 · 점수 15\n$1.10 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 293만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +15.5% · 거래량 평소의 6.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.007 지정가(기준가 $1.060의 −5%) · 체결 가능성 약 34% · 손익분기 $1.019\n숏 지지구간 $0.900–$0.956 · 손절 $0.875 · 1차목표 $1.100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.0599,
-  "level": 1,
-  "score": 15.2,
-  "prob": 38.456237077877326,
-  "cp": 24.221522823606698,
-  "rl": 1.1000000000000003,
-  "stop": 0.8750000000000001,
-  "zone": [
-   0.9000000000000001,
-   0.9559650158882141
-  ],
-  "bp": 1.0069,
-  "tgt": 1.1000000000000003,
-  "stp": 0.8750000000000001,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230720001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230720001",
-  "grade": "miss",
-  "grade_day": 3,
-  "grade_ret": -0.18045041985092924,
-  "graded_bars": 3
- },
- {
   "id": "GSIW-1793641243",
   "ts_kst": "2026-11-03 02:40",
   "ts_utc": "2026-11-02T17:40:43+00:00",
@@ -62941,10 +62899,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250422002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250422002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 5
+  "grade": "hit",
+  "grade_day": 1,
+  "grade_ret": 11.562587383615625,
+  "graded_bars": 10
  },
  {
   "id": "MEDS-1795193823",
@@ -64357,10 +64315,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250422002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250422002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 5
+  "grade": "hit",
+  "grade_day": 1,
+  "grade_ret": 13.778187499242907,
+  "graded_bars": 10
  },
  {
   "id": "BNAI-1795201057",
@@ -65391,10 +65349,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250422002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250422002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 5
+  "grade": "hit",
+  "grade_day": 1,
+  "grade_ret": 12.824188985140818,
+  "graded_bars": 10
  },
  {
   "id": "LVWR-1795208402",
@@ -85690,5 +85648,44 @@
    "accepted_kst": "12/08 06:45",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "MBIO-1796727342",
+  "ts_kst": "2026-12-08 19:55",
+  "ts_utc": "2026-12-08T10:55:42+00:00",
+  "date_et": "2026-12-08",
+  "session": "pre",
+  "ticker": "MBIO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "5분 +13.8% 급변 · 전일 대비 +47.1% — 추격 매수 주의"
+  ],
+  "title": "⚡ MBIO 장중 급등 포착",
+  "body": "$0.378 (+47.1%) · 프리마켓 · 레벨 1 · 점수 13\n$0.440 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 535만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 5분 +13.8% 급변 · 전일 대비 +47.1% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.359 지정가(기준가 $0.378의 −5%) · 체결 가능성 약 60% · 손익분기 $0.364\n숏 지지구간 $0.360–$0.378 · 손절 $0.350 · 1차목표 $0.440\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.3784,
+  "level": 1,
+  "score": 12.8,
+  "prob": 31.25,
+  "cp": 25.861360150500676,
+  "rl": 0.4399999999999999,
+  "stop": 0.3499999999999999,
+  "zone": [
+   0.35999999999999993,
+   0.3784
+  ],
+  "bp": 0.3595,
+  "tgt": 0.4399999999999999,
+  "stp": 0.3499999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230404002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230404002",
+  "grade": "open"
  }
 ]
