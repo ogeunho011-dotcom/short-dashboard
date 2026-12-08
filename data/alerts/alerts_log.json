@@ -1,348 +1,5 @@
 [
  {
-  "id": "CERS-fil-0001193125-26-443646",
-  "ts_kst": "2026-11-03 06:28",
-  "ts_utc": "2026-11-02T21:28:28+00:00",
-  "date_et": "2026-11-02",
-  "session": "filing",
-  "ticker": "CERS",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 임상 성공(주요 목표 달성)"
-  ],
-  "title": "📢 CERS 호재 공시",
-  "body": "8-K · 임상 성공(주요 목표 달성) (11/03 06:07 KST)\nCerus Corporation Announces Third Quarter 2026 Financial Results Third quarter 2026 total revenue of $64.0 million; third quarter 2026 produ\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19970131001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19970131001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001193125-26-443646",
-   "items": "2.02,9.01",
-   "label": "임상 성공(주요 목표 달성)",
-   "cats": [
-    "임상 성공(주요 목표 달성)"
-   ],
-   "strength": 5,
-   "headline": "Cerus Corporation Announces Third Quarter 2026 Financial Results Third quarter 2026 total revenue of $64.0 million; third quarter 2026 product revenue of $57.7 ",
-   "url": "https://www.sec.gov/Archives/edgar/data/1020214/000119312526443646/0001193125-26-443646-index.htm",
-   "accepted_kst": "11/03 06:07",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "HLIT-fil-0001193125-26-443647",
-  "ts_kst": "2026-11-03 06:28",
-  "ts_utc": "2026-11-02T21:28:28+00:00",
-  "date_et": "2026-11-02",
-  "session": "filing",
-  "ticker": "HLIT",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 실적 호조·가이던스 상향"
-  ],
-  "title": "📢 HLIT 호재 공시",
-  "body": "8-K · 실적 호조·가이던스 상향 (11/03 06:07 KST)\nFOR IMMEDIATE RELEASE Harmonic Announces Third Quarter 2026 Results Revenue increased 64% year over year to $148.8 million, well above the h\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19950523001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19950523001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001193125-26-443647",
-   "items": "2.02,9.01",
-   "label": "실적 호조·가이던스 상향",
-   "cats": [
-    "실적 호조·가이던스 상향"
-   ],
-   "strength": 4,
-   "headline": "FOR IMMEDIATE RELEASE Harmonic Announces Third Quarter 2026 Results Revenue increased 64% year over year to $148.8 million, well above the high end of guidance ",
-   "url": "https://www.sec.gov/Archives/edgar/data/851310/000119312526443647/0001193125-26-443647-index.htm",
-   "accepted_kst": "11/03 06:07",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "AHRT-fil-0001569187-26-000161",
-  "ts_kst": "2026-11-03 06:28",
-  "ts_utc": "2026-11-02T21:28:28+00:00",
-  "date_et": "2026-11-02",
-  "session": "filing",
-  "ticker": "AHRT",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 자사주 매입"
-  ],
-  "title": "📢 AHRT 호재 공시",
-  "body": "8-K · 자사주 매입 (11/03 06:07 KST)\nPRESS RELEASE AH REALTY TRUST REPORTS THIRD QUARTER 2026 RESULTS GAAP Net Loss of $0.07 Per Diluted Share for the Third Quarter FFO, As Adju\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20130508001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20130508001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001569187-26-000161",
-   "items": "2.02,7.01,9.01",
-   "label": "자사주 매입",
-   "cats": [
-    "자사주 매입"
-   ],
-   "strength": 4,
-   "headline": "PRESS RELEASE AH REALTY TRUST REPORTS THIRD QUARTER 2026 RESULTS GAAP Net Loss of $0.07 Per Diluted Share for the Third Quarter FFO, As Adjusted of $0.16 Per Di",
-   "url": "https://www.sec.gov/Archives/edgar/data/1569187/000156918726000161/0001569187-26-000161-index.htm",
-   "accepted_kst": "11/03 06:07",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "SIBN-fil-0001459839-26-000084",
-  "ts_kst": "2026-11-03 06:28",
-  "ts_utc": "2026-11-02T21:28:28+00:00",
-  "date_et": "2026-11-02",
-  "session": "filing",
-  "ticker": "SIBN",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K FDA 승인·허가"
-  ],
-  "title": "📢 SIBN 호재 공시",
-  "body": "8-K · FDA 승인·허가 (11/03 06:10 KST)\nSI-BONE, Inc. Reports Financial Results for the Third Quarter 2026 and Reaffirms 2026 Revenue Guidance Delivered ~20% U.S. procedure volume \n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20181017003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20181017003",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001459839-26-000084",
-   "items": "2.02,9.01",
-   "label": "FDA 승인·허가",
-   "cats": [
-    "FDA 승인·허가"
-   ],
-   "strength": 5,
-   "headline": "SI-BONE, Inc. Reports Financial Results for the Third Quarter 2026 and Reaffirms 2026 Revenue Guidance Delivered ~20% U.S. procedure volume growth in the third",
-   "url": "https://www.sec.gov/Archives/edgar/data/1459839/000145983926000084/0001459839-26-000084-index.htm",
-   "accepted_kst": "11/03 06:10",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "HLF-fil-0001213900-26-114951",
-  "ts_kst": "2026-11-03 06:28",
-  "ts_utc": "2026-11-02T21:28:28+00:00",
-  "date_et": "2026-11-02",
-  "session": "filing",
-  "ticker": "HLF",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 자사주 매입"
-  ],
-  "title": "📢 HLF 호재 공시",
-  "body": "8-K · 자사주 매입 (11/03 06:22 KST)\nCONFIDENTIAL & PRIVILEGED Herbalife Achieves Third Quarter Net Sales Growth of 6.0%; Strong Profitability and Robust Operating Cash Flow; Fi\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20041216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20041216001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001213900-26-114951",
-   "items": "2.02,7.01,9.01",
-   "label": "자사주 매입",
-   "cats": [
-    "자사주 매입"
-   ],
-   "strength": 4,
-   "headline": "CONFIDENTIAL & PRIVILEGED Herbalife Achieves Third Quarter Net Sales Growth of 6.0%; Strong Profitability and Robust Operating Cash Flow; Fifth Consecutive Quar",
-   "url": "https://www.sec.gov/Archives/edgar/data/1180262/000121390026114951/0001213900-26-114951-index.htm",
-   "accepted_kst": "11/03 06:22",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "TOVX-1793656250",
-  "ts_kst": "2026-11-03 06:50",
-  "ts_utc": "2026-11-02T21:50:50+00:00",
-  "date_et": "2026-11-02",
-  "session": "post",
-  "ticker": "TOVX",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 TOVX 상위 확률 신호",
-  "body": "$0.190 (+11.8%) · 애프터마켓 · 레벨 3 · 점수 50\n공매도 물량 대부분 손해 중, $0.200 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.181 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -4.9%) · 체결 가능성 약 53% · 손익분기 $0.183\n숏 지지구간 $0.180–$0.190 · 손절 $0.170 · 1차목표 $0.200\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.19,
-  "level": 3,
-  "score": 49.9,
-  "prob": 53.171762556935356,
-  "cp": 57.61308850947295,
-  "rl": 0.20000000000000007,
-  "stop": 0.17000000000000004,
-  "zone": [
-   0.18000000000000005,
-   0.19
-  ],
-  "bp": 0.1807,
-  "tgt": 0.20000000000000007,
-  "stp": 0.17000000000000004,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20221013006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20221013006",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.007157901011015438,
-  "graded_bars": 2
- },
- {
-  "id": "MTUS-fil-0001193125-26-443736",
-  "ts_kst": "2026-11-03 06:50",
-  "ts_utc": "2026-11-02T21:50:52+00:00",
-  "date_et": "2026-11-02",
-  "session": "filing",
-  "ticker": "MTUS",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 계약·수주"
-  ],
-  "title": "📢 MTUS 호재 공시",
-  "body": "8-K · 계약·수주 (11/03 06:28 KST)\nMetallus Announces Third-Quarter 2026 Results • Net sales of $337.2 million, up 10% year over year; net income increased to $23.8 million fr\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140702001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140702001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001193125-26-443736",
-   "items": "2.02,7.01,9.01",
-   "label": "계약·수주",
-   "cats": [
-    "계약·수주"
-   ],
-   "strength": 4,
-   "headline": "Metallus Announces Third-Quarter 2026 Results • Net sales of $337.2 million, up 10% year over year; net income increased to $23.8 million from $8.1 million in t",
-   "url": "https://www.sec.gov/Archives/edgar/data/1598428/000119312526443736/0001193125-26-443736-index.htm",
-   "accepted_kst": "11/03 06:28",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "POM-fil-0001213900-26-114970",
-  "ts_kst": "2026-11-03 06:50",
-  "ts_utc": "2026-11-02T21:50:52+00:00",
-  "date_et": "2026-11-02",
-  "session": "filing",
-  "ticker": "POM",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "6-K 상장 유지 기준 회복"
-  ],
-  "title": "📢 POM 호재 공시",
-  "body": "6-K · 상장 유지 기준 회복 (11/03 06:30 KST)\nPOMDOCTOR LIMITED Announces Receipt of Nasdaq Notifications Regarding Continued Listing Requirements\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251008001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251008001",
-  "grade": "n/a",
-  "filing": {
-   "form": "6-K",
-   "acc": "0001213900-26-114970",
-   "items": "",
-   "label": "상장 유지 기준 회복",
-   "cats": [
-    "상장 유지 기준 회복"
-   ],
-   "strength": 4,
-   "headline": "POMDOCTOR LIMITED Announces Receipt of Nasdaq Notifications Regarding Continued Listing Requirements",
-   "url": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026114970/0001213900-26-114970-index.htm",
-   "accepted_kst": "11/03 06:30",
-   "polarity": "pos"
-  }
- },
- {
   "id": "HDSN-fil-0000921895-26-002902",
   "ts_kst": "2026-11-03 06:50",
   "ts_utc": "2026-11-02T21:50:52+00:00",
@@ -85690,6 +85347,330 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2605020004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2605020004",
+  "grade": "open"
+ },
+ {
+  "id": "PRFX-1796763097",
+  "ts_kst": "2026-12-09 05:51",
+  "ts_utc": "2026-12-08T20:51:37+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "PRFX",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 48%)"
+  ],
+  "title": "🚀 PRFX 상위 확률 신호",
+  "body": "$1.720 (+8.9%) · 정규장 · 레벨 3 · 점수 45\n공매도 물량 대부분 손해 중, $1.80 넘으면 급등 가능성 ↑ · 시장에 도는 주식 83만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.634 지정가(기준가 $1.720의 −5%) · 체결 가능성 약 64% · 손익분기 $1.654\n숏 지지구간 $1.600–$1.700 · 손절 $1.550 · 1차목표 $1.800\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.72,
+  "level": 3,
+  "score": 45.4,
+  "prob": 48.27637378083864,
+  "cp": 56.35990813810785,
+  "rl": 1.7999999999999998,
+  "stop": 1.5499999999999996,
+  "zone": [
+   1.5999999999999996,
+   1.6999999999999997
+  ],
+  "bp": 1.634,
+  "tgt": 1.7999999999999998,
+  "stp": 1.5499999999999996,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200901003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200901003",
+  "grade": "open"
+ },
+ {
+  "id": "FAMI-1796763097",
+  "ts_kst": "2026-12-09 05:51",
+  "ts_utc": "2026-12-08T20:51:37+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "FAMI",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 FAMI 상위 확률 신호",
+  "body": "$0.398 (+297.5%) · 정규장 · 레벨 3 · 점수 55\n공매도 물량 대부분 손해 중, $0.400 넘으면 급등 가능성 ↑ · 시장에 도는 주식 548만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.378 지정가(기준가 $0.398의 −5%) · 체결 가능성 약 64% · 손익분기 $0.382\n숏 지지구간 $0.320–$0.347 · 손절 $0.300 · 1차목표 $0.400\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.3975,
+  "level": 3,
+  "score": 54.8,
+  "prob": 53.44827586206896,
+  "cp": 53.36089623943789,
+  "rl": 0.4000000000000001,
+  "stop": 0.30000000000000004,
+  "zone": [
+   0.32000000000000006,
+   0.34712500292062765
+  ],
+  "bp": 0.3776,
+  "tgt": 0.4000000000000001,
+  "stp": 0.30000000000000004,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180213004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180213004",
+  "grade": "open"
+ },
+ {
+  "id": "MYSE-1796763097",
+  "ts_kst": "2026-12-09 05:51",
+  "ts_utc": "2026-12-08T20:51:37+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "MYSE",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 MYSE 상위 확률 신호",
+  "body": "$1.395 (+106.1%) · 정규장 · 레벨 4 · 점수 63\n공매도 물량 대부분 손해 중, $1.75 넘으면 급등 가능성 ↑ · 시장에 도는 주식 520만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.325 지정가(기준가 $1.395의 −5%) · 체결 가능성 약 69% · 손익분기 $1.341\n숏 지지구간 $1.250–$1.395 · 손절 $1.000 · 1차목표 $1.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.395,
+  "level": 4,
+  "score": 63.1,
+  "prob": 53.373644710936055,
+  "cp": 53.86108119393559,
+  "rl": 1.75,
+  "stop": 1.0,
+  "zone": [
+   1.25,
+   1.3949999809265137
+  ],
+  "bp": 1.3252,
+  "tgt": 1.75,
+  "stp": 1.0,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210813005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210813005",
+  "grade": "open"
+ },
+ {
+  "id": "AUID-1796763097",
+  "ts_kst": "2026-12-09 05:51",
+  "ts_utc": "2026-12-08T20:51:37+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "AUID",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +76.7% · 거래량 평소의 27.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ AUID 장중 급등 포착",
+  "body": "$0.401 (+76.7%) · 정규장 · 레벨 3 · 점수 50\n$0.550 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,672만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +76.7% · 거래량 평소의 27.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.398 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -0.9%) · 체결 가능성 약 85% · 손익분기 $0.402\n숏 지지구간 $0.400–$0.401 · 손절 $0.350 · 1차목표 $0.550\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4012,
+  "level": 3,
+  "score": 49.5,
+  "prob": 38.456237077877326,
+  "cp": 16.07665879438095,
+  "rl": 0.5500000000000002,
+  "stop": 0.35000000000000014,
+  "zone": [
+   0.40000000000000013,
+   0.40119999647140503
+  ],
+  "bp": 0.3975,
+  "tgt": 0.5500000000000002,
+  "stp": 0.35000000000000014,
+  "penalties": [
+   "희석 위험 60/100"
+  ],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210824002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210824002",
+  "grade": "open"
+ },
+ {
+  "id": "AIAI-1796763097",
+  "ts_kst": "2026-12-09 05:51",
+  "ts_utc": "2026-12-08T20:51:37+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "AIAI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +44.6% · 거래량 평소의 13.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ AIAI 장중 급등 포착",
+  "body": "$0.463 (+44.6%) · 정규장 · 레벨 3 · 점수 48\n오늘 거래량 평소의 17배 이상, 관심 급증 · 최근 회사 공시 있음 · $1 미만, 상장폐지 주의\n• 전일 대비 +44.6% · 거래량 평소의 13.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.417 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -10.0%) · 체결 가능성 약 76% · 손익분기 $0.422\n숏 지지구간 $0.324–$0.463 · 손절 $0.231 · 1차목표 $1.380\n⚠ 희석 위험 60/100\n⚠ 최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/07)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4628,
+  "level": 3,
+  "score": 48.5,
+  "prob": 38.456237077877326,
+  "cp": 21.7364546186648,
+  "rl": 1.5,
+  "stop": 0.2313999980688095,
+  "zone": [
+   0.3239599972963333,
+   0.462799996137619
+  ],
+  "bp": 0.4166,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "희석 위험 60/100",
+   "최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/07)"
+  ],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2605014001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2605014001",
+  "grade": "n/a"
+ },
+ {
+  "id": "ENLV-1796763097",
+  "ts_kst": "2026-12-09 05:51",
+  "ts_utc": "2026-12-08T20:51:37+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "ENLV",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +38.5% · 거래량 평소의 8.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ENLV 장중 급등 포착",
+  "body": "$0.889 (+38.5%) · 정규장 · 레벨 1 · 점수 19\n공매도 물량 대부분 손해 중, $1.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 10배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +38.5% · 거래량 평소의 8.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.898 지정가(60일선, 기준가 대비 +1.0%) · 체결 가능성 약 85% · 손익분기 $0.909\n숏 지지구간 $0.500–$0.750 · 손절 $0.445 · 1차목표 $1.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/17)\n⚠ 역분할 2026-10-27\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.8891,
+  "level": 1,
+  "score": 19.4,
+  "prob": 45.01661129568107,
+  "cp": 61.341301149202216,
+  "rl": 1.0,
+  "stop": 0.4445495009422302,
+  "zone": [
+   0.5,
+   0.75
+  ],
+  "bp": 0.898,
+  "tgt": 1.0,
+  "stp": 0.4445495009422302,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/17)",
+   "역분할 2026-10-27",
+   "희석 위험 85/100"
+  ],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190326002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190326002",
+  "grade": "open"
+ },
+ {
+  "id": "TROO-1796763097",
+  "ts_kst": "2026-12-09 05:51",
+  "ts_utc": "2026-12-08T20:51:37+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "TROO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +30.4% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ TROO 장중 급등 포착",
+  "body": "$1.630 (+30.4%) · 정규장 · 레벨 2 · 점수 29\n$1.80 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +30.4% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.548 지정가(기준가 $1.630의 −5%) · 체결 가능성 약 73% · 손익분기 $1.567\n숏 지지구간 $1.600–$1.630 · 손절 $1.500 · 1차목표 $1.800\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.6299,
+  "level": 2,
+  "score": 29.0,
+  "prob": 47.808764940239065,
+  "cp": 43.81158291994898,
+  "rl": 1.8000000000000007,
+  "stop": 1.5000000000000004,
+  "zone": [
+   1.6000000000000005,
+   1.6298999786376953
+  ],
+  "bp": 1.5484,
+  "tgt": 1.8000000000000007,
+  "stp": 1.5000000000000004,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211116009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211116009",
+  "grade": "open"
+ },
+ {
+  "id": "PETS-1796763097",
+  "ts_kst": "2026-12-09 05:51",
+  "ts_utc": "2026-12-08T20:51:37+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "PETS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +22.9% · 거래량 평소의 6.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ PETS 장중 급등 포착",
+  "body": "$0.947 (+22.9%) · 정규장 · 레벨 2 · 점수 32\n$1.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 9배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +22.9% · 거래량 평소의 6.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.908 지정가(20일선, 기준가 대비 -4.0%) · 체결 가능성 약 60% · 손익분기 $0.919\n숏 지지구간 $0.700–$0.800 · 손절 $0.600 · 1차목표 $1.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 최근 악재 공시: 8-K 주주 권리 변경(역분할 등)(항목 3.03) (12/03)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.9466,
+  "level": 2,
+  "score": 32.1,
+  "prob": 52.91666666666666,
+  "cp": 36.108547153714795,
+  "rl": 1.0,
+  "stop": 0.6000000000000001,
+  "zone": [
+   0.7000000000000001,
+   0.8
+  ],
+  "bp": 0.9083,
+  "tgt": 1.0,
+  "stp": 0.6000000000000001,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "최근 악재 공시: 8-K 주주 권리 변경(역분할 등)(항목 3.03) (12/03)"
+  ],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19970917001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19970917001",
   "grade": "open"
  }
 ]
