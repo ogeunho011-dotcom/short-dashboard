@@ -1,506 +1,5 @@
 [
  {
-  "id": "CRIS-1793645461",
-  "ts_kst": "2026-11-03 03:51",
-  "ts_utc": "2026-11-02T18:51:01+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "CRIS",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 40k (당일 평균 5.0배)"
-  ],
-  "title": "🚀 CRIS 거래량 급증",
-  "body": "$0.690 (+15.0%) · 정규장 · 레벨 3 · 점수 48\n$1.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 209만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 5분 거래량 40k (당일 평균 5.0배)\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.656 지정가(기준가 $0.690의 −5%) · 체결 가능성 약 70% · 손익분기 $0.664\n숏 지지구간 $0.483–$0.500 · 손절 $0.345 · 1차목표 $1.000\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.6901,
-  "level": 3,
-  "score": 47.9,
-  "prob": 28.8201743414569,
-  "cp": 5.686050419072495,
-  "rl": 1.0,
-  "stop": 0.34505000710487366,
-  "zone": [
-   0.4830700099468231,
-   0.5
-  ],
-  "bp": 0.6556,
-  "tgt": 1.0,
-  "stp": 0.34505000710487366,
-  "penalties": [
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000801001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000801001",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 0.21853267642370666,
-  "graded_bars": 5
- },
- {
-  "id": "INLF-1793645611",
-  "ts_kst": "2026-11-03 03:53",
-  "ts_utc": "2026-11-02T18:53:31+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "INLF",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +64.3% · 거래량 평소의 33.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ INLF 장중 급등 포착",
-  "body": "$0.304 (+64.3%) · 정규장 · 레벨 2 · 점수 40\n시장에 도는 주식 640만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 46배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +64.3% · 거래량 평소의 33.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.258 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -15.0%) · 체결 가능성 약 81% · 손익분기 $0.262\n숏 지지구간 $0.213–$0.304 · 손절 $0.152 · 1차목표 $0.456\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/20)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.304,
-  "level": 2,
-  "score": 39.5,
-  "prob": 21.428571428571427,
-  "cp": 2.0,
-  "rl": 1.0,
-  "stop": 0.15199999511241913,
-  "zone": [
-   0.21279999315738676,
-   0.30399999022483826
-  ],
-  "bp": 0.2584,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/20)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250102004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250102004",
-  "grade": "n/a"
- },
- {
-  "id": "PERI-1793646090",
-  "ts_kst": "2026-11-03 04:01",
-  "ts_utc": "2026-11-02T19:01:30+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "PERI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +31.3% · 거래량 평소의 47.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PERI 장중 급등 포착",
-  "body": "$11.420 (+31.3%) · 정규장 · 레벨 2 · 점수 37\n공매도 물량 대부분 손해 중, $11.50 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 34배 이상, 관심 급증\n• 전일 대비 +31.3% · 거래량 평소의 47.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $11.250–$11.420 · 손절 $11.125 · 1차목표 $11.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 11.42,
-  "level": 2,
-  "score": 36.9,
-  "prob": 53.44827586206896,
-  "cp": 70.29623232634172,
-  "rl": 11.5,
-  "stop": 11.125,
-  "zone": [
-   11.25,
-   11.420000076293945
-  ],
-  "bp": null,
-  "tgt": 11.5,
-  "stp": 11.125,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20060131002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20060131002",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.03183187390542907,
-  "graded_bars": 10
- },
- {
-  "id": "CTOR-1793646241",
-  "ts_kst": "2026-11-03 04:04",
-  "ts_utc": "2026-11-02T19:04:01+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "CTOR",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CTOR 장중 급등 포착",
-  "body": "$0.639 (+15.3%) · 정규장 · 레벨 1 · 점수 10\n$0.700 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +15.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.607 지정가(기준가 $0.639의 −5%) · 체결 가능성 약 71% · 손익분기 $0.614\n숏 지지구간 $0.550–$0.600 · 손절 $0.500 · 1차목표 $0.700\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.639,
-  "level": 1,
-  "score": 10.5,
-  "prob": 45.01661129568107,
-  "cp": 36.97379861303012,
-  "rl": 0.7000000000000002,
-  "stop": 0.5,
-  "zone": [
-   0.55,
-   0.6000000000000001
-  ],
-  "bp": 0.607,
-  "tgt": 0.7000000000000002,
-  "stp": 0.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221208004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221208004",
-  "grade": "miss",
-  "grade_day": 3,
-  "grade_ret": -0.22352738654147108,
-  "graded_bars": 3
- },
- {
-  "id": "TATT-1793646537",
-  "ts_kst": "2026-11-03 04:08",
-  "ts_utc": "2026-11-02T19:08:57+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "TATT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.6% · 거래량 평소의 4.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TATT 장중 급등 포착",
-  "body": "$37.729 (+18.6%) · 정규장 · 레벨 2 · 점수 39\n$43.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,298만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +18.6% · 거래량 평소의 4.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $36.142 지정가(60일선, 기준가 대비 -4.2%) · 체결 가능성 약 32% · 손익분기 $36.579\n숏 지지구간 $35.000–$36.000 · 손절 $34.000 · 1차목표 $43.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 37.729,
-  "level": 2,
-  "score": 38.8,
-  "prob": 53.44827586206896,
-  "cp": 48.59781103777253,
-  "rl": 43.0,
-  "stop": 34.0,
-  "zone": [
-   35.0,
-   36.0
-  ],
-  "bp": 36.1425,
-  "tgt": 43.0,
-  "stp": 34.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19930311001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19930311001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.007828835977308985,
-  "graded_bars": 10
- },
- {
-  "id": "KPRX-1793646693",
-  "ts_kst": "2026-11-03 04:11",
-  "ts_utc": "2026-11-02T19:11:33+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "KPRX",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +17.9% · 거래량 평소의 5.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ KPRX 장중 급등 포착",
-  "body": "$1.840 (+17.9%) · 정규장 · 레벨 2 · 점수 32\n$1.90 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 442만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +17.9% · 거래량 평소의 5.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.748 지정가(기준가 $1.840의 −5%) · 체결 가능성 약 55% · 손익분기 $1.769\n숏 지지구간 $1.600–$1.700 · 손절 $1.500 · 1차목표 $1.900\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.84,
-  "level": 2,
-  "score": 31.8,
-  "prob": 45.01661129568107,
-  "cp": 33.063311795022216,
-  "rl": 1.9000000000000004,
-  "stop": 1.5,
-  "zone": [
-   1.6,
-   1.7000000000000002
-  ],
-  "bp": 1.748,
-  "tgt": 1.9000000000000004,
-  "stp": 1.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211108012%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211108012",
-  "grade": "miss",
-  "grade_day": 3,
-  "grade_ret": -0.19078260869565222,
-  "graded_bars": 3
- },
- {
-  "id": "BTOC-1793646997",
-  "ts_kst": "2026-11-03 04:16",
-  "ts_utc": "2026-11-02T19:16:37+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "BTOC",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +19.2% · 거래량 평소의 27.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BTOC 장중 급등 포착",
-  "body": "$2.660 (+19.2%) · 정규장 · 레벨 1 · 점수 14\n$3.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 11배 이상, 관심 급증\n• 전일 대비 +19.2% · 거래량 평소의 27.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $2.527 지정가(기준가 $2.660의 −5%) · 체결 가능성 약 64% · 손익분기 $2.558\n숏 지지구간 $2.250–$2.500 · 손절 $2.125 · 1차목표 $3.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-15\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.66,
-  "level": 1,
-  "score": 14.4,
-  "prob": 45.01661129568107,
-  "cp": 62.12827341599879,
-  "rl": 3.0,
-  "stop": 2.125,
-  "zone": [
-   2.25,
-   2.5
-  ],
-  "bp": 2.527,
-  "tgt": 3.0,
-  "stp": 2.125,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-10-15"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240514002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240514002",
-  "grade": "miss",
-  "grade_day": 2,
-  "grade_ret": -0.20712781954887227,
-  "graded_bars": 2
- },
- {
-  "id": "WETO-1793647148",
-  "ts_kst": "2026-11-03 04:19",
-  "ts_utc": "2026-11-02T19:19:08+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "WETO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.2% · 거래량 평소의 7.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ WETO 장중 급등 포착",
-  "body": "$0.860 (+16.2%) · 정규장 · 레벨 3 · 점수 47\n오늘 거래량 평소의 10배 이상, 관심 급증 · 갭 상승 후 버티는 중 · $1 미만, 상장폐지 주의\n• 전일 대비 +16.2% · 거래량 평소의 7.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.801 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -6.8%) · 체결 가능성 약 69% · 손익분기 $0.811\n숏 지지구간 $0.602–$0.860 · 손절 $0.430 · 1차목표 $1.460\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.8599,
-  "level": 3,
-  "score": 46.6,
-  "prob": 31.25,
-  "cp": 2.0,
-  "rl": 10.0,
-  "stop": 0.4299499988555908,
-  "zone": [
-   0.6019299983978271,
-   0.8598999977111816
-  ],
-  "bp": 0.8013,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250227006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250227006",
-  "grade": "n/a"
- },
- {
-  "id": "RBNE-1793647610",
-  "ts_kst": "2026-11-03 04:26",
-  "ts_utc": "2026-11-02T19:26:50+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "RBNE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.4% · 거래량 평소의 15.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ RBNE 장중 급등 포착",
-  "body": "$0.162 (+16.4%) · 정규장 · 레벨 2 · 점수 38\n시장에 도는 주식 58만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 23배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +16.4% · 거래량 평소의 15.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.151 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -6.9%) · 체결 가능성 약 85% · 손익분기 $0.152\n숏 지지구간 $0.113–$0.162 · 손절 $0.081 · 1차목표 $0.243\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.1618,
-  "level": 2,
-  "score": 37.5,
-  "prob": 21.305688334093503,
-  "cp": 2.0,
-  "rl": 1.0,
-  "stop": 0.08089999854564667,
-  "zone": [
-   0.11325999796390533,
-   0.16179999709129333
-  ],
-  "bp": 0.1506,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250415003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250415003",
-  "grade": "n/a"
- },
- {
-  "id": "BGLC-1793648490",
-  "ts_kst": "2026-11-03 04:41",
-  "ts_utc": "2026-11-02T19:41:30+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "BGLC",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.4% · 거래량 평소의 5.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BGLC 장중 급등 포착",
-  "body": "$1.059 (+15.4%) · 정규장 · 레벨 1 · 점수 14\n$1.10 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 293만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +15.4% · 거래량 평소의 5.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $1.007 지정가(기준가 $1.059의 −5%) · 체결 가능성 약 36% · 손익분기 $1.019\n숏 지지구간 $0.900–$0.956 · 손절 $0.875 · 1차목표 $1.100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.0595,
-  "level": 1,
-  "score": 14.4,
-  "prob": 28.743057630370156,
-  "cp": 25.21752419415766,
-  "rl": 1.1000000000000003,
-  "stop": 0.8750000000000001,
-  "zone": [
-   0.9000000000000001,
-   0.9558249926567078
-  ],
-  "bp": 1.0065,
-  "tgt": 1.1000000000000003,
-  "stp": 0.8750000000000001,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230720001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230720001",
-  "grade": "miss",
-  "grade_day": 3,
-  "grade_ret": -0.18013874469089186,
-  "graded_bars": 3
- },
- {
-  "id": "VCIG-1793648646",
-  "ts_kst": "2026-11-03 04:44",
-  "ts_utc": "2026-11-02T19:44:06+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "VCIG",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 51k (당일 평균 6.4배)"
-  ],
-  "title": "🚀 VCIG 거래량 급증",
-  "body": "$6.210 (+3574.6%) · 정규장 · 레벨 3 · 점수 41\n공매도 물량 대부분 손해 중 · 한 달 고점 돌파 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 거래량 51k (당일 평균 6.4배)\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $5.900 지정가(기준가 $6.210의 −5%) · 체결 가능성 약 50% · 손익분기 $5.971\n숏 지지구간 $4.347–$5.000 · 손절 $3.105 · 1차목표 $15.000\n⚠ 역분할 2026-08-24\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 6.21,
-  "level": 3,
-  "score": 41.1,
-  "prob": 45.01661129568107,
-  "cp": 37.544197684726015,
-  "rl": 15.0,
-  "stop": 3.1050000190734863,
-  "zone": [
-   4.34700002670288,
-   5.0
-  ],
-  "bp": 5.8995,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "역분할 2026-08-24"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230322006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230322006",
-  "grade": "n/a"
- },
- {
-  "id": "BESS-1793649236",
-  "ts_kst": "2026-11-03 04:53",
-  "ts_utc": "2026-11-02T19:53:56+00:00",
-  "date_et": "2026-11-02",
-  "session": "regular",
-  "ticker": "BESS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.1% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BESS 장중 급등 포착",
-  "body": "$2.740 (+16.1%) · 정규장 · 레벨 1 · 점수 24\n$3.25 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 710만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +16.1% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.603 지정가(기준가 $2.740의 −5%) · 체결 가능성 약 57% · 손익분기 $2.634\n숏 지지구간 $2.500–$2.740 · 손절 $2.250 · 1차목표 $3.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.7399,
-  "level": 1,
-  "score": 24.2,
-  "prob": 52.91666666666666,
-  "cp": 30.55129361365699,
-  "rl": 3.25,
-  "stop": 2.25,
-  "zone": [
-   2.5,
-   2.7399001121520996
-  ],
-  "bp": 2.6029,
-  "tgt": 3.25,
-  "stp": 2.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FAMX2602020001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FAMX2602020001",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 0.12086593531082968,
-  "graded_bars": 10
- },
- {
   "id": "GNTA-1793649545",
   "ts_kst": "2026-11-03 04:59",
   "ts_utc": "2026-11-02T19:59:05+00:00",
@@ -85731,5 +85230,489 @@
    "accepted_kst": "12/09 03:44",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "USNA-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "USNA",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.1% · 거래량 평소의 17.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ USNA 장중 급등 포착",
+  "body": "$17.440 (+15.1%) · 정규장 · 레벨 2 · 점수 33\n$19.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,849만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +15.1% · 거래량 평소의 17.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $16.568 지정가(기준가 $17.440의 −5%) · 체결 가능성 약 37% · 손익분기 $16.768\n숏 지지구간 $16.500–$17.000 · 손절 $16.250 · 1차목표 $19.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 17.44,
+  "level": 2,
+  "score": 33.1,
+  "prob": 53.44827586206896,
+  "cp": 42.83740060419123,
+  "rl": 19.5,
+  "stop": 16.25,
+  "zone": [
+   16.5,
+   17.0
+  ],
+  "bp": 16.568,
+  "tgt": 19.5,
+  "stp": 16.25,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "PRFX-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "PRFX",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 48%)"
+  ],
+  "title": "🚀 PRFX 상위 확률 신호",
+  "body": "$1.710 (+8.2%) · 정규장 · 레벨 3 · 점수 43\n공매도 물량 대부분 손해 중, $1.80 넘으면 급등 가능성 ↑ · 시장에 도는 주식 83만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.625 지정가(기준가 $1.710의 −5%) · 체결 가능성 약 64% · 손익분기 $1.644\n숏 지지구간 $1.600–$1.700 · 손절 $1.550 · 1차목표 $1.800\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.71,
+  "level": 3,
+  "score": 43.2,
+  "prob": 47.808764940239065,
+  "cp": 56.20274478817623,
+  "rl": 1.7999999999999998,
+  "stop": 1.5499999999999996,
+  "zone": [
+   1.5999999999999996,
+   1.6999999999999997
+  ],
+  "bp": 1.6245,
+  "tgt": 1.7999999999999998,
+  "stp": 1.5499999999999996,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200901003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200901003",
+  "grade": "open"
+ },
+ {
+  "id": "FAMI-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "FAMI",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 FAMI 상위 확률 신호",
+  "body": "$0.404 (+304.4%) · 정규장 · 레벨 3 · 점수 55\n공매도 물량 대부분 손해 중, $0.560 넘으면 급등 가능성 ↑ · 시장에 도는 주식 548만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.384 지정가(기준가 $0.404의 −5%) · 체결 가능성 약 64% · 손익분기 $0.389\n숏 지지구간 $0.400–$0.404 · 손절 $0.380 · 1차목표 $0.560\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4044,
+  "level": 3,
+  "score": 54.8,
+  "prob": 53.44827586206896,
+  "cp": 35.15633459198571,
+  "rl": 0.56,
+  "stop": 0.38000000000000006,
+  "zone": [
+   0.4000000000000001,
+   0.4043999910354614
+  ],
+  "bp": 0.3842,
+  "tgt": 0.56,
+  "stp": 0.38000000000000006,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180213004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180213004",
+  "grade": "open"
+ },
+ {
+  "id": "MYSE-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "MYSE",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 MYSE 상위 확률 신호",
+  "body": "$1.370 (+102.3%) · 정규장 · 레벨 4 · 점수 63\n$1.75 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 520만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.301 지정가(기준가 $1.370의 −5%) · 체결 가능성 약 70% · 손익분기 $1.317\n숏 지지구간 $1.250–$1.370 · 손절 $1.000 · 1차목표 $1.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.3699,
+  "level": 4,
+  "score": 63.1,
+  "prob": 53.328961570769515,
+  "cp": 40.248023666418376,
+  "rl": 1.75,
+  "stop": 1.0,
+  "zone": [
+   1.25,
+   1.3698999881744385
+  ],
+  "bp": 1.3014,
+  "tgt": 1.75,
+  "stp": 1.0,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210813005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210813005",
+  "grade": "open"
+ },
+ {
+  "id": "AUID-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "AUID",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +82.8% · 거래량 평소의 28.8배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ AUID 장중 급등 포착",
+  "body": "$0.415 (+82.8%) · 정규장 · 레벨 4 · 점수 57\n$0.550 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,672만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +82.8% · 거래량 평소의 28.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.398 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -4.2%) · 체결 가능성 약 82% · 손익분기 $0.402\n숏 지지구간 $0.400–$0.415 · 손절 $0.350 · 1차목표 $0.550\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.415,
+  "level": 4,
+  "score": 57.2,
+  "prob": 38.456237077877326,
+  "cp": 17.449001266367485,
+  "rl": 0.5500000000000002,
+  "stop": 0.35000000000000014,
+  "zone": [
+   0.40000000000000013,
+   0.41495001316070557
+  ],
+  "bp": 0.3975,
+  "tgt": 0.5500000000000002,
+  "stp": 0.35000000000000014,
+  "penalties": [
+   "희석 위험 60/100"
+  ],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210824002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210824002",
+  "grade": "open"
+ },
+ {
+  "id": "AIAI-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "AIAI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +49.0% · 거래량 평소의 13.8배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ AIAI 장중 급등 포착",
+  "body": "$0.477 (+49.0%) · 정규장 · 레벨 3 · 점수 48\n오늘 거래량 평소의 17배 이상, 관심 급증 · 최근 회사 공시 있음 · $1 미만, 상장폐지 주의\n• 전일 대비 +49.0% · 거래량 평소의 13.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.417 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -12.7%) · 체결 가능성 약 70% · 손익분기 $0.422\n숏 지지구간 $0.334–$0.477 · 손절 $0.238 · 1차목표 $1.380\n⚠ 희석 위험 60/100\n⚠ 최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/07)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4769,
+  "level": 3,
+  "score": 47.9,
+  "prob": 38.456237077877326,
+  "cp": 21.529030466451797,
+  "rl": 1.5,
+  "stop": 0.23845000565052032,
+  "zone": [
+   0.3338300079107284,
+   0.47690001130104065
+  ],
+  "bp": 0.4166,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "희석 위험 60/100",
+   "최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/07)"
+  ],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2605014001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2605014001",
+  "grade": "n/a"
+ },
+ {
+  "id": "RPGL-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "RPGL",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +46.6% · 거래량 평소의 36.3배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 RPGL 장중 급등 포착 · 상위 확률 신호",
+  "body": "$15.405 (+46.6%) · 정규장 · 레벨 4 · 점수 57\n$16.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 29배 이상, 관심 급증\n• 전일 대비 +46.6% · 거래량 평소의 36.3배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $14.635 지정가(기준가 $15.405의 −5%) · 체결 가능성 약 65% · 손익분기 $14.811\n숏 지지구간 $10.783–$10.783 · 손절 $7.702 · 1차목표 $16.000\n⚠ 역분할 2026-09-25\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 15.405,
+  "level": 4,
+  "score": 56.8,
+  "prob": 53.1278929175504,
+  "cp": 56.902550854442936,
+  "rl": 16.0,
+  "stop": 7.702499866485596,
+  "zone": [
+   10.783499813079834,
+   10.783499813079834
+  ],
+  "bp": 14.6347,
+  "tgt": 16.0,
+  "stp": 7.702499866485596,
+  "penalties": [
+   "역분할 2026-09-25"
+  ],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251014003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251014003",
+  "grade": "open"
+ },
+ {
+  "id": "TROO-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "TROO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +33.2% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ TROO 장중 급등 포착",
+  "body": "$1.665 (+33.2%) · 정규장 · 레벨 2 · 점수 29\n공매도 물량 대부분 손해 중, $1.80 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 전일 대비 +33.2% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.582 지정가(기준가 $1.665의 −5%) · 체결 가능성 약 73% · 손익분기 $1.601\n숏 지지구간 $1.600–$1.665 · 손절 $1.500 · 1차목표 $1.800\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.665,
+  "level": 2,
+  "score": 29.3,
+  "prob": 47.808764940239065,
+  "cp": 49.66722314439936,
+  "rl": 1.8000000000000007,
+  "stop": 1.5000000000000004,
+  "zone": [
+   1.6000000000000005,
+   1.6649999618530273
+  ],
+  "bp": 1.5817,
+  "tgt": 1.8000000000000007,
+  "stp": 1.5000000000000004,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211116009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211116009",
+  "grade": "open"
+ },
+ {
+  "id": "WBUY-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "WBUY",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 WBUY 상위 확률 신호",
+  "body": "$0.548 (+30.0%) · 정규장 · 레벨 3 · 점수 45\n$0.550 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 244만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.520 지정가(기준가 $0.548의 −5%) · 체결 가능성 약 60% · 손익분기 $0.526\n숏 지지구간 $0.450–$0.500 · 손절 $0.425 · 1차목표 $0.550\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5475,
+  "level": 3,
+  "score": 45.0,
+  "prob": 52.91666666666666,
+  "cp": 24.11030870929056,
+  "rl": 0.55,
+  "stop": 0.425,
+  "zone": [
+   0.45,
+   0.5
+  ],
+  "bp": 0.5201,
+  "tgt": 0.7900000214576721,
+  "stp": 0.425,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0231019005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0231019005",
+  "grade": "open"
+ },
+ {
+  "id": "ENLV-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "ENLV",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +24.1% · 거래량 평소의 8.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ENLV 장중 급등 포착",
+  "body": "$0.797 (+24.1%) · 정규장 · 레벨 1 · 점수 19\n$1.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 10배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +24.1% · 거래량 평소의 8.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $0.757 지정가(기준가 $0.797의 −5%) · 체결 가능성 약 81% · 손익분기 $0.766\n숏 지지구간 $0.500–$0.750 · 손절 $0.398 · 1차목표 $1.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/17)\n⚠ 역분할 2026-10-27\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.7968,
+  "level": 1,
+  "score": 19.2,
+  "prob": 41.15942028985507,
+  "cp": 51.96784000669374,
+  "rl": 1.0,
+  "stop": 0.398375004529953,
+  "zone": [
+   0.5,
+   0.75
+  ],
+  "bp": 0.7569,
+  "tgt": 1.0,
+  "stp": 0.398375004529953,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/17)",
+   "역분할 2026-10-27",
+   "희석 위험 85/100"
+  ],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190326002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190326002",
+  "grade": "open"
+ },
+ {
+  "id": "PETS-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "PETS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +24.0% · 거래량 평소의 6.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ PETS 장중 급등 포착",
+  "body": "$0.955 (+24.0%) · 정규장 · 레벨 2 · 점수 34\n$1.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 9배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +24.0% · 거래량 평소의 6.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.909 지정가(20일선, 기준가 대비 -4.8%) · 체결 가능성 약 53% · 손익분기 $0.920\n숏 지지구간 $0.700–$0.800 · 손절 $0.600 · 1차목표 $1.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 최근 악재 공시: 8-K 주주 권리 변경(역분할 등)(항목 3.03) (12/03)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.955,
+  "level": 2,
+  "score": 34.1,
+  "prob": 53.44827586206896,
+  "cp": 48.65382886156065,
+  "rl": 1.0,
+  "stop": 0.6000000000000001,
+  "zone": [
+   0.7000000000000001,
+   0.8
+  ],
+  "bp": 0.9088,
+  "tgt": 1.0,
+  "stp": 0.6000000000000001,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "최근 악재 공시: 8-K 주주 권리 변경(역분할 등)(항목 3.03) (12/03)"
+  ],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19970917001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19970917001",
+  "grade": "open"
+ },
+ {
+  "id": "OPTH-1796761993",
+  "ts_kst": "2026-12-09 05:33",
+  "ts_utc": "2026-12-08T20:33:13+00:00",
+  "date_et": "2026-12-08",
+  "session": "regular",
+  "ticker": "OPTH",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 OPTH 상위 확률 신호",
+  "body": "$3.190 (+20.4%) · 정규장 · 레벨 3 · 점수 51\n$3.75 넘으면 공매도 되사기 압박 ↑ · 한 달 고점 돌파\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.031 지정가(기준가 $3.190의 −5%) · 체결 가능성 약 65% · 손익분기 $3.067\n숏 지지구간 $3.000–$3.190 · 손절 $2.750 · 1차목표 $3.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.19,
+  "level": 3,
+  "score": 50.8,
+  "prob": 52.95353965237497,
+  "cp": 28.40090383483245,
+  "rl": 3.75,
+  "stop": 2.75,
+  "zone": [
+   3.0,
+   3.190000057220459
+  ],
+  "bp": 3.0305,
+  "tgt": 3.75,
+  "stp": 2.75,
+  "penalties": [],
+  "sent": false,
+  "result": {
+   "ntfy": "ERR ConnectionError"
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2605020004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2605020004",
+  "grade": "open"
  }
 ]

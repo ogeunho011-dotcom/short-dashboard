@@ -1,43 +1,5 @@
 [
  {
-  "ticker": "OPNW",
-  "form": "8-K",
-  "acc": "0001214659-26-015043",
-  "items": "3.03,5.03,8.01,9.01",
-  "filed": "2026-12-03",
-  "accepted": "2026-12-03T13:00:24+00:00",
-  "accepted_kst": "12/03 22:00",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)",
-   "역분할",
-   "주주 권리 변경(역분할 등)(항목 3.03)"
-  ],
-  "strength": 0,
-  "headline": "OpenWorld Announces Reverse Stock Split of the Company’s Common Stock",
-  "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926015043/0001214659-26-015043-index.htm",
-  "seen_kst": "2026-12-03 22:03"
- },
- {
-  "ticker": "BFRG",
-  "form": "8-K",
-  "acc": "0001628280-26-076909",
-  "items": "8.01,9.01",
-  "filed": "2026-12-03",
-  "accepted": "2026-12-03T13:00:52+00:00",
-  "accepted_kst": "12/03 22:00",
-  "polarity": "neutral",
-  "label": "기타 중요 사항",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": ".htm EX-99.1 BullFrog AI Announces Commercial Agreement with Top 15 Global Pharmaceutical Company to Advance Inflammatory Disease Research Second major pharmace",
-  "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/0001628280-26-076909-index.htm",
-  "seen_kst": "2026-12-03 22:03"
- },
- {
   "ticker": "IMC",
   "form": "6-K",
   "acc": "0001493152-26-055154",
@@ -8715,5 +8677,39 @@
   "headline": "Beaven Richard Scott",
   "url": "https://www.sec.gov/Archives/edgar/data/1030192/000165495426010435/0001654954-26-010435-index.htm",
   "seen_kst": "2026-12-09 05:30"
+ },
+ {
+  "ticker": "AORT",
+  "form": "4",
+  "acc": "0001628280-26-077907",
+  "items": "",
+  "filed": "2026-12-08",
+  "accepted": "2026-12-08T20:30:04+00:00",
+  "accepted_kst": "12/09 05:30",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/784199/000162828026077907/0001628280-26-077907-index.htm",
+  "seen_kst": "2026-12-09 05:42"
+ },
+ {
+  "ticker": "CWBC",
+  "form": "4",
+  "acc": "0001628280-26-077908",
+  "items": "",
+  "filed": "2026-12-08",
+  "accepted": "2026-12-08T20:38:07+00:00",
+  "accepted_kst": "12/09 05:38",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $46,070 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "BARTLEIN ROBERT",
+  "url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077908/0001628280-26-077908-index.htm",
+  "seen_kst": "2026-12-09 05:42"
  }
 ]
