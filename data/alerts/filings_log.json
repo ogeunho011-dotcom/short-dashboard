@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "BBCI",
-  "form": "4",
-  "acc": "0001493152-26-055922",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T11:02:35+00:00",
-  "accepted_kst": "12/09 20:02",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $149,732",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "LOO SEE YUEN",
-  "url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226055922/0001493152-26-055922-index.htm",
-  "seen_kst": "2026-12-09 20:12"
- },
- {
-  "ticker": "BNED",
-  "form": "10-Q",
-  "acc": "0001634117-26-000126",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-08T23:45:23+00:00",
-  "accepted_kst": "12/09 08:45",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000126/0001634117-26-000126-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
   "ticker": "ADNT",
   "form": "8-K",
   "acc": "0001670541-26-000150",
@@ -8744,5 +8708,39 @@
   "headline": "Summary of Valashinas Compensation Terms Position Vice President, Controller and Principal Accounting Officer, effective June 9, 2025. Term Employment at will.",
   "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079551/0001628280-26-079551-index.htm",
   "seen_kst": "2026-12-17 04:28"
+ },
+ {
+  "ticker": "CLST",
+  "form": "4",
+  "acc": "0001885817-26-000004",
+  "items": "",
+  "filed": "2026-12-15",
+  "accepted": "2026-12-15T22:12:50+00:00",
+  "accepted_kst": "12/16 07:12",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1849867/000188581726000004/0001885817-26-000004-index.htm",
+  "seen_kst": "2026-12-17 04:30"
+ },
+ {
+  "ticker": "CLST",
+  "form": "4/A",
+  "acc": "0002001460-26-000009",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T19:28:04+00:00",
+  "accepted_kst": "12/17 04:28",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1849867/000200146026000009/0002001460-26-000009-index.htm",
+  "seen_kst": "2026-12-17 04:30"
  }
 ]
