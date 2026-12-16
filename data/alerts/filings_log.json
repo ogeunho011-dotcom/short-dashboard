@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "GRCE",
-  "form": "4",
-  "acc": "0001493152-26-055912",
-  "items": "",
-  "filed": "2026-12-08",
-  "accepted": "2026-12-08T23:31:07+00:00",
-  "accepted_kst": "12/09 08:31",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $128,383",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Opaleye Management Inc.",
-  "url": "https://www.sec.gov/Archives/edgar/data/1444192/000149315226055912/0001493152-26-055912-index.htm",
-  "seen_kst": "2026-12-09 09:00"
- },
- {
   "ticker": "INFU",
   "form": "4",
   "acc": "0001628280-26-077985",
@@ -8746,5 +8727,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226056963/0001493152-26-056963-index.htm",
   "seen_kst": "2026-12-17 04:03"
+ },
+ {
+  "ticker": "GABC",
+  "form": "4",
+  "acc": "0001746448-26-000012",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T19:03:19+00:00",
+  "accepted_kst": "12/17 04:03",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $1,200 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Bawel Zachary W",
+  "url": "https://www.sec.gov/Archives/edgar/data/714395/000174644826000012/0001746448-26-000012-index.htm",
+  "seen_kst": "2026-12-17 04:05"
  }
 ]
