@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ENLV",
-  "form": "SCHEDULE 13G",
-  "acc": "0001213900-26-127895",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T14:49:00+00:00",
-  "accepted_kst": "12/09 23:49",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1596812/000121390026127895/0001213900-26-127895-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
   "ticker": "RPID",
   "form": "SC TO-T/A",
   "acc": "0001193125-26-491621",
@@ -8732,5 +8715,22 @@
   "headline": "Miller Kevin S.",
   "url": "https://www.sec.gov/Archives/edgar/data/752642/000075264226000142/0000752642-26-000142-index.htm",
   "seen_kst": "2026-12-17 05:41"
+ },
+ {
+  "ticker": "UMH",
+  "form": "4",
+  "acc": "0000752642-26-000143",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T20:39:28+00:00",
+  "accepted_kst": "12/17 05:39",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $1,000 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Mitchell William Edward",
+  "url": "https://www.sec.gov/Archives/edgar/data/752642/000075264226000143/0000752642-26-000143-index.htm",
+  "seen_kst": "2026-12-17 05:43"
  }
 ]
