@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "PPBT",
-  "form": "424B4",
-  "acc": "0001213900-26-127856",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T12:43:58+00:00",
-  "accepted_kst": "12/09 21:43",
-  "polarity": "neg",
-  "label": "증자 서류(424B4)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1614744/000121390026127856/0001213900-26-127856-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
   "ticker": "EMAT",
   "form": "8-K",
   "acc": "0001213900-26-127859",
@@ -8740,5 +8721,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1702750/000177991726000006/0001779917-26-000006-index.htm",
   "seen_kst": "2026-12-17 04:45"
+ },
+ {
+  "ticker": "NBBK",
+  "form": "4",
+  "acc": "0001104659-26-137821",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T19:46:56+00:00",
+  "accepted_kst": "12/17 04:46",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1979330/000110465926137821/0001104659-26-137821-index.htm",
+  "seen_kst": "2026-12-17 04:48"
  }
 ]
