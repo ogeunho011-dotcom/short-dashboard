@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "VTIX",
-  "form": "4",
-  "acc": "0001213900-26-127782",
-  "items": "",
-  "filed": "2026-12-08",
-  "accepted": "2026-12-08T23:54:09+00:00",
-  "accepted_kst": "12/09 08:54",
-  "polarity": "neutral",
-  "label": "소액 내부자 매수 $15,132 (기준 $100,000 미만)",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Goetgeluk Jan Roger",
-  "url": "https://www.sec.gov/Archives/edgar/data/1606242/000121390026127782/0001213900-26-127782-index.htm",
-  "seen_kst": "2026-12-09 09:00"
- },
- {
   "ticker": "PRE",
   "form": "4",
   "acc": "0001628280-26-078017",
@@ -8744,5 +8727,22 @@
   "headline": "Seger Andrew M",
   "url": "https://www.sec.gov/Archives/edgar/data/714395/000208160426000016/0002081604-26-000016-index.htm",
   "seen_kst": "2026-12-17 04:10"
+ },
+ {
+  "ticker": "MLAB",
+  "form": "4",
+  "acc": "0000724004-26-000101",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T19:11:11+00:00",
+  "accepted_kst": "12/17 04:11",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/724004/000072400426000101/0000724004-26-000101-index.htm",
+  "seen_kst": "2026-12-17 04:13"
  }
 ]
