@@ -1,49 +1,5 @@
 [
  {
-  "id": "CRIS-1793746407",
-  "ts_kst": "2026-11-04 07:53",
-  "ts_utc": "2026-11-03T22:53:27+00:00",
-  "date_et": "2026-11-03",
-  "session": "post",
-  "ticker": "CRIS",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 CRIS 상위 확률 신호",
-  "body": "$0.975 (+48.7%) · 애프터마켓 · 레벨 3 · 점수 54\n$1.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 209만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.926 지정가(기준가 $0.975의 −5%) · 체결 가능성 약 73% · 손익분기 $0.937\n숏 지지구간 $0.682–$0.682 · 손절 $0.487 · 1차목표 $1.000\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.975,
-  "level": 3,
-  "score": 53.8,
-  "prob": 53.11271854919586,
-  "cp": 37.49081015185203,
-  "rl": 1.0,
-  "stop": 0.4875,
-  "zone": [
-   0.6825,
-   0.6825
-  ],
-  "bp": 0.9262,
-  "tgt": 1.0,
-  "stp": 0.4875,
-  "penalties": [
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000801001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000801001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.18630770453428613,
-  "graded_bars": 2
- },
- {
   "id": "CHSN-1793746407",
   "ts_kst": "2026-11-04 07:53",
   "ts_utc": "2026-11-03T22:53:27+00:00",
@@ -85880,6 +85836,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20151012001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20151012001",
+  "grade": "open"
+ },
+ {
+  "id": "PCSA-1797449596",
+  "ts_kst": "2026-12-17 04:33",
+  "ts_utc": "2026-12-16T19:33:16+00:00",
+  "date_et": "2026-12-16",
+  "session": "regular",
+  "ticker": "PCSA",
+  "types": [
+   "cover"
+  ],
+  "msgs": [
+   "커버 압력 70/100"
+  ],
+  "title": "🚀 PCSA 커버 압력",
+  "body": "$20.505 (+21.0%) · 정규장 · 레벨 3 · 점수 46\n공매도 물량 대부분 손해 중, $24.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 280만 주뿐이라 쉽게 크게 움직임\n• 커버 압력 70/100\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $19.480 지정가(기준가 $20.505의 −5%) · 체결 가능성 약 70% · 손익분기 $19.715\n숏 지지구간 $18.000–$19.000 · 손절 $17.000 · 1차목표 $24.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-12-14\n⚠ 최근 악재 공시: 8-K 역분할 (12/10)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 20.505,
+  "level": 3,
+  "score": 46.2,
+  "prob": 47.808764940239065,
+  "cp": 70.06455560196356,
+  "rl": 24.0,
+  "stop": 17.0,
+  "zone": [
+   18.0,
+   19.0
+  ],
+  "bp": 19.4797,
+  "tgt": 24.0,
+  "stp": 17.0,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-12-14",
+   "최근 악재 공시: 8-K 역분할 (12/10)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200929002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200929002",
   "grade": "open"
  }
 ]
