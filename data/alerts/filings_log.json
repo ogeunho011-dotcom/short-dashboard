@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ELTK",
-  "form": "4",
-  "acc": "0001178913-26-005600",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T11:01:06+00:00",
-  "accepted_kst": "12/09 20:01",
-  "polarity": "neutral",
-  "label": "소액 내부자 매수 $3,946 (기준 $100,000 미만)",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Nissan Yitzhak",
-  "url": "https://www.sec.gov/Archives/edgar/data/1024672/000117891326005600/0001178913-26-005600-index.htm",
-  "seen_kst": "2026-12-09 20:12"
- },
- {
   "ticker": "VESI",
   "form": "8-K",
   "acc": "0001829126-26-013251",
@@ -8744,5 +8727,22 @@
   "headline": "Item 7.01 Regulation FD Disclosure. On December 9, 2026, CaliberCos Inc. (“Caliber” or the \"Company\") sold Saddleback Ranch, an approximately 80-acre subdivisio",
   "url": "https://www.sec.gov/Archives/edgar/data/1627282/000162728226000097/0001627282-26-000097-index.htm",
   "seen_kst": "2026-12-17 04:16"
+ },
+ {
+  "ticker": "BVFL",
+  "form": "4",
+  "acc": "0001437749-26-040013",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T19:23:35+00:00",
+  "accepted_kst": "12/17 04:23",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1302387/000143774926040013/0001437749-26-040013-index.htm",
+  "seen_kst": "2026-12-17 04:25"
  }
 ]
