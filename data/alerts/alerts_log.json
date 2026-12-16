@@ -1,48 +1,5 @@
 [
  {
-  "id": "SWIM-fil-0001833197-26-000039",
-  "ts_kst": "2026-11-04 06:54",
-  "ts_utc": "2026-11-03T21:54:00+00:00",
-  "date_et": "2026-11-03",
-  "session": "filing",
-  "ticker": "SWIM",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 자사주 매입"
-  ],
-  "title": "📢 SWIM 호재 공시",
-  "body": "8-K · 자사주 매입 (11/04 06:15 KST)\nLatham Group, Inc. Reports Third Quarter 2026 Financial Results • Third Quarter Net Sales Increased 12.5%, Led by 8.4% Organic Growth; YTD N\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210423001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210423001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001833197-26-000039",
-   "items": "2.02,9.01",
-   "label": "자사주 매입",
-   "cats": [
-    "자사주 매입"
-   ],
-   "strength": 4,
-   "headline": "Latham Group, Inc. Reports Third Quarter 2026 Financial Results • Third Quarter Net Sales Increased 12.5%, Led by 8.4% Organic Growth; YTD Net Sales Were Up 11.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1833197/000183319726000039/0001833197-26-000039-index.htm",
-   "accepted_kst": "11/04 06:15",
-   "polarity": "pos"
-  }
- },
- {
   "id": "LMB-fil-0001628280-26-069582",
   "ts_kst": "2026-11-04 06:54",
   "ts_utc": "2026-11-03T21:54:00+00:00",
@@ -85892,6 +85849,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190715005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190715005",
+  "grade": "open"
+ },
+ {
+  "id": "CANG-1797447621",
+  "ts_kst": "2026-12-17 04:00",
+  "ts_utc": "2026-12-16T19:00:21+00:00",
+  "date_et": "2026-12-16",
+  "session": "regular",
+  "ticker": "CANG",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +43.6% · 거래량 평소의 23.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CANG 장중 급등 포착",
+  "body": "$1.515 (+43.6%) · 정규장 · 레벨 3 · 점수 49\n$1.75 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,656만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +43.6% · 거래량 평소의 23.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.439 지정가(기준가 $1.515의 −5%) · 체결 가능성 약 70% · 손익분기 $1.457\n숏 지지구간 $1.060–$1.060 · 손절 $0.757 · 1차목표 $1.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.515,
+  "level": 3,
+  "score": 48.6,
+  "prob": 45.01661129568107,
+  "cp": 27.29765030352085,
+  "rl": 1.75,
+  "stop": 0.7574999928474426,
+  "zone": [
+   1.0604999899864196,
+   1.0604999899864196
+  ],
+  "bp": 1.4392,
+  "tgt": 1.75,
+  "stp": 0.7574999928474426,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
