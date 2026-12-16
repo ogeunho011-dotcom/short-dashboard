@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "PRFX",
-  "form": "6-K",
-  "acc": "0001178913-26-005608",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T13:45:54+00:00",
-  "accepted_kst": "12/09 22:45",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "is incorporated by reference into the registrant’s Registration Statements on Form S-8 (Registration No. 333-257968 and 333-265902 ) and the registrant’s Regist",
-  "url": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005608/0001178913-26-005608-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
   "ticker": "ENLV",
   "form": "SCHEDULE 13G",
   "acc": "0001213900-26-127895",
@@ -8732,5 +8715,22 @@
   "headline": "Snow John Ingalls III",
   "url": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526499270/0001193125-26-499270-index.htm",
   "seen_kst": "2026-12-17 05:23"
+ },
+ {
+  "ticker": "UMH",
+  "form": "4",
+  "acc": "0000752642-26-000142",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T20:37:59+00:00",
+  "accepted_kst": "12/17 05:37",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $1,000 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Miller Kevin S.",
+  "url": "https://www.sec.gov/Archives/edgar/data/752642/000075264226000142/0000752642-26-000142-index.htm",
+  "seen_kst": "2026-12-17 05:41"
  }
 ]
