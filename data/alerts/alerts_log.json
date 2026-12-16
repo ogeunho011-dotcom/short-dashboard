@@ -1,91 +1,5 @@
 [
  {
-  "id": "RVLV-fil-0001193125-26-445379",
-  "ts_kst": "2026-11-04 06:54",
-  "ts_utc": "2026-11-03T21:54:00+00:00",
-  "date_et": "2026-11-03",
-  "session": "filing",
-  "ticker": "RVLV",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 제휴·라이선스"
-  ],
-  "title": "📢 RVLV 호재 공시",
-  "body": "8-K · 제휴·라이선스 (11/04 06:15 KST)\nRevolve Group Announces Third Quarter 2026 Financial Results Los Angeles, CA – November 3, 2026 - Revolve Group, Inc. (NYSE: RVLV), the next\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190606002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190606002",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001193125-26-445379",
-   "items": "2.02,9.01",
-   "label": "제휴·라이선스",
-   "cats": [
-    "제휴·라이선스"
-   ],
-   "strength": 4,
-   "headline": "Revolve Group Announces Third Quarter 2026 Financial Results Los Angeles, CA – November 3, 2026 - Revolve Group, Inc. (NYSE: RVLV), the next-generation fashion",
-   "url": "https://www.sec.gov/Archives/edgar/data/1746618/000119312526445379/0001193125-26-445379-index.htm",
-   "accepted_kst": "11/04 06:15",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "AQST-fil-0001398733-26-000073",
-  "ts_kst": "2026-11-04 06:54",
-  "ts_utc": "2026-11-03T21:54:00+00:00",
-  "date_et": "2026-11-03",
-  "session": "filing",
-  "ticker": "AQST",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K FDA 승인·허가"
-  ],
-  "title": "📢 AQST 호재 공시",
-  "body": "8-K · FDA 승인·허가 (11/04 06:15 KST)\nAquestive Therapeutics Reports Third Quarter 2026 Financial Results and Provides Business Update • Anaphylm resubmission accepted with PDUFA\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180724001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180724001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001398733-26-000073",
-   "items": "2.02,7.01,9.01",
-   "label": "FDA 승인·허가",
-   "cats": [
-    "FDA 승인·허가"
-   ],
-   "strength": 5,
-   "headline": "Aquestive Therapeutics Reports Third Quarter 2026 Financial Results and Provides Business Update • Anaphylm resubmission accepted with PDUFA goal date of March",
-   "url": "https://www.sec.gov/Archives/edgar/data/1398733/000139873326000073/0001398733-26-000073-index.htm",
-   "accepted_kst": "11/04 06:15",
-   "polarity": "pos"
-  }
- },
- {
   "id": "SWIM-fil-0001833197-26-000039",
   "ts_kst": "2026-11-04 06:54",
   "ts_utc": "2026-11-03T21:54:00+00:00",
@@ -85899,5 +85813,85 @@
    "accepted_kst": "12/17 03:53",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "SEGG-1797447489",
+  "ts_kst": "2026-12-17 03:58",
+  "ts_utc": "2026-12-16T18:58:09+00:00",
+  "date_et": "2026-12-16",
+  "session": "regular",
+  "ticker": "SEGG",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +32.7% · 거래량 평소의 33.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SEGG 장중 급등 포착",
+  "body": "$0.699 (+32.7%) · 정규장 · 레벨 2 · 점수 36\n$1.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 421만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +32.7% · 거래량 평소의 33.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.637 지정가(20일선, 기준가 대비 -8.9%) · 체결 가능성 약 61% · 손익분기 $0.645\n숏 지지구간 $0.500–$0.699 · 손절 $0.375 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6987,
+  "level": 2,
+  "score": 36.5,
+  "prob": 31.25,
+  "cp": 19.319816106998253,
+  "rl": 1.0,
+  "stop": 0.375,
+  "zone": [
+   0.5,
+   0.6987000107765198
+  ],
+  "bp": 0.6368,
+  "tgt": 1.0,
+  "stp": 0.375,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230615003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230615003",
+  "grade": "open"
+ },
+ {
+  "id": "XAIR-1797447489",
+  "ts_kst": "2026-12-17 03:58",
+  "ts_utc": "2026-12-16T18:58:09+00:00",
+  "date_et": "2026-12-16",
+  "session": "regular",
+  "ticker": "XAIR",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.6% · 거래량 평소의 13.8배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ XAIR 장중 급등 포착",
+  "body": "$1.990 (+23.6%) · 정규장 · 레벨 2 · 점수 25\n$2.25 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 167만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.6% · 거래량 평소의 13.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.891 지정가(기준가 $1.990의 −5%) · 체결 가능성 약 55% · 손익분기 $1.913\n숏 지지구간 $1.750–$1.990 · 손절 $1.500 · 1차목표 $2.250\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.99,
+  "level": 2,
+  "score": 25.2,
+  "prob": 38.456237077877326,
+  "cp": 22.906240531588857,
+  "rl": 2.25,
+  "stop": 1.5,
+  "zone": [
+   1.75,
+   1.9900000095367432
+  ],
+  "bp": 1.8905,
+  "tgt": 2.25,
+  "stp": 1.5,
+  "penalties": [
+   "희석 위험 60/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190715005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190715005",
+  "grade": "open"
  }
 ]
