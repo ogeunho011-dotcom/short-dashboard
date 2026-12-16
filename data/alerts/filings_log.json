@@ -1,23 +1,6 @@
 [
  {
   "ticker": "RPID",
-  "form": "SC TO-T/A",
-  "acc": "0001193125-26-491621",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T14:52:28+00:00",
-  "accepted_kst": "12/09 23:52",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1380106/000119312526491621/0001193125-26-491621-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
-  "ticker": "RPID",
   "form": "25-NSE",
   "acc": "0001354457-26-001155",
   "items": "",
@@ -8732,5 +8715,22 @@
   "headline": "Mitchell William Edward",
   "url": "https://www.sec.gov/Archives/edgar/data/752642/000075264226000143/0000752642-26-000143-index.htm",
   "seen_kst": "2026-12-17 05:43"
+ },
+ {
+  "ticker": "CULP",
+  "form": "4",
+  "acc": "0001294280-26-000009",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T20:47:00+00:00",
+  "accepted_kst": "12/17 05:47",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $13,802 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "CULP ROBERT GEORGE IV",
+  "url": "https://www.sec.gov/Archives/edgar/data/723603/000129428026000009/0001294280-26-000009-index.htm",
+  "seen_kst": "2026-12-17 05:48"
  }
 ]
