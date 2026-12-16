@@ -1,26 +1,5 @@
 [
  {
-  "ticker": "FFAI",
-  "form": "8-K",
-  "acc": "0001213900-26-127869",
-  "items": "5.02,7.01,9.01",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T13:30:39+00:00",
-  "accepted_kst": "12/09 22:30",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)",
-   "역분할",
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Faraday Future Requests Nasdaq Hearing and Outlines Plan to Regain Listing Compliance ● Regarding the recent Nasdaq delisting notice, FFAI has already requested",
-  "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026127869/0001213900-26-127869-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
   "ticker": "PRFX",
   "form": "6-K",
   "acc": "0001178913-26-005608",
@@ -8736,5 +8715,22 @@
   "headline": "Heatherton Lynn D",
   "url": "https://www.sec.gov/Archives/edgar/data/723603/000209014426000002/0002090144-26-000002-index.htm",
   "seen_kst": "2026-12-17 05:20"
+ },
+ {
+  "ticker": "WSBK",
+  "form": "4",
+  "acc": "0001193125-26-499270",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T20:20:11+00:00",
+  "accepted_kst": "12/17 05:20",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $12,996 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Snow John Ingalls III",
+  "url": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526499270/0001193125-26-499270-index.htm",
+  "seen_kst": "2026-12-17 05:23"
  }
 ]
