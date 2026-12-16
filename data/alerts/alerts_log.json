@@ -1,49 +1,5 @@
 [
  {
-  "id": "CHSN-1793746407",
-  "ts_kst": "2026-11-04 07:53",
-  "ts_utc": "2026-11-03T22:53:27+00:00",
-  "date_et": "2026-11-03",
-  "session": "post",
-  "ticker": "CHSN",
-  "types": [
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 50%)",
-   "커버 압력 76/100"
-  ],
-  "title": "🚀 CHSN 상위 확률 신호 · 커버 압력",
-  "body": "$3.230 (+223.0%) · 애프터마켓 · 레벨 3 · 점수 50\n공매도 물량 대부분 손해 중, $3.25 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 39배 이상, 관심 급증\n• 검증 모델 상위 신호 (보정확률 50%)\n• 커버 압력 76/100\n10일 내 셋업 성공 확률(보정): 50%\n추천 매수가 $3.068 지정가(기준가 $3.230의 −5%) · 체결 가능성 약 69% · 손익분기 $3.106\n숏 지지구간 $2.500–$2.756 · 손절 $2.250 · 1차목표 $3.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.23,
-  "level": 3,
-  "score": 50.4,
-  "prob": 49.52532423332258,
-  "cp": 75.99332016323919,
-  "rl": 3.25,
-  "stop": 2.25,
-  "zone": [
-   2.5,
-   2.7555
-  ],
-  "bp": 3.0685,
-  "tgt": 3.25,
-  "stp": 2.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230329001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230329001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.3094055727554179,
-  "graded_bars": 1
- },
- {
   "id": "CRMT-1793746407",
   "ts_kst": "2026-11-04 07:53",
   "ts_utc": "2026-11-03T22:53:27+00:00",
@@ -85879,6 +85835,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200929002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200929002",
+  "grade": "open"
+ },
+ {
+  "id": "TMCR-1797450197",
+  "ts_kst": "2026-12-17 04:43",
+  "ts_utc": "2026-12-16T19:43:17+00:00",
+  "date_et": "2026-12-16",
+  "session": "regular",
+  "ticker": "TMCR",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +30.4% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ TMCR 장중 급등 포착",
+  "body": "$1.760 (+30.4%) · 정규장 · 레벨 1 · 점수 24\n$2.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 6배 이상, 관심 급증\n• 전일 대비 +30.4% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 30%\n추천 매수가 $1.763 지정가(20일선, 기준가 대비 +0.2%) · 체결 가능성 약 85% · 손익분기 $1.785\n숏 지지구간 $1.000–$1.500 · 손절 $0.880 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.76,
+  "level": 1,
+  "score": 23.9,
+  "prob": 30.188998752072354,
+  "cp": 19.488207781641567,
+  "rl": 2.5,
+  "stop": 0.8799999952316284,
+  "zone": [
+   1.0,
+   1.5
+  ],
+  "bp": 1.7635,
+  "tgt": 2.5,
+  "stp": 0.8799999952316284,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2604008007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2604008007",
   "grade": "open"
  }
 ]
