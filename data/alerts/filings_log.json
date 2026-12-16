@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "VESI",
-  "form": "8-K",
-  "acc": "0001829126-26-013251",
-  "items": "1.01,9.01",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T11:01:28+00:00",
-  "accepted_kst": "12/09 20:01",
-  "polarity": "neutral",
-  "label": "중요 계약",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 1.01. Entry into a Material Definitive Agreement. As previously disclosed in the Current Report on Form 8-K filed by Black Hawk Acquisition Corporation (si",
-  "url": "https://www.sec.gov/Archives/edgar/data/2000775/000182912626013251/0001829126-26-013251-index.htm",
-  "seen_kst": "2026-12-09 20:12"
- },
- {
   "ticker": "BBCI",
   "form": "4",
   "acc": "0001493152-26-055922",
@@ -8744,5 +8727,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1302387/000143774926040013/0001437749-26-040013-index.htm",
   "seen_kst": "2026-12-17 04:25"
+ },
+ {
+  "ticker": "AIN",
+  "form": "8-K",
+  "acc": "0001628280-26-079551",
+  "items": "5.02,9.01",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T19:26:06+00:00",
+  "accepted_kst": "12/17 04:26",
+  "polarity": "neutral",
+  "label": "임원 변경",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Summary of Valashinas Compensation Terms Position Vice President, Controller and Principal Accounting Officer, effective June 9, 2025. Term Employment at will.",
+  "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079551/0001628280-26-079551-index.htm",
+  "seen_kst": "2026-12-17 04:28"
  }
 ]
