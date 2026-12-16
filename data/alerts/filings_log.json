@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "PRE",
-  "form": "4",
-  "acc": "0001628280-26-078017",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T11:00:36+00:00",
-  "accepted_kst": "12/09 20:00",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1876431/000162828026078017/0001628280-26-078017-index.htm",
-  "seen_kst": "2026-12-09 20:12"
- },
- {
   "ticker": "ELTK",
   "form": "4",
   "acc": "0001178913-26-005600",
@@ -8744,5 +8727,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/724004/000072400426000101/0000724004-26-000101-index.htm",
   "seen_kst": "2026-12-17 04:13"
+ },
+ {
+  "ticker": "CWD",
+  "form": "8-K",
+  "acc": "0001627282-26-000097",
+  "items": "7.01,9.01",
+  "filed": "2026-12-15",
+  "accepted": "2026-12-15T21:19:26+00:00",
+  "accepted_kst": "12/16 06:19",
+  "polarity": "neutral",
+  "label": "IR 자료",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 7.01 Regulation FD Disclosure. On December 9, 2026, CaliberCos Inc. (“Caliber” or the \"Company\") sold Saddleback Ranch, an approximately 80-acre subdivisio",
+  "url": "https://www.sec.gov/Archives/edgar/data/1627282/000162728226000097/0001627282-26-000097-index.htm",
+  "seen_kst": "2026-12-17 04:16"
  }
 ]
