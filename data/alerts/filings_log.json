@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "WFF",
-  "form": "424B5",
-  "acc": "0001213900-26-127865",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T13:10:41+00:00",
-  "accepted_kst": "12/09 22:10",
-  "polarity": "neg",
-  "label": "증자 서류(424B5)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026127865/0001213900-26-127865-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
   "ticker": "FFAI",
   "form": "8-K",
   "acc": "0001213900-26-127869",
@@ -8738,5 +8719,22 @@
   "headline": "ALONSO MARIA C.",
   "url": "https://www.sec.gov/Archives/edgar/data/1901637/000143774926040019/0001437749-26-040019-index.htm",
   "seen_kst": "2026-12-17 05:15"
+ },
+ {
+  "ticker": "CULP",
+  "form": "4",
+  "acc": "0002090144-26-000002",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T20:18:42+00:00",
+  "accepted_kst": "12/17 05:18",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $7,240 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Heatherton Lynn D",
+  "url": "https://www.sec.gov/Archives/edgar/data/723603/000209014426000002/0002090144-26-000002-index.htm",
+  "seen_kst": "2026-12-17 05:20"
  }
 ]
