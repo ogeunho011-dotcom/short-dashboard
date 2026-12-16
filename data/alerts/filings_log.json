@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "RPID",
-  "form": "25-NSE",
-  "acc": "0001354457-26-001155",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T14:58:43+00:00",
-  "accepted_kst": "12/09 23:58",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1380106/000135445726001155/0001354457-26-001155-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
-  "ticker": "WBUY",
-  "form": "424B3",
-  "acc": "0001213900-26-127903",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T15:08:23+00:00",
-  "accepted_kst": "12/10 00:08",
-  "polarity": "neg",
-  "label": "증자 서류(424B3)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026127903/0001213900-26-127903-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
   "ticker": "RUBI",
   "form": "424B5",
   "acc": "0001171843-26-007969",
@@ -8732,5 +8696,39 @@
   "headline": "CULP ROBERT GEORGE IV",
   "url": "https://www.sec.gov/Archives/edgar/data/723603/000129428026000009/0001294280-26-000009-index.htm",
   "seen_kst": "2026-12-17 05:48"
+ },
+ {
+  "ticker": "DLHC",
+  "form": "4",
+  "acc": "0001628280-26-079654",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T20:49:36+00:00",
+  "accepted_kst": "12/17 05:49",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $38,160 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Oroho Steven Vincent Jr",
+  "url": "https://www.sec.gov/Archives/edgar/data/785557/000162828026079654/0001628280-26-079654-index.htm",
+  "seen_kst": "2026-12-17 05:53"
+ },
+ {
+  "ticker": "DLHC",
+  "form": "4",
+  "acc": "0001628280-26-079656",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T20:50:43+00:00",
+  "accepted_kst": "12/17 05:50",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $60,390 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "JohnBull Kathryn M.",
+  "url": "https://www.sec.gov/Archives/edgar/data/785557/000162828026079656/0001628280-26-079656-index.htm",
+  "seen_kst": "2026-12-17 05:53"
  }
 ]
