@@ -1,48 +1,5 @@
 [
  {
-  "id": "LMB-fil-0001628280-26-069582",
-  "ts_kst": "2026-11-04 06:54",
-  "ts_utc": "2026-11-03T21:54:00+00:00",
-  "date_et": "2026-11-03",
-  "session": "filing",
-  "ticker": "LMB",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 실적 호조·가이던스 상향"
-  ],
-  "title": "📢 LMB 호재 공시",
-  "body": "8-K · 실적 호조·가이던스 상향 (11/04 06:33 KST)\nEX-99.1 2 a20260930ex991pr.htm EX-99.1 FOR IMMEDIATE RELEASE Limbach Reports Third Quarter 2026 Results Expects Full-Year 2026 Revenue and A\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161116001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161116001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001628280-26-069582",
-   "items": "2.02,7.01,9.01",
-   "label": "실적 호조·가이던스 상향",
-   "cats": [
-    "실적 호조·가이던스 상향"
-   ],
-   "strength": 4,
-   "headline": "EX-99.1 2 a20260930ex991pr.htm EX-99.1 FOR IMMEDIATE RELEASE Limbach Reports Third Quarter 2026 Results Expects Full-Year 2026 Revenue and Adjusted EBITDA to be",
-   "url": "https://www.sec.gov/Archives/edgar/data/1606163/000162828026069582/0001628280-26-069582-index.htm",
-   "accepted_kst": "11/04 06:33",
-   "polarity": "pos"
-  }
- },
- {
   "id": "CBLL-fil-0001193125-26-445487",
   "ts_kst": "2026-11-04 06:54",
   "ts_utc": "2026-11-03T21:54:00+00:00",
@@ -85888,6 +85845,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "CWD-1797448232",
+  "ts_kst": "2026-12-17 04:10",
+  "ts_utc": "2026-12-16T19:10:32+00:00",
+  "date_et": "2026-12-16",
+  "session": "regular",
+  "ticker": "CWD",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 CWD 상위 확률 신호",
+  "body": "$0.329 (+26.5%) · 정규장 · 레벨 4 · 점수 56\n$0.350 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,099만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.314 지정가(20일선, 기준가 대비 -4.5%) · 체결 가능성 약 68% · 손익분기 $0.318\n숏 지지구간 $0.250–$0.300 · 손절 $0.225 · 1차목표 $0.350\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.3285,
+  "level": 4,
+  "score": 56.1,
+  "prob": 52.91666666666666,
+  "cp": 43.34302490459776,
+  "rl": 0.35,
+  "stop": 0.225,
+  "zone": [
+   0.25,
+   0.3
+  ],
+  "bp": 0.3138,
+  "tgt": 0.35,
+  "stp": 0.225,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230517004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230517004",
   "grade": "open"
  }
 ]

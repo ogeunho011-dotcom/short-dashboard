@@ -2,23 +2,6 @@
  {
   "ticker": "VTIX",
   "form": "4",
-  "acc": "0001213900-26-127781",
-  "items": "",
-  "filed": "2026-12-08",
-  "accepted": "2026-12-08T23:53:21+00:00",
-  "accepted_kst": "12/09 08:53",
-  "polarity": "neutral",
-  "label": "소액 내부자 매수 $7,470 (기준 $100,000 미만)",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "McGinnis Thomas Lynn",
-  "url": "https://www.sec.gov/Archives/edgar/data/1606242/000121390026127781/0001213900-26-127781-index.htm",
-  "seen_kst": "2026-12-09 09:00"
- },
- {
-  "ticker": "VTIX",
-  "form": "4",
   "acc": "0001213900-26-127782",
   "items": "",
   "filed": "2026-12-08",
@@ -8744,5 +8727,22 @@
   "headline": "​ For more information contact: ​ ​ December 16, 2026 Rodger A. McHargue at (812) 238-6000 ​ ​ ​ First Financial Corporation Increases Quarterly Dividend 12.5%",
   "url": "https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm",
   "seen_kst": "2026-12-17 04:08"
+ },
+ {
+  "ticker": "GABC",
+  "form": "4",
+  "acc": "0002081604-26-000016",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T19:07:57+00:00",
+  "accepted_kst": "12/17 04:07",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $1,200 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Seger Andrew M",
+  "url": "https://www.sec.gov/Archives/edgar/data/714395/000208160426000016/0002081604-26-000016-index.htm",
+  "seen_kst": "2026-12-17 04:10"
  }
 ]
