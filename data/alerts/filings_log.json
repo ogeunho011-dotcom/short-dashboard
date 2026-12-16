@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "RUBI",
-  "form": "424B5",
-  "acc": "0001171843-26-007969",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T15:27:18+00:00",
-  "accepted_kst": "12/10 00:27",
-  "polarity": "neg",
-  "label": "증자 서류(424B5)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1943421/000117184326007969/0001171843-26-007969-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
-  "ticker": "RPID",
-  "form": "SC 14D9/A",
-  "acc": "0001104659-26-135827",
-  "items": "",
-  "filed": "2026-12-09",
-  "accepted": "2026-12-09T15:38:28+00:00",
-  "accepted_kst": "12/10 00:38",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926135827/0001104659-26-135827-index.htm",
-  "seen_kst": "2026-12-10 08:30"
- },
- {
   "ticker": "RPID",
   "form": "8-K",
   "acc": "0001104659-26-135829",
@@ -8730,5 +8694,39 @@
   "headline": "JohnBull Kathryn M.",
   "url": "https://www.sec.gov/Archives/edgar/data/785557/000162828026079656/0001628280-26-079656-index.htm",
   "seen_kst": "2026-12-17 05:53"
+ },
+ {
+  "ticker": "DMRC",
+  "form": "4",
+  "acc": "0001437749-26-040030",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T20:55:47+00:00",
+  "accepted_kst": "12/17 05:55",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926040030/0001437749-26-040030-index.htm",
+  "seen_kst": "2026-12-17 05:58"
+ },
+ {
+  "ticker": "CULP",
+  "form": "4",
+  "acc": "0002032661-26-000004",
+  "items": "",
+  "filed": "2026-12-16",
+  "accepted": "2026-12-16T20:57:03+00:00",
+  "accepted_kst": "12/17 05:57",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $17,800 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Hunsberger Mary Elizabeth",
+  "url": "https://www.sec.gov/Archives/edgar/data/723603/000203266126000004/0002032661-26-000004-index.htm",
+  "seen_kst": "2026-12-17 05:58"
  }
 ]
