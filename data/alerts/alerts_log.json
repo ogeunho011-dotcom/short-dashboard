@@ -1,93 +1,5 @@
 [
  {
-  "id": "AIMD-1793813096",
-  "ts_kst": "2026-11-05 02:24",
-  "ts_utc": "2026-11-04T17:24:56+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "AIMD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +24.1% · 거래량 평소의 7.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ AIMD 장중 급등 포착",
-  "body": "$0.770 (+24.1%) · 정규장 · 레벨 1 · 점수 22\n$0.800 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 738만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +24.1% · 거래량 평소의 7.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.703 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -8.7%) · 체결 가능성 약 54% · 손익분기 $0.712\n숏 지지구간 $0.600–$0.700 · 손절 $0.550 · 1차목표 $0.800\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.77,
-  "level": 1,
-  "score": 21.8,
-  "prob": 28.814414353814914,
-  "cp": 23.333090125006148,
-  "rl": 0.7999999999999999,
-  "stop": 0.5499999999999999,
-  "zone": [
-   0.6,
-   0.7
-  ],
-  "bp": 0.7031,
-  "tgt": 0.7999999999999999,
-  "stp": 0.5499999999999999,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220809005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220809005",
-  "grade": "miss",
-  "grade_day": 4,
-  "grade_ret": -0.2917142857142858,
-  "graded_bars": 4
- },
- {
-  "id": "FTCI-1793813245",
-  "ts_kst": "2026-11-05 02:27",
-  "ts_utc": "2026-11-04T17:27:25+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "FTCI",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +15.2% · 거래량 평소의 913.9배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 FTCI 장중 급등 포착 · 상위 확률 신호",
-  "body": "$1.670 (+15.2%) · 정규장 · 레벨 3 · 점수 41\n$2.25 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,646만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +15.2% · 거래량 평소의 913.9배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.562 지정가(20일선, 기준가 대비 -6.5%) · 체결 가능성 약 48% · 손익분기 $1.581\n숏 지지구간 $1.500–$1.670 · 손절 $1.375 · 1차목표 $2.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.67,
-  "level": 3,
-  "score": 41.2,
-  "prob": 53.044541117498,
-  "cp": 25.793629238105705,
-  "rl": 2.25,
-  "stop": 1.375,
-  "zone": [
-   1.5,
-   1.6699999570846558
-  ],
-  "bp": 1.562,
-  "tgt": 2.25,
-  "stp": 1.375,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210426005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210426005",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.2580958363652943,
-  "graded_bars": 1
- },
- {
   "id": "VIOT-1793813542",
   "ts_kst": "2026-11-05 02:32",
   "ts_utc": "2026-11-04T17:32:22+00:00",
@@ -85789,6 +85701,84 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
+  "grade": "open"
+ },
+ {
+  "id": "LCU-1797529347",
+  "ts_kst": "2026-12-18 02:42",
+  "ts_utc": "2026-12-17T17:42:27+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "LCU",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +18.8% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ LCU 장중 급등 포착",
+  "body": "$8.900 (+18.8%) · 정규장 · 레벨 2 · 점수 38\n공매도 물량 대부분 손해 중, $9.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,599만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +18.8% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 50%\n추천 매수가 $8.455 지정가(기준가 $8.900의 −5%) · 체결 가능성 약 65% · 손익분기 $8.557\n숏 지지구간 $7.500–$8.000 · 손절 $7.000 · 1차목표 $9.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 8.9,
+  "level": 2,
+  "score": 38.3,
+  "prob": 50.48219892842998,
+  "cp": 61.25925643355758,
+  "rl": 9.0,
+  "stop": 7.0,
+  "zone": [
+   7.5,
+   8.0
+  ],
+  "bp": 8.455,
+  "tgt": 9.0,
+  "stp": 7.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2610019006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2610019006",
+  "grade": "open"
+ },
+ {
+  "id": "IA-1797529347",
+  "ts_kst": "2026-12-18 02:42",
+  "ts_utc": "2026-12-17T17:42:27+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "IA",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.6% · 거래량 평소의 4.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ IA 장중 급등 포착",
+  "body": "$24.810 (+23.6%) · 정규장 · 레벨 2 · 점수 27\n공매도 물량 대부분 손해 중, $25.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,790만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.6% · 거래량 평소의 4.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $24.000–$24.500 · 손절 $23.500 · 1차목표 $25.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 24.81,
+  "level": 2,
+  "score": 26.8,
+  "prob": 53.44827586206896,
+  "cp": 67.80730550684967,
+  "rl": 25.0,
+  "stop": 23.5,
+  "zone": [
+   24.0,
+   24.5
+  ],
+  "bp": null,
+  "tgt": 25.0,
+  "stp": 23.5,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000804003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000804003",
   "grade": "open"
  }
 ]
