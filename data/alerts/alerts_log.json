@@ -1,47 +1,5 @@
 [
  {
-  "id": "ANGI-1793812045",
-  "ts_kst": "2026-11-05 02:07",
-  "ts_utc": "2026-11-04T17:07:25+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "ANGI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +29.5% · 거래량 평소의 5.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ANGI 장중 급등 포착",
-  "body": "$7.290 (+29.5%) · 정규장 · 레벨 2 · 점수 30\n공매도 물량 대부분 손해 중, $7.50 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +29.5% · 거래량 평소의 5.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $6.925 지정가(기준가 $7.290의 −5%) · 체결 가능성 약 40% · 손익분기 $7.009\n숏 지지구간 $6.750–$7.000 · 손절 $6.500 · 1차목표 $7.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 7.29,
-  "level": 2,
-  "score": 30.3,
-  "prob": 53.44827586206896,
-  "cp": 69.31384036678966,
-  "rl": 7.5,
-  "stop": 6.5,
-  "zone": [
-   6.75,
-   7.0
-  ],
-  "bp": 6.9255,
-  "tgt": 7.5,
-  "stp": 6.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20111117001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20111117001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.11436762688614543,
-  "graded_bars": 1
- },
- {
   "id": "DKI-1793812345",
   "ts_kst": "2026-11-05 02:12",
   "ts_utc": "2026-11-04T17:12:25+00:00",
@@ -85807,5 +85765,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240208002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240208002",
   "grade": "open"
+ },
+ {
+  "id": "VBIO-1797527690",
+  "ts_kst": "2026-12-18 02:14",
+  "ts_utc": "2026-12-17T17:14:50+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "VBIO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +80.4% · 거래량 평소의 143.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ VBIO 장중 급등 포착",
+  "body": "$1.800 (+80.4%) · 정규장 · 레벨 4 · 점수 65\n시장에 도는 주식 229만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 50배 이상, 관심 급증\n• 전일 대비 +80.4% · 거래량 평소의 143.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $1.649 지정가(20일선, 기준가 대비 -8.4%) · 체결 가능성 약 64% · 손익분기 $1.669\n숏 지지구간 $1.260–$1.800 · 손절 $0.900 · 1차목표 $2.500\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-30\n⚠ 희석 위험 100/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.8,
+  "level": 4,
+  "score": 65.0,
+  "prob": 41.15942028985507,
+  "cp": 22.0,
+  "rl": 30.0,
+  "stop": 0.8999999761581421,
+  "zone": [
+   1.2599999666213988,
+   1.7999999523162842
+  ],
+  "bp": 1.6494,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-11-30",
+   "희석 위험 100/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211111007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211111007",
+  "grade": "n/a"
  }
 ]

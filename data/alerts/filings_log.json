@@ -1,25 +1,5 @@
 [
  {
-  "ticker": "SWAG",
-  "form": "8-K",
-  "acc": "0001213900-26-128662",
-  "items": "7.01,9.01",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T13:30:14+00:00",
-  "accepted_kst": "12/11 22:30",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)",
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Stran & Company Announces Expiration of All Outstanding Warrants Final Warrant Expiration on December 10, 2026 Eliminates a Significant Source of Potential Dilu",
-  "url": "https://www.sec.gov/Archives/edgar/data/1872525/000121390026128662/0001213900-26-128662-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
   "ticker": "AFYA",
   "form": "6-K",
   "acc": "0001292814-26-005518",
@@ -8717,5 +8697,22 @@
   "headline": "Item 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. The OLB Group, Inc. (the “Company”) filed with the Delaware Secretary of Sta",
   "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526006108/0001185185-26-006108-index.htm",
   "seen_kst": "2026-12-18 01:57"
+ },
+ {
+  "ticker": "DAKT",
+  "form": "4",
+  "acc": "0001628280-26-080003",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T17:14:04+00:00",
+  "accepted_kst": "12/18 02:14",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026080003/0001628280-26-080003-index.htm",
+  "seen_kst": "2026-12-18 02:14"
  }
 ]
