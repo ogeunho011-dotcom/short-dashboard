@@ -1,43 +1,5 @@
 [
  {
-  "ticker": "VNDA",
-  "form": "8-K",
-  "acc": "0001193125-26-493922",
-  "items": "1.01,3.03,5.03,8.01,9.01",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T14:00:33+00:00",
-  "accepted_kst": "12/11 23:00",
-  "polarity": "neg",
-  "label": "주주 권리 변경(역분할 등)(항목 3.03)",
-  "cats": [],
-  "negs": [
-   "주주 권리 변경(역분할 등)(항목 3.03)"
-  ],
-  "strength": 0,
-  "headline": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health Board Determines Proposal Substantially Undervalues Vanda Board Approves Adopt",
-  "url": "https://www.sec.gov/Archives/edgar/data/1347178/000119312526493922/0001193125-26-493922-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
-  "ticker": "NCTY",
-  "form": "424B5",
-  "acc": "0001104659-26-136431",
-  "items": "",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T14:00:51+00:00",
-  "accepted_kst": "12/11 23:00",
-  "polarity": "neg",
-  "label": "증자 서류(424B5)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1296774/000110465926136431/0001104659-26-136431-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
   "ticker": "LGL",
   "form": "4",
   "acc": "0001437749-26-039435",
@@ -8706,5 +8668,41 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009608/0001683168-26-009608-index.htm",
   "seen_kst": "2026-12-18 03:27"
+ },
+ {
+  "ticker": "SUNE",
+  "form": "S-4",
+  "acc": "0001140361-26-048492",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T17:34:44+00:00",
+  "accepted_kst": "12/18 02:34",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/0001140361-26-048492-index.htm",
+  "seen_kst": "2026-12-18 03:32"
+ },
+ {
+  "ticker": "SUNE",
+  "form": "8-K",
+  "acc": "0001140361-26-048511",
+  "items": "8.01,9.01",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T18:29:38+00:00",
+  "accepted_kst": "12/18 03:29",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "Item 8.01 Other Events As previously disclosed, on June 5, 2026, SUNation Energy, Inc., a Delaware corporation (“SUNation”), SUNation Merger Sub, Inc., a Delawa",
+  "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm",
+  "seen_kst": "2026-12-18 03:32"
  }
 ]
