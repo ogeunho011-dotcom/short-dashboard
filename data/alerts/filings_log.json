@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "IRMD",
-  "form": "144",
-  "acc": "0001253497-26-000013",
-  "items": "",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T20:45:14+00:00",
-  "accepted_kst": "12/15 05:45",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1325618/000125349726000013/0001253497-26-000013-index.htm",
-  "seen_kst": "2026-12-16 04:31"
- },
- {
-  "ticker": "KYNB",
-  "form": "8-K",
-  "acc": "0001193125-26-496026",
-  "items": "3.01",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T21:28:50+00:00",
-  "accepted_kst": "12/15 06:28",
-  "polarity": "neg",
-  "label": "상장 유지 기준 미달·상폐 위험",
-  "cats": [],
-  "negs": [
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on September 30, 2026, K",
-  "url": "https://www.sec.gov/Archives/edgar/data/921299/000119312526496026/0001193125-26-496026-index.htm",
-  "seen_kst": "2026-12-16 04:31"
- },
- {
   "ticker": "BTQ",
   "form": "SUPPL",
   "acc": "0001062993-26-006526",
@@ -8683,5 +8647,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526501095/0001193125-26-501095-index.htm",
   "seen_kst": "2026-12-18 04:50"
+ },
+ {
+  "ticker": "ACFN",
+  "form": "4",
+  "acc": "0001493152-26-057200",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:51:40+00:00",
+  "accepted_kst": "12/18 04:51",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/880984/000149315226057200/0001493152-26-057200-index.htm",
+  "seen_kst": "2026-12-18 04:55"
+ },
+ {
+  "ticker": "ACFN",
+  "form": "4",
+  "acc": "0001493152-26-057202",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:53:46+00:00",
+  "accepted_kst": "12/18 04:53",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/880984/000149315226057202/0001493152-26-057202-index.htm",
+  "seen_kst": "2026-12-18 04:55"
  }
 ]
