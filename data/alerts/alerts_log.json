@@ -1,47 +1,5 @@
 [
  {
-  "id": "NAMM-1793811439",
-  "ts_kst": "2026-11-05 01:57",
-  "ts_utc": "2026-11-04T16:57:19+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "NAMM",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.0% · 거래량 평소의 7.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ NAMM 장중 급등 포착",
-  "body": "$0.858 (+15.0%) · 정규장 · 레벨 2 · 점수 39\n$0.900 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +15.0% · 거래량 평소의 7.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 36%\n추천 매수가 $0.815 지정가(기준가 $0.858의 −5%) · 체결 가능성 약 58% · 손익분기 $0.825\n숏 지지구간 $0.700–$0.800 · 손절 $0.600 · 1차목표 $0.900\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.8579,
-  "level": 2,
-  "score": 39.2,
-  "prob": 35.56475000988492,
-  "cp": 22.067710797788028,
-  "rl": 0.9,
-  "stop": 0.6000000000000001,
-  "zone": [
-   0.7000000000000001,
-   0.8
-  ],
-  "bp": 0.815,
-  "tgt": 0.9,
-  "stp": 0.6000000000000001,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250606002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250606002",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.1957656959536359,
-  "graded_bars": 10
- },
- {
   "id": "TRNS-1793811745",
   "ts_kst": "2026-11-05 02:02",
   "ts_utc": "2026-11-04T17:02:25+00:00",
@@ -85815,6 +85773,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221213007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221213007",
+  "grade": "open"
+ },
+ {
+  "id": "RNAZ-1797527400",
+  "ts_kst": "2026-12-18 02:10",
+  "ts_utc": "2026-12-17T17:10:00+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "RNAZ",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.7% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ RNAZ 장중 급등 포착",
+  "body": "$1.090 (+23.7%) · 정규장 · 레벨 2 · 점수 28\n$1.25 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,730만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.7% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $1.036 지정가(기준가 $1.090의 −5%) · 체결 가능성 약 74% · 손익분기 $1.048\n숏 지지구간 $1.000–$1.090 · 손절 $0.875 · 1차목표 $1.250\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.09,
+  "level": 2,
+  "score": 27.6,
+  "prob": 31.25,
+  "cp": 21.978686053365408,
+  "rl": 1.25,
+  "stop": 0.875,
+  "zone": [
+   1.0,
+   1.090000033378601
+  ],
+  "bp": 1.0355,
+  "tgt": 1.25,
+  "stp": 0.875,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210427005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210427005",
   "grade": "open"
  }
 ]
