@@ -1,47 +1,5 @@
 [
  {
-  "id": "LDI-1793814593",
-  "ts_kst": "2026-11-05 02:49",
-  "ts_utc": "2026-11-04T17:49:53+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "LDI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +19.5% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ LDI 장중 급등 포착",
-  "body": "$0.692 (+19.5%) · 정규장 · 레벨 1 · 점수 19\n$0.750 넘으면 공매도 되사기 압박 ↑ · 한 달 고점 돌파 · $1 미만, 상장폐지 주의\n• 전일 대비 +19.5% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.657 지정가(기준가 $0.692의 −5%) · 체결 가능성 약 54% · 손익분기 $0.665\n숏 지지구간 $0.600–$0.650 · 손절 $0.550 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.6917,
-  "level": 1,
-  "score": 19.3,
-  "prob": 53.44827586206896,
-  "cp": 42.846821090228076,
-  "rl": 0.75,
-  "stop": 0.5499999999999999,
-  "zone": [
-   0.6,
-   0.65
-  ],
-  "bp": 0.6571,
-  "tgt": 0.75,
-  "stp": 0.5499999999999999,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210203006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210203006",
-  "grade": "miss",
-  "grade_day": 3,
-  "grade_ret": -0.21085759722423025,
-  "graded_bars": 3
- },
- {
   "id": "HELE-fil-0000916789-26-000141",
   "ts_kst": "2026-11-05 02:52",
   "ts_utc": "2026-11-04T17:52:33+00:00",
@@ -85776,6 +85734,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "DFSC-1797530104",
+  "ts_kst": "2026-12-18 02:55",
+  "ts_utc": "2026-12-17T17:55:04+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "DFSC",
+  "types": [
+   "prob",
+   "cover"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "커버 압력 82/100"
+  ],
+  "title": "🚀 DFSC 상위 확률 신호 · 커버 압력",
+  "body": "$8.700 (+23.4%) · 정규장 · 레벨 3 · 점수 42\n공매도 물량 대부분 손해 중 · 오늘 거래량 평소의 5배 이상, 관심 급증\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 82/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $8.265 지정가(기준가 $8.700의 −5%) · 체결 가능성 약 64% · 손익분기 $8.365\n숏 지지구간 $6.090–$6.090 · 손절 $4.350\n⚠ 역분할 2026-11-16\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 8.7,
+  "level": 3,
+  "score": 42.5,
+  "prob": 53.44827586206896,
+  "cp": 81.95719359831536,
+  "rl": 8.699999809265137,
+  "stop": 4.349999904632568,
+  "zone": [
+   6.089999866485595,
+   6.089999866485595
+  ],
+  "bp": 8.265,
+  "tgt": 10.004999780654906,
+  "stp": 4.349999904632568,
+  "penalties": [
+   "역분할 2026-11-16"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221207001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221207001",
   "grade": "open"
  }
 ]
