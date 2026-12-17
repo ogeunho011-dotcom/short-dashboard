@@ -1,47 +1,5 @@
 [
  {
-  "id": "CYH-1793823658",
-  "ts_kst": "2026-11-05 05:20",
-  "ts_utc": "2026-11-04T20:20:58+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "CYH",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.8% · 거래량 평소의 8.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CYH 장중 급등 포착",
-  "body": "$2.367 (+15.8%) · 정규장 · 레벨 2 · 점수 31\n$2.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 13배 이상, 관심 급증\n• 전일 대비 +15.8% · 거래량 평소의 8.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.300 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -2.9%) · 체결 가능성 약 71% · 손익분기 $2.327\n숏 지지구간 $2.100–$2.200 · 손절 $2.050 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.3674,
-  "level": 2,
-  "score": 30.9,
-  "prob": 53.22636185780383,
-  "cp": 49.620584295519514,
-  "rl": 2.5000000000000004,
-  "stop": 2.0500000000000003,
-  "zone": [
-   2.1,
-   2.2
-  ],
-  "bp": 2.2997,
-  "tgt": 2.5000000000000004,
-  "stp": 2.0500000000000003,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000609001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000609001",
-  "grade": "miss",
-  "grade_day": 9,
-  "grade_ret": -0.14007113288840067,
-  "graded_bars": 9
- },
- {
   "id": "EZGO-1793824255",
   "ts_kst": "2026-11-05 05:30",
   "ts_utc": "2026-11-04T20:30:55+00:00",
@@ -85715,6 +85673,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241230003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241230003",
+  "grade": "open"
+ },
+ {
+  "id": "NHTC-1797538186",
+  "ts_kst": "2026-12-18 05:09",
+  "ts_utc": "2026-12-17T20:09:46+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "NHTC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +34.3% · 거래량 평소의 18.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ NHTC 장중 급등 포착",
+  "body": "$0.551 (+34.3%) · 정규장 · 레벨 1 · 점수 23\n$0.600 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 849만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +34.3% · 거래량 평소의 18.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $0.523 지정가(기준가 $0.551의 −5%) · 체결 가능성 약 57% · 손익분기 $0.529\n숏 지지구간 $0.400–$0.500 · 손절 $0.300 · 1차목표 $0.600\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5506,
+  "level": 1,
+  "score": 23.3,
+  "prob": 41.15942028985507,
+  "cp": 36.6579568042994,
+  "rl": 0.6,
+  "stop": 0.30000000000000004,
+  "zone": [
+   0.4,
+   0.5
+  ],
+  "bp": 0.5231,
+  "tgt": 0.6,
+  "stp": 0.30000000000000004,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150217002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150217002",
   "grade": "open"
  }
 ]
