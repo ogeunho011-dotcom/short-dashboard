@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "LENZ",
-  "form": "4/A",
-  "acc": "0001373604-26-000089",
-  "items": "",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T15:01:48+00:00",
-  "accepted_kst": "12/15 00:01",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000089/0001373604-26-000089-index.htm",
-  "seen_kst": "2026-12-15 19:41"
- },
- {
-  "ticker": "SXTC",
-  "form": "6-K",
-  "acc": "0001213900-26-129164",
-  "items": "",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T15:15:08+00:00",
-  "accepted_kst": "12/15 00:15",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "Amendment to the Ordinary Share Purchase Warrant As previously disclosed, on December 7, 2026, China SXT Pharmaceuticals, Inc. (the “Company”) entered into a se",
-  "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026129164/0001213900-26-129164-index.htm",
-  "seen_kst": "2026-12-15 19:41"
- },
- {
   "ticker": "CPSS",
   "form": "424B2",
   "acc": "0001683168-26-009480",
@@ -8693,5 +8657,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526501032/0001193125-26-501032-index.htm",
   "seen_kst": "2026-12-18 04:35"
+ },
+ {
+  "ticker": "NWFL",
+  "form": "4",
+  "acc": "0001193125-26-501040",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:35:58+00:00",
+  "accepted_kst": "12/18 04:35",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526501040/0001193125-26-501040-index.htm",
+  "seen_kst": "2026-12-18 04:37"
+ },
+ {
+  "ticker": "CMTV",
+  "form": "8-K",
+  "acc": "0001654954-26-010632",
+  "items": "8.01,9.01",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:35:59+00:00",
+  "accepted_kst": "12/18 04:35",
+  "polarity": "neutral",
+  "label": "기타 중요 사항",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "December 17, 2026 PRESS RELEASE COMMUNITY BANCORP. ANNOUNCES QUARTERLY DIVIDEND Derby, VT For Immediate Release For more information, contact Christopher Caldwe",
+  "url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/0001654954-26-010632-index.htm",
+  "seen_kst": "2026-12-18 04:37"
  }
 ]
