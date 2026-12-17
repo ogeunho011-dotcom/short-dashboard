@@ -1,49 +1,5 @@
 [
  {
-  "id": "SPWR-1793805145",
-  "ts_kst": "2026-11-05 00:12",
-  "ts_utc": "2026-11-04T15:12:25+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "SPWR",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.8% · 거래량 평소의 18.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SPWR 장중 급등 포착",
-  "body": "$0.266 (+16.8%) · 정규장 · 레벨 1 · 점수 14\n최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +16.8% · 거래량 평소의 18.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.246 지정가(20일선, 기준가 대비 -7.4%) · 체결 가능성 약 35% · 손익분기 $0.249\n숏 지지구간 $0.250–$0.266 · 손절 $0.200 · 1차목표 $0.400\n⚠ 희석 위험 100/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2657,
-  "level": 1,
-  "score": 13.7,
-  "prob": 45.01661129568107,
-  "cp": 18.699130625555235,
-  "rl": 0.39999999999999997,
-  "stop": 0.2,
-  "zone": [
-   0.25,
-   0.26570001244544983
-  ],
-  "bp": 0.2461,
-  "tgt": 0.39999999999999997,
-  "stp": 0.2,
-  "penalties": [
-   "희석 위험 100/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210419014%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210419014",
-  "grade": "miss",
-  "grade_day": 7,
-  "grade_ret": -0.25327135867519757,
-  "graded_bars": 7
- },
- {
   "id": "PMCB-1793805145",
   "ts_kst": "2026-11-05 00:12",
   "ts_utc": "2026-11-04T15:12:25+00:00",
@@ -68258,10 +68214,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240118001",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 1,
+  "grade_ret": 0.14812680175056125,
+  "graded_bars": 10
  },
  {
   "id": "LICN-1796299978",
@@ -68821,10 +68777,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240118001",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 1,
+  "grade_ret": 0.37191411276975284,
+  "graded_bars": 10
  },
  {
   "id": "LICN-1796307322",
@@ -85874,5 +85830,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211111007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211111007",
   "grade": "n/a"
+ },
+ {
+  "id": "WOLF-1797520639",
+  "ts_kst": "2026-12-18 00:17",
+  "ts_utc": "2026-12-17T15:17:19+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "WOLF",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +29.2% · 거래량 평소의 17.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ WOLF 장중 급등 포착",
+  "body": "$27.951 (+29.2%) · 정규장 · 레벨 2 · 점수 30\n$29.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 전일 대비 +29.2% · 거래량 평소의 17.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $26.554 지정가(기준가 $27.951의 −5%) · 체결 가능성 약 50% · 손익분기 $26.874\n숏 지지구간 $24.000–$25.383 · 손절 $23.000 · 1차목표 $29.000\n⚠ 최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (12/17)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 27.9515,
+  "level": 2,
+  "score": 30.5,
+  "prob": 53.44827586206896,
+  "cp": 58.81937697076516,
+  "rl": 29.0,
+  "stop": 23.0,
+  "zone": [
+   24.0,
+   25.383024978637696
+  ],
+  "bp": 26.5539,
+  "tgt": 29.0,
+  "stp": 23.0,
+  "penalties": [
+   "최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (12/17)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
  }
 ]
