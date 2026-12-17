@@ -1,47 +1,5 @@
 [
  {
-  "id": "EZGO-1793824255",
-  "ts_kst": "2026-11-05 05:30",
-  "ts_utc": "2026-11-04T20:30:55+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "EZGO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "5분 +10.1% 급변 · 전일 대비 +16.3% — 추격 매수 주의"
-  ],
-  "title": "⚡ EZGO 장중 급등 포착",
-  "body": "$0.619 (+16.3%) · 정규장 · 레벨 2 · 점수 25\n$0.750 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 5분 +10.1% 급변 · 전일 대비 +16.3% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.588 지정가(기준가 $0.619의 −5%) · 체결 가능성 약 70% · 손익분기 $0.595\n숏 지지구간 $0.500–$0.550 · 손절 $0.475 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.6189,
-  "level": 2,
-  "score": 25.4,
-  "prob": 31.25,
-  "cp": 12.074717154856753,
-  "rl": 0.75,
-  "stop": 0.475,
-  "zone": [
-   0.5,
-   0.55
-  ],
-  "bp": 0.588,
-  "tgt": 0.75,
-  "stp": 0.475,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210126005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210126005",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 1.8418752567071215,
-  "graded_bars": 10
- },
- {
   "id": "LMB-1793824409",
   "ts_kst": "2026-11-05 05:33",
   "ts_utc": "2026-11-04T20:33:29+00:00",
@@ -85712,6 +85670,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150217002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150217002",
+  "grade": "open"
+ },
+ {
+  "id": "ABR-1797539398",
+  "ts_kst": "2026-12-18 05:29",
+  "ts_utc": "2026-12-17T20:29:58+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "ABR",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +28.4% · 거래량 평소의 4.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ABR 장중 급등 포착",
+  "body": "$0.796 (+28.4%) · 정규장 · 레벨 1 · 점수 15\n$1.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +28.4% · 거래량 평소의 4.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 40%\n추천 매수가 $0.756 지정가(기준가 $0.796의 −5%) · 체결 가능성 약 69% · 손익분기 $0.765\n숏 지지구간 $0.500–$0.750 · 손절 $0.398 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.7958,
+  "level": 1,
+  "score": 15.3,
+  "prob": 39.99284042188488,
+  "cp": 22.077069636174347,
+  "rl": 1.0,
+  "stop": 0.3979249894618988,
+  "zone": [
+   0.5,
+   0.75
+  ],
+  "bp": 0.7561,
+  "tgt": 1.0,
+  "stp": 0.3979249894618988,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
