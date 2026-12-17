@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "GOTU",
-  "form": "6-K",
-  "acc": "0001193125-26-493946",
-  "items": "",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T14:26:45+00:00",
-  "accepted_kst": "12/11 23:26",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "EX-99.1 2 gotu-ex99_1.htm EX-99.1 Gaotu Techedu Issues Statement on Cybersecurity Incident Beijing, China, December 11, 2026 — Gaotu Techedu Inc. (NYSE: GOTU) (",
-  "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526493946/0001193125-26-493946-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
   "ticker": "NKSH",
   "form": "4",
   "acc": "0001562363-26-000002",
@@ -8699,5 +8682,22 @@
   "headline": "Matergia Ralph A",
   "url": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526500974/0001193125-26-500974-index.htm",
   "seen_kst": "2026-12-18 04:15"
+ },
+ {
+  "ticker": "NWFL",
+  "form": "4",
+  "acc": "0001193125-26-500977",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:15:01+00:00",
+  "accepted_kst": "12/18 04:15",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526500977/0001193125-26-500977-index.htm",
+  "seen_kst": "2026-12-18 04:17"
  }
 ]
