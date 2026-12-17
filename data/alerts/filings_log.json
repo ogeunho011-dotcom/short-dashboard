@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "LGL",
-  "form": "4",
-  "acc": "0001437749-26-039435",
-  "items": "",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T14:01:11+00:00",
-  "accepted_kst": "12/11 23:01",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/61004/000143774926039435/0001437749-26-039435-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
   "ticker": "BANL",
   "form": "4",
   "acc": "0001493152-26-056315",
@@ -8704,5 +8687,22 @@
   "headline": "Item 8.01 Other Events As previously disclosed, on June 5, 2026, SUNation Energy, Inc., a Delaware corporation (“SUNation”), SUNation Merger Sub, Inc., a Delawa",
   "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm",
   "seen_kst": "2026-12-18 03:32"
+ },
+ {
+  "ticker": "SUNE",
+  "form": "425",
+  "acc": "0001140361-26-048516",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T18:32:44+00:00",
+  "accepted_kst": "12/18 03:32",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048516/0001140361-26-048516-index.htm",
+  "seen_kst": "2026-12-18 03:35"
  }
 ]
