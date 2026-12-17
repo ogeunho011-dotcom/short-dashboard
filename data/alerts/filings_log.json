@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "ECX",
-  "form": "4",
-  "acc": "0001104659-26-136732",
-  "items": "",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T11:42:14+00:00",
-  "accepted_kst": "12/14 20:42",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $948,561",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Shen Ziyu",
-  "url": "https://www.sec.gov/Archives/edgar/data/1861974/000110465926136732/0001104659-26-136732-index.htm",
-  "seen_kst": "2026-12-15 19:41"
- },
- {
   "ticker": "QSI",
   "form": "4",
   "acc": "0001193125-26-495264",
@@ -8699,5 +8680,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526501010/0001193125-26-501010-index.htm",
   "seen_kst": "2026-12-18 04:27"
+ },
+ {
+  "ticker": "BHST",
+  "form": "6-K",
+  "acc": "0001723464-26-000066",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:28:10+00:00",
+  "accepted_kst": "12/18 04:28",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "EX-99.1 2 bhsc_ex991.htm NEWS RELEASE DATED DECEMBER 17, 2026 Tate & Lyle and Bioharvest Launch Next Phase of Next-Generation Sweetener Development, Advancing T",
+  "url": "https://www.sec.gov/Archives/edgar/data/1723464/000172346426000066/0001723464-26-000066-index.htm",
+  "seen_kst": "2026-12-18 04:30"
  }
 ]
