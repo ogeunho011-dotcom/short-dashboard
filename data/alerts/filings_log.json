@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "AURE",
-  "form": "6-K",
-  "acc": "0001213900-26-128674",
-  "items": "",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T14:18:06+00:00",
-  "accepted_kst": "12/11 23:18",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Aurelion Inc. (incorporated in the Cayman Islands with limited liability) (Nasdaq: AURE) NOTICE OF EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS NOTICE IS HEREB",
-  "url": "https://www.sec.gov/Archives/edgar/data/1765850/000121390026128674/0001213900-26-128674-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
   "ticker": "VNDA",
   "form": "8-A12B",
   "acc": "0001193125-26-493943",
@@ -8701,5 +8684,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/763563/000172726226000013/0001727262-26-000013-index.htm",
   "seen_kst": "2026-12-18 04:10"
+ },
+ {
+  "ticker": "CHMG",
+  "form": "4",
+  "acc": "0001762855-26-000011",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:11:27+00:00",
+  "accepted_kst": "12/18 04:11",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/763563/000176285526000011/0001762855-26-000011-index.htm",
+  "seen_kst": "2026-12-18 04:12"
  }
 ]

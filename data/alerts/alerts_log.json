@@ -1,47 +1,5 @@
 [
  {
-  "id": "OMH-1793819301",
-  "ts_kst": "2026-11-05 04:08",
-  "ts_utc": "2026-11-04T19:08:21+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "OMH",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +29.4% · 거래량 평소의 1576.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ OMH 장중 급등 포착",
-  "body": "$3.767 (+29.4%) · 정규장 · 레벨 3 · 점수 48\n시장에 도는 주식 236만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +29.4% · 거래량 평소의 1576.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $3.579 지정가(기준가 $3.767의 −5%) · 체결 가능성 약 81% · 손익분기 $3.622\n숏 지지구간 $2.637–$3.767 · 손절 $1.884 · 1차목표 $5.651\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/07)\n⚠ 역분할 2026-08-31\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.7672,
-  "level": 3,
-  "score": 47.5,
-  "prob": 45.01661129568107,
-  "cp": 28.61456708498646,
-  "rl": 15.0,
-  "stop": 1.8835999965667725,
-  "zone": [
-   2.637039995193481,
-   3.767199993133545
-  ],
-  "bp": 3.5788,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/07)",
-   "역분할 2026-08-31"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230320002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230320002",
-  "grade": "n/a"
- },
- {
   "id": "OPRT-1793819301",
   "ts_kst": "2026-11-05 04:08",
   "ts_utc": "2026-11-04T19:08:21+00:00",
@@ -85749,5 +85707,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250122001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250122001",
   "grade": "n/a"
+ },
+ {
+  "id": "HOLO-1797534756",
+  "ts_kst": "2026-12-18 04:12",
+  "ts_utc": "2026-12-17T19:12:36+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "HOLO",
+  "types": [
+   "prob",
+   "rvol"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "5분 거래량 201k (당일 평균 11.8배)"
+  ],
+  "title": "🚀 HOLO 상위 확률 신호 · 거래량 급증",
+  "body": "$1.230 (+41.4%) · 정규장 · 레벨 3 · 점수 47\n$1.40 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 40배 이상, 관심 급증\n• 검증 모델 상위 신호 (보정확률 53%)\n• 5분 거래량 201k (당일 평균 11.8배)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.198 지정가(60일선, 기준가 대비 -2.6%) · 체결 가능성 약 77% · 손익분기 $1.212\n숏 지지구간 $1.200–$1.230 · 손절 $1.100 · 1차목표 $1.400\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.23,
+  "level": 3,
+  "score": 47.0,
+  "prob": 53.39349219698979,
+  "cp": 41.57688440806103,
+  "rl": 1.4,
+  "stop": 1.0999999999999999,
+  "zone": [
+   1.2,
+   1.2300000190734863
+  ],
+  "bp": 1.1979,
+  "tgt": 1.4,
+  "stp": 1.0999999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220919001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220919001",
+  "grade": "open"
  }
 ]
