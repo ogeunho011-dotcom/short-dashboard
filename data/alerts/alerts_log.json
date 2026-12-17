@@ -1,47 +1,5 @@
 [
  {
-  "id": "HELE-1793804852",
-  "ts_kst": "2026-11-05 00:07",
-  "ts_utc": "2026-11-04T15:07:32+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "HELE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.3% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ HELE 장중 급등 포착",
-  "body": "$36.190 (+22.3%) · 정규장 · 레벨 2 · 점수 27\n공매도 물량 대부분 손해 중, $37.01 넘으면 급등 가능성 ↑ · 1년 최고가 돌파\n• 전일 대비 +22.3% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $34.380 지정가(기준가 $36.190의 −5%) · 체결 가능성 약 27% · 손익분기 $34.796\n숏 지지구간 $25.000–$26.925 · 손절 $24.750 · 1차목표 $37.005\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 36.19,
-  "level": 2,
-  "score": 27.0,
-  "prob": 53.44827586206896,
-  "cp": 65.08967494960014,
-  "rl": 37.005001068115234,
-  "stop": 24.75,
-  "zone": [
-   25.0,
-   26.925
-  ],
-  "bp": 34.3805,
-  "tgt": 37.005001068115234,
-  "stp": 24.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19900326023%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19900326023",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.019490498602077418,
-  "graded_bars": 10
- },
- {
   "id": "DKI-1793805005",
   "ts_kst": "2026-11-05 00:10",
   "ts_utc": "2026-11-04T15:10:05+00:00",
@@ -83504,7 +83462,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210430002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210430002",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "XHLD-1797447339",
@@ -85875,6 +85836,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2606026003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2606026003",
+  "grade": "open"
+ },
+ {
+  "id": "CHGG-1797520209",
+  "ts_kst": "2026-12-18 00:10",
+  "ts_utc": "2026-12-17T15:10:09+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "CHGG",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +21.4% · 거래량 평소의 4.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CHGG 장중 급등 포착",
+  "body": "$0.522 (+21.4%) · 정규장 · 레벨 1 · 점수 17\n$0.550 넘으면 공매도 되사기 압박 ↑ · 갭 상승 후 버티는 중 · $1 미만, 상장폐지 주의\n• 전일 대비 +21.4% · 거래량 평소의 4.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.504 지정가(20일선, 기준가 대비 -3.4%) · 체결 가능성 약 66% · 손익분기 $0.510\n숏 지지구간 $0.400–$0.450 · 손절 $0.350 · 1차목표 $0.550\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.522,
+  "level": 1,
+  "score": 16.6,
+  "prob": 31.25,
+  "cp": 32.586898911399615,
+  "rl": 0.55,
+  "stop": 0.35000000000000003,
+  "zone": [
+   0.4,
+   0.45
+  ],
+  "bp": 0.5041,
+  "tgt": 0.55,
+  "stp": 0.35000000000000003,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
