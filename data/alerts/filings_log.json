@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "BMM",
-  "form": "6-K",
-  "acc": "0001554855-26-002493",
-  "items": "",
-  "filed": "2026-12-15",
-  "accepted": "2026-12-15T18:10:57+00:00",
-  "accepted_kst": "12/16 03:10",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "Date: News Release: Ticker Symbols: December 15, 2026 26-45 TSXV: MOON; NASDAQ: BMM NOT FOR DISTRIBUTION TO U.S. NEWSWIRE SERVICES OR FOR DISSEMINATION IN THE U",
-  "url": "https://www.sec.gov/Archives/edgar/data/1732379/000155485526002493/0001554855-26-002493-index.htm",
-  "seen_kst": "2026-12-16 04:31"
- },
- {
   "ticker": "BTQ",
   "form": "6-K",
   "acc": "0001279569-26-001159",
@@ -8675,5 +8656,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1227500/000165684226000004/0001656842-26-000004-index.htm",
   "seen_kst": "2026-12-18 05:17"
+ },
+ {
+  "ticker": "EQBK",
+  "form": "4",
+  "acc": "0002133000-26-000009",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T20:16:44+00:00",
+  "accepted_kst": "12/18 05:16",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $62,115 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Rogerson Donald Scott",
+  "url": "https://www.sec.gov/Archives/edgar/data/1227500/000213300026000009/0002133000-26-000009-index.htm",
+  "seen_kst": "2026-12-18 05:20"
  }
 ]
