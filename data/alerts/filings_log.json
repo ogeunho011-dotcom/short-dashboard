@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "FATN",
-  "form": "8-K",
-  "acc": "0001493152-26-056802",
-  "items": "5.07",
-  "filed": "2026-12-15",
-  "accepted": "2026-12-15T17:24:24+00:00",
-  "accepted_kst": "12/16 02:24",
-  "polarity": "neutral",
-  "label": "주총 결과",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.07. Submission of Matters to a Vote of Security Holders. On December 10, 2026, at the virtual annual meeting of stockholders (the “Annual Meeting”) of Fa",
-  "url": "https://www.sec.gov/Archives/edgar/data/1993400/000149315226056802/0001493152-26-056802-index.htm",
-  "seen_kst": "2026-12-16 04:31"
- },
- {
   "ticker": "IRMD",
   "form": "8-K",
   "acc": "0001628280-26-079151",
@@ -8675,5 +8658,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/811641/000143774926040150/0001437749-26-040150-index.htm",
   "seen_kst": "2026-12-18 05:05"
+ },
+ {
+  "ticker": "COSM",
+  "form": "4",
+  "acc": "0001477932-26-007603",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T20:08:52+00:00",
+  "accepted_kst": "12/18 05:08",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $74,999 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Siokas Grigorios",
+  "url": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007603/0001477932-26-007603-index.htm",
+  "seen_kst": "2026-12-18 05:12"
  }
 ]
