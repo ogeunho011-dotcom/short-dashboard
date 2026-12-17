@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ECX",
-  "form": "4/A",
-  "acc": "0001104659-26-136794",
-  "items": "",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T14:23:30+00:00",
-  "accepted_kst": "12/14 23:23",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1861974/000110465926136794/0001104659-26-136794-index.htm",
-  "seen_kst": "2026-12-15 19:41"
- },
- {
   "ticker": "LENZ",
   "form": "4/A",
   "acc": "0001373604-26-000089",
@@ -8693,5 +8676,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1785056/000215367526000004/0002153675-26-000004-index.htm",
   "seen_kst": "2026-12-18 04:32"
+ },
+ {
+  "ticker": "NWFL",
+  "form": "4",
+  "acc": "0001193125-26-501032",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:34:05+00:00",
+  "accepted_kst": "12/18 04:34",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526501032/0001193125-26-501032-index.htm",
+  "seen_kst": "2026-12-18 04:35"
  }
 ]
