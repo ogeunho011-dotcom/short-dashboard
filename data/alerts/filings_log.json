@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "NRSN",
-  "form": "6-K",
-  "acc": "0001213900-26-128669",
-  "items": "",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T13:40:55+00:00",
-  "accepted_kst": "12/11 22:40",
-  "polarity": "pos",
-  "label": "제휴·라이선스",
-  "cats": [
-   "제휴·라이선스"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Silexion and NeuroSense Announce Strategic Collaboration and License Agreement to Develop Novel Therapies for Glioblastoma Collaboration combines NeuroSense’s c",
-  "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/0001213900-26-128669-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
-  "ticker": "NKSH",
-  "form": "4",
-  "acc": "0002024245-26-000002",
-  "items": "",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T13:43:08+00:00",
-  "accepted_kst": "12/11 22:43",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/796534/000202424526000002/0002024245-26-000002-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
   "ticker": "IRS",
   "form": "6-K",
   "acc": "0000933267-26-000094",
@@ -8712,5 +8676,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1364954/000143774926040126/0001437749-26-040126-index.htm",
   "seen_kst": "2026-12-18 02:45"
+ },
+ {
+  "ticker": "KEQU",
+  "form": "4",
+  "acc": "0001775052-26-000009",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T17:47:01+00:00",
+  "accepted_kst": "12/18 02:47",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/55529/000177505226000009/0001775052-26-000009-index.htm",
+  "seen_kst": "2026-12-18 02:50"
+ },
+ {
+  "ticker": "TRIB",
+  "form": "6-K",
+  "acc": "0001554855-26-002504",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T17:47:53+00:00",
+  "accepted_kst": "12/18 02:47",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "EXPLANATORY NOTE Further to its press release dated December 15, 2026, Trinity Biotech plc (the “Company”) announces that its American Depositary Shares will ce",
+  "url": "https://www.sec.gov/Archives/edgar/data/888721/000155485526002504/0001554855-26-002504-index.htm",
+  "seen_kst": "2026-12-18 02:50"
  }
 ]
