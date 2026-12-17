@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "RPGL",
-  "form": "6-K",
-  "acc": "0001213900-26-128622",
-  "items": "",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T11:05:37+00:00",
-  "accepted_kst": "12/11 20:05",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Proposed Business Initiative On December 8, 2026, the board of directors (the “ Board ”) of Republic Power Group Limited (the “ Company ”) reviewed and approved",
-  "url": "https://www.sec.gov/Archives/edgar/data/1912884/000121390026128622/0001213900-26-128622-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
   "ticker": "CABO",
   "form": "8-K",
   "acc": "0000950157-26-001339",
@@ -8721,5 +8704,22 @@
   "headline": "McKnight Stephen H.",
   "url": "https://www.sec.gov/Archives/edgar/data/933972/000165495426010619/0001654954-26-010619-index.htm",
   "seen_kst": "2026-12-18 01:19"
+ },
+ {
+  "ticker": "FMBH",
+  "form": "4",
+  "acc": "0000700565-26-000054",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T16:30:55+00:00",
+  "accepted_kst": "12/18 01:30",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/700565/000070056526000054/0000700565-26-000054-index.htm",
+  "seen_kst": "2026-12-18 01:32"
  }
 ]
