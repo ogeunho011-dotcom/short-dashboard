@@ -1,43 +1,5 @@
 [
  {
-  "ticker": "CPSS",
-  "form": "424B2",
-  "acc": "0001683168-26-009480",
-  "items": "",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T15:39:27+00:00",
-  "accepted_kst": "12/15 00:39",
-  "polarity": "neg",
-  "label": "증자 서류(424B2)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/889609/000168316826009480/0001683168-26-009480-index.htm",
-  "seen_kst": "2026-12-15 19:41"
- },
- {
-  "ticker": "NIVF",
-  "form": "6-K",
-  "acc": "0001213900-26-129192",
-  "items": "",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T17:11:13+00:00",
-  "accepted_kst": "12/15 02:11",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "NewGen Global Limited Announces $1.5 Million Registered Direct Offering",
-  "url": "https://www.sec.gov/Archives/edgar/data/1981662/000121390026129192/0001213900-26-129192-index.htm",
-  "seen_kst": "2026-12-15 19:41"
- },
- {
   "ticker": "OPRX",
   "form": "4",
   "acc": "0001628280-26-078801",
@@ -8691,5 +8653,39 @@
   "headline": "December 17, 2026 PRESS RELEASE COMMUNITY BANCORP. ANNOUNCES QUARTERLY DIVIDEND Derby, VT For Immediate Release For more information, contact Christopher Caldwe",
   "url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/0001654954-26-010632-index.htm",
   "seen_kst": "2026-12-18 04:37"
+ },
+ {
+  "ticker": "CHMG",
+  "form": "4",
+  "acc": "0001836770-26-000009",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:36:14+00:00",
+  "accepted_kst": "12/18 04:36",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/763563/000183677026000009/0001836770-26-000009-index.htm",
+  "seen_kst": "2026-12-18 04:40"
+ },
+ {
+  "ticker": "NWFL",
+  "form": "4",
+  "acc": "0001193125-26-501049",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:37:22+00:00",
+  "accepted_kst": "12/18 04:37",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526501049/0001193125-26-501049-index.htm",
+  "seen_kst": "2026-12-18 04:40"
  }
 ]
