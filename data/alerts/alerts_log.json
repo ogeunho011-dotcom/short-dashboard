@@ -1,49 +1,5 @@
 [
  {
-  "id": "STIM-1793810092",
-  "ts_kst": "2026-11-05 01:34",
-  "ts_utc": "2026-11-04T16:34:52+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "STIM",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +27.2% · 거래량 평소의 10.7배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 STIM 장중 급등 포착 · 상위 확률 신호",
-  "body": "$2.875 (+27.2%) · 정규장 · 레벨 3 · 점수 46\n$3.30 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +27.2% · 거래량 평소의 10.7배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.731 지정가(기준가 $2.875의 −5%) · 체결 가능성 약 46% · 손익분기 $2.764\n숏 지지구간 $2.700–$2.800 · 손절 $2.650 · 1차목표 $3.300\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.875,
-  "level": 3,
-  "score": 46.4,
-  "prob": 53.44827586206896,
-  "cp": 54.24379291768933,
-  "rl": 3.300000000000002,
-  "stop": 2.6500000000000017,
-  "zone": [
-   2.7000000000000015,
-   2.8000000000000016
-  ],
-  "bp": 2.7312,
-  "tgt": 3.300000000000002,
-  "stp": 2.6500000000000017,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180627002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180627002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.08426086956521683,
-  "graded_bars": 1
- },
- {
   "id": "ARRY-1793810092",
   "ts_kst": "2026-11-05 01:34",
   "ts_utc": "2026-11-04T16:34:52+00:00",
@@ -85830,5 +85786,47 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "IVF-1797525749",
+  "ts_kst": "2026-12-18 01:42",
+  "ts_utc": "2026-12-17T16:42:29+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "IVF",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +20.7% · 거래량 평소의 4.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ IVF 장중 급등 포착",
+  "body": "$1.750 (+20.7%) · 정규장 · 레벨 2 · 점수 28\n시장에 도는 주식 119만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +20.7% · 거래량 평소의 4.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $1.662 지정가(기준가 $1.750의 −5%) · 체결 가능성 약 60% · 손익분기 $1.683\n숏 지지구간 $1.190–$1.690 · 손절 $0.875 · 1차목표 $5.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-30\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.75,
+  "level": 2,
+  "score": 27.6,
+  "prob": 21.428571428571427,
+  "cp": 2.333288727813221,
+  "rl": 5.0,
+  "stop": 0.875,
+  "zone": [
+   1.190000057220459,
+   1.690000057220459
+  ],
+  "bp": 1.6625,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-10-30"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201113002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201113002",
+  "grade": "n/a"
  }
 ]
