@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "IMCC",
-  "form": "SCHEDULE 13G/A",
-  "acc": "0002165512-26-000003",
-  "items": "",
-  "filed": "2026-12-10",
-  "accepted": "2026-12-10T22:16:45+00:00",
-  "accepted_kst": "12/11 07:16",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1792030/000216551226000003/0002165512-26-000003-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
   "ticker": "GBFH",
   "form": "4",
   "acc": "0001193125-26-493451",
@@ -8728,5 +8711,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926138220/0001104659-26-138220-index.htm",
   "seen_kst": "2026-12-18 00:32"
+ },
+ {
+  "ticker": "AYTU",
+  "form": "POS AM",
+  "acc": "0001104659-26-138221",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T15:31:40+00:00",
+  "accepted_kst": "12/18 00:31",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926138221/0001104659-26-138221-index.htm",
+  "seen_kst": "2026-12-18 00:34"
  }
 ]
