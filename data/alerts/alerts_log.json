@@ -1,47 +1,5 @@
 [
  {
-  "id": "PMAX-1793822898",
-  "ts_kst": "2026-11-05 05:08",
-  "ts_utc": "2026-11-04T20:08:18+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "PMAX",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 48%)"
-  ],
-  "title": "🚀 PMAX 상위 확률 신호",
-  "body": "$0.980 (+47.4%) · 정규장 · 레벨 4 · 점수 60\n$1.10 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 102만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.909 지정가(60일선, 기준가 대비 -7.3%) · 체결 가능성 약 44% · 손익분기 $0.920\n숏 지지구간 $0.800–$0.900 · 손절 $0.700 · 1차목표 $1.100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.9801,
-  "level": 4,
-  "score": 60.0,
-  "prob": 48.38638597281092,
-  "cp": 45.084985271030924,
-  "rl": 1.0999999999999999,
-  "stop": 0.7,
-  "zone": [
-   0.7999999999999999,
-   0.8999999999999999
-  ],
-  "bp": 0.909,
-  "tgt": 1.0999999999999999,
-  "stp": 0.7,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240905004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240905004",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.2917871645750434,
-  "graded_bars": 1
- },
- {
   "id": "ACEL-1793823508",
   "ts_kst": "2026-11-05 05:18",
   "ts_utc": "2026-11-04T20:18:28+00:00",
@@ -85728,6 +85686,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
+  "grade": "open"
+ },
+ {
+  "id": "LCU-1797536705",
+  "ts_kst": "2026-12-18 04:45",
+  "ts_utc": "2026-12-17T19:45:05+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "LCU",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +16.0% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ LCU 장중 급등 포착",
+  "body": "$8.690 (+16.0%) · 정규장 · 레벨 2 · 점수 39\n공매도 물량 대부분 손해 중, $9.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,599만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +16.0% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $8.255 지정가(기준가 $8.690의 −5%) · 체결 가능성 약 66% · 손익분기 $8.355\n숏 지지구간 $7.500–$8.000 · 손절 $7.000 · 1차목표 $9.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 8.69,
+  "level": 2,
+  "score": 39.4,
+  "prob": 47.808764940239065,
+  "cp": 47.9533089375187,
+  "rl": 9.0,
+  "stop": 7.0,
+  "zone": [
+   7.5,
+   8.0
+  ],
+  "bp": 8.2555,
+  "tgt": 9.0,
+  "stp": 7.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2610019006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2610019006",
   "grade": "open"
  }
 ]
