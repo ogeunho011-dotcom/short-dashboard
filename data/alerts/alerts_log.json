@@ -1,47 +1,5 @@
 [
  {
-  "id": "SRTA-1793812787",
-  "ts_kst": "2026-11-05 02:19",
-  "ts_utc": "2026-11-04T17:19:47+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "SRTA",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.3% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SRTA 장중 급등 포착",
-  "body": "$5.115 (+15.3%) · 정규장 · 레벨 1 · 점수 24\n$5.50 넘으면 공매도 되사기 압박 ↑ · 한 달 고점 돌파\n• 전일 대비 +15.3% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.859 지정가(기준가 $5.115의 −5%) · 체결 가능성 약 31% · 손익분기 $4.918\n숏 지지구간 $4.400–$4.650 · 손절 $4.300 · 1차목표 $5.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.115,
-  "level": 1,
-  "score": 23.8,
-  "prob": 53.44827586206896,
-  "cp": 44.65545951225421,
-  "rl": 5.499999999999996,
-  "stop": 4.3,
-  "zone": [
-   4.3999999999999995,
-   4.650249919891357
-  ],
-  "bp": 4.8592,
-  "tgt": 5.499999999999996,
-  "stp": 4.3,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210510002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210510002",
-  "grade": "hit",
-  "grade_day": 10,
-  "grade_ret": 0.03163440860215006,
-  "graded_bars": 10
- },
- {
   "id": "LAW-1793812944",
   "ts_kst": "2026-11-05 02:22",
   "ts_utc": "2026-11-04T17:22:24+00:00",
@@ -85795,6 +85753,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211223004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211223004",
+  "grade": "open"
+ },
+ {
+  "id": "DLHC-1797528449",
+  "ts_kst": "2026-12-18 02:27",
+  "ts_utc": "2026-12-17T17:27:29+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "DLHC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +25.7% · 거래량 평소의 6.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ DLHC 장중 급등 포착",
+  "body": "$1.860 (+25.7%) · 정규장 · 레벨 1 · 점수 18\n$2.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,449만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +25.7% · 거래량 평소의 6.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.767 지정가(기준가 $1.860의 −5%) · 체결 가능성 약 79% · 손익분기 $1.788\n숏 지지구간 $1.250–$1.500 · 손절 $1.000 · 1차목표 $2.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.86,
+  "level": 1,
+  "score": 17.9,
+  "prob": 38.456237077877326,
+  "cp": 34.82341043270617,
+  "rl": 2.0,
+  "stop": 1.0,
+  "zone": [
+   1.25,
+   1.5
+  ],
+  "bp": 1.767,
+  "tgt": 2.0,
+  "stp": 1.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19950818002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19950818002",
   "grade": "open"
  }
 ]
