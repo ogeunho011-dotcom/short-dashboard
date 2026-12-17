@@ -1,47 +1,5 @@
 [
  {
-  "id": "SLQT-1793823658",
-  "ts_kst": "2026-11-05 05:20",
-  "ts_utc": "2026-11-04T20:20:58+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "SLQT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.4% · 거래량 평소의 12.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SLQT 장중 급등 포착",
-  "body": "$0.488 (+16.4%) · 정규장 · 레벨 2 · 점수 26\n$0.600 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 13배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +16.4% · 거래량 평소의 12.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.464 지정가(기준가 $0.488의 −5%) · 체결 가능성 약 52% · 손익분기 $0.470\n숏 지지구간 $0.450–$0.488 · 손절 $0.400 · 1차목표 $0.600\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.4885,
-  "level": 2,
-  "score": 26.0,
-  "prob": 47.808764940239065,
-  "cp": 32.688905075343506,
-  "rl": 0.6,
-  "stop": 0.4,
-  "zone": [
-   0.45,
-   0.4884999990463257
-  ],
-  "bp": 0.4641,
-  "tgt": 0.6,
-  "stp": 0.4,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200521002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200521002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.18716683725690886,
-  "graded_bars": 1
- },
- {
   "id": "CYH-1793823658",
   "ts_kst": "2026-11-05 05:20",
   "ts_utc": "2026-11-04T20:20:58+00:00",
@@ -85716,6 +85674,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000211001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000211001",
+  "grade": "open"
+ },
+ {
+  "id": "BRUN-1797537755",
+  "ts_kst": "2026-12-18 05:02",
+  "ts_utc": "2026-12-17T20:02:35+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "BRUN",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +28.0% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 BRUN 장중 급등 포착 · 상위 확률 신호",
+  "body": "$3.790 (+28.0%) · 정규장 · 레벨 3 · 점수 54\n$4.00 넘으면 공매도 되사기 압박 ↑ · 갭 상승 후 버티는 중\n• 전일 대비 +28.0% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.763 지정가(20일선, 기준가 대비 -0.7%) · 체결 가능성 약 85% · 손익분기 $3.808\n숏 지지구간 $2.653–$3.000 · 손절 $1.895 · 1차목표 $4.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.79,
+  "level": 3,
+  "score": 53.9,
+  "prob": 52.91666666666666,
+  "cp": 30.741689985653096,
+  "rl": 4.0,
+  "stop": 1.8949999809265137,
+  "zone": [
+   2.652999973297119,
+   3.0
+  ],
+  "bp": 3.7625,
+  "tgt": 4.0,
+  "stp": 1.8949999809265137,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241230003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241230003",
   "grade": "open"
  }
 ]
