@@ -1,47 +1,5 @@
 [
  {
-  "id": "LMRI-1793824409",
-  "ts_kst": "2026-11-05 05:33",
-  "ts_utc": "2026-11-04T20:33:29+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "LMRI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.3% · 거래량 평소의 4.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ LMRI 장중 급등 포착",
-  "body": "$13.065 (+16.3%) · 정규장 · 레벨 1 · 점수 20\n공매도 물량 대부분 손해 중, $13.25 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +16.3% · 거래량 평소의 4.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $12.750–$13.000 · 손절 $12.500 · 1차목표 $13.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 13.065,
-  "level": 1,
-  "score": 19.9,
-  "prob": 53.44827586206896,
-  "cp": 69.26338876619334,
-  "rl": 13.25,
-  "stop": 12.5,
-  "zone": [
-   12.75,
-   13.0
-  ],
-  "bp": null,
-  "tgt": 13.25,
-  "stp": 12.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251211010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251211010",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.0010799846919250563,
-  "graded_bars": 2
- },
- {
   "id": "WEYS-1793824718",
   "ts_kst": "2026-11-05 05:38",
   "ts_utc": "2026-11-04T20:38:38+00:00",
@@ -85705,5 +85663,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240725004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240725004",
   "grade": "open"
+ },
+ {
+  "id": "SMJF-1797540214",
+  "ts_kst": "2026-12-18 05:43",
+  "ts_utc": "2026-12-17T20:43:34+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "SMJF",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 54k (당일 평균 11.3배)"
+  ],
+  "title": "🚀 SMJF 거래량 급증",
+  "body": "$0.509 (+81.0%) · 정규장 · 레벨 3 · 점수 44\n시장에 도는 주식 271만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 27배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 5분 거래량 54k (당일 평균 11.3배)\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.483 지정가(기준가 $0.509의 −5%) · 체결 가능성 약 82% · 손익분기 $0.489\n숏 지지구간 $0.500–$0.509 · 손절 $0.254 · 1차목표 $1.412\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5087,
+  "level": 3,
+  "score": 44.4,
+  "prob": 28.643216080402006,
+  "cp": 24.140567814831318,
+  "rl": 2.0,
+  "stop": 0.2543500065803528,
+  "zone": [
+   0.5,
+   0.5087000131607056
+  ],
+  "bp": 0.4833,
+  "tgt": null,
+  "stp": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a"
  }
 ]
