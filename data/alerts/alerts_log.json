@@ -1,47 +1,5 @@
 [
  {
-  "id": "LAW-1793821109",
-  "ts_kst": "2026-11-05 04:38",
-  "ts_utc": "2026-11-04T19:38:29+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "LAW",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +17.2% · 거래량 평소의 5.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ LAW 장중 급등 포착",
-  "body": "$6.085 (+17.2%) · 정규장 · 레벨 2 · 점수 32\n공매도 물량 대부분 손해 중, $6.25 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증\n• 전일 대비 +17.2% · 거래량 평소의 5.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $5.781 지정가(기준가 $6.085의 −5%) · 체결 가능성 약 30% · 손익분기 $5.851\n숏 지지구간 $5.750–$6.000 · 손절 $5.625 · 1차목표 $6.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 6.085,
-  "level": 2,
-  "score": 32.4,
-  "prob": 53.44827586206896,
-  "cp": 70.8197969764858,
-  "rl": 6.25,
-  "stop": 5.625,
-  "zone": [
-   5.75,
-   6.0
-  ],
-  "bp": 5.7808,
-  "tgt": 6.25,
-  "stp": 5.625,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210720007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210720007",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.08159572719802799,
-  "graded_bars": 1
- },
- {
   "id": "ADV-1793821405",
   "ts_kst": "2026-11-05 04:43",
   "ts_utc": "2026-11-04T19:43:25+00:00",
@@ -85739,6 +85697,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210430002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210430002",
+  "grade": "open"
+ },
+ {
+  "id": "WIMI-1797535338",
+  "ts_kst": "2026-12-18 04:22",
+  "ts_utc": "2026-12-17T19:22:18+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "WIMI",
+  "types": [
+   "prob",
+   "cover",
+   "rvol"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "커버 압력 81/100",
+   "5분 거래량 1,411k (당일 평균 12.2배)"
+  ],
+  "title": "🚀 WIMI 상위 확률 신호 · 커버 압력 · 거래량 급증",
+  "body": "$3.160 (+692.0%) · 정규장 · 레벨 4 · 점수 56\n공매도 물량 대부분 손해 중, $3.25 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,530만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 81/100\n• 5분 거래량 1,411k (당일 평균 12.2배)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.002 지정가(기준가 $3.160의 −5%) · 체결 가능성 약 51% · 손익분기 $3.038\n숏 지지구간 $2.750–$3.000 · 손절 $2.500 · 1차목표 $3.250\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.16,
+  "level": 4,
+  "score": 55.5,
+  "prob": 53.44827586206896,
+  "cp": 81.27384791447567,
+  "rl": 3.25,
+  "stop": 2.5,
+  "zone": [
+   2.75,
+   3.0
+  ],
+  "bp": 3.002,
+  "tgt": 3.25,
+  "stp": 2.5,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190725001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190725001",
   "grade": "open"
  }
 ]
