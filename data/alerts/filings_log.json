@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "PBFS",
-  "form": "8-K",
-  "acc": "0001104659-26-136118",
-  "items": "1.01,7.01,9.01",
-  "filed": "2026-12-10",
-  "accepted": "2026-12-10T14:15:42+00:00",
-  "accepted_kst": "12/10 23:15",
-  "polarity": "neutral",
-  "label": "중요 계약 · IR 자료",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "EXECUTION VERSION ​ VOTING AGREEMENT ​ December 9, 2026 ​ Champlain Bank Corporation 3900 NYS Route 22 Willsboro, NY 12996 ​ Ladies and Gentlemen: ​ The undersi",
-  "url": "https://www.sec.gov/Archives/edgar/data/1769663/000110465926136118/0001104659-26-136118-index.htm",
-  "seen_kst": "2026-12-10 23:25"
- },
- {
   "ticker": "SABR",
   "form": "8-K",
   "acc": "0001193125-26-492738",
@@ -8739,5 +8722,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926138175/0001104659-26-138175-index.htm",
   "seen_kst": "2026-12-18 00:04"
+ },
+ {
+  "ticker": "AYTU",
+  "form": "POS AM",
+  "acc": "0001104659-26-138176",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T15:04:10+00:00",
+  "accepted_kst": "12/18 00:04",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926138176/0001104659-26-138176-index.htm",
+  "seen_kst": "2026-12-18 00:08"
  }
 ]
