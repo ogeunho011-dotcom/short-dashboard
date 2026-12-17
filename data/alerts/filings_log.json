@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "PCLA",
-  "form": "6-K",
-  "acc": "0001493152-26-056308",
-  "items": "",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T13:55:04+00:00",
-  "accepted_kst": "12/11 22:55",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "December 10, 2026 Hideaki Horikiri President, COO and Director PicoCELA Inc. 2-34-5, Nihonbashi-Ningyocho, Chuo-ku, Tokyo, Japan Convocation of the Annual Gener",
-  "url": "https://www.sec.gov/Archives/edgar/data/2018462/000149315226056308/0001493152-26-056308-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
   "ticker": "NKSH",
   "form": "4",
   "acc": "0001706698-26-000002",
@@ -8710,5 +8693,22 @@
   "headline": "MIGLINO CHRISTOPHER",
   "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326008131/0001171843-26-008131-index.htm",
   "seen_kst": "2026-12-18 03:00"
+ },
+ {
+  "ticker": "PHOE",
+  "form": "6-K",
+  "acc": "0001493152-26-057187",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T18:01:40+00:00",
+  "accepted_kst": "12/18 03:01",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "POLL RESULTS OF THE EXTRAORDINARY GENERAL MEETING Reference is made to the Notice of Extraordinary General Meeting of Shareholders dated November 19, 2026 (the",
+  "url": "https://www.sec.gov/Archives/edgar/data/2035709/000149315226057187/0001493152-26-057187-index.htm",
+  "seen_kst": "2026-12-18 03:02"
  }
 ]
