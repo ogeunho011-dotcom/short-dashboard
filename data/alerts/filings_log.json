@@ -1,43 +1,5 @@
 [
  {
-  "ticker": "QSI",
-  "form": "4",
-  "acc": "0001193125-26-495264",
-  "items": "",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T13:00:06+00:00",
-  "accepted_kst": "12/14 22:00",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $981,546",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Kummeth Charles R.",
-  "url": "https://www.sec.gov/Archives/edgar/data/1816431/000119312526495264/0001193125-26-495264-index.htm",
-  "seen_kst": "2026-12-15 19:41"
- },
- {
-  "ticker": "NIVF",
-  "form": "424B5",
-  "acc": "0001213900-26-129124",
-  "items": "",
-  "filed": "2026-12-14",
-  "accepted": "2026-12-14T13:00:39+00:00",
-  "accepted_kst": "12/14 22:00",
-  "polarity": "neg",
-  "label": "증자 서류(424B5)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1981662/000121390026129124/0001213900-26-129124-index.htm",
-  "seen_kst": "2026-12-15 19:41"
- },
- {
   "ticker": "ECX",
   "form": "4/A",
   "acc": "0001104659-26-136794",
@@ -8697,5 +8659,39 @@
   "headline": "EX-99.1 2 bhsc_ex991.htm NEWS RELEASE DATED DECEMBER 17, 2026 Tate & Lyle and Bioharvest Launch Next Phase of Next-Generation Sweetener Development, Advancing T",
   "url": "https://www.sec.gov/Archives/edgar/data/1723464/000172346426000066/0001723464-26-000066-index.htm",
   "seen_kst": "2026-12-18 04:30"
+ },
+ {
+  "ticker": "NWFL",
+  "form": "4",
+  "acc": "0001193125-26-501022",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:30:28+00:00",
+  "accepted_kst": "12/18 04:30",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526501022/0001193125-26-501022-index.htm",
+  "seen_kst": "2026-12-18 04:32"
+ },
+ {
+  "ticker": "TRNR",
+  "form": "4",
+  "acc": "0002153675-26-000004",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T19:30:30+00:00",
+  "accepted_kst": "12/18 04:30",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1785056/000215367526000004/0002153675-26-000004-index.htm",
+  "seen_kst": "2026-12-18 04:32"
  }
 ]
