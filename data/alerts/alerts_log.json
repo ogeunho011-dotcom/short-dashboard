@@ -1,47 +1,5 @@
 [
  {
-  "id": "ENOV-1793824851",
-  "ts_kst": "2026-11-05 05:40",
-  "ts_utc": "2026-11-04T20:40:51+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "ENOV",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.5% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ENOV 장중 급등 포착",
-  "body": "$24.115 (+15.5%) · 정규장 · 레벨 2 · 점수 25\n공매도 물량 대부분 손해 중, $28.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +15.5% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $22.909 지정가(기준가 $24.115의 −5%) · 체결 가능성 약 33% · 손익분기 $23.186\n숏 지지구간 $23.000–$24.000 · 손절 $22.000 · 1차목표 $28.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 24.115,
-  "level": 2,
-  "score": 25.4,
-  "prob": 53.44827586206896,
-  "cp": 52.14495124646733,
-  "rl": 28.0,
-  "stop": 22.0,
-  "zone": [
-   23.0,
-   24.0
-  ],
-  "bp": 22.9092,
-  "tgt": 28.0,
-  "stp": 22.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220405002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220405002",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.14245530561162012,
-  "graded_bars": 10
- },
- {
   "id": "GMHS-1793825010",
   "ts_kst": "2026-11-05 05:43",
   "ts_utc": "2026-11-04T20:43:30+00:00",
@@ -85705,5 +85663,48 @@
    "accepted_kst": "12/18 05:53",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "AUID-1797541272",
+  "ts_kst": "2026-12-18 06:01",
+  "ts_utc": "2026-12-17T21:01:12+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "AUID",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 166k (당일 평균 5.9배)"
+  ],
+  "title": "🚀 AUID 거래량 급증",
+  "body": "$0.388 (+28.5%) · 정규장 · 레벨 3 · 점수 41\n$0.400 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,672만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 거래량 166k (당일 평균 5.9배)\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.369 지정가(기준가 $0.388의 −5%) · 체결 가능성 약 84% · 손익분기 $0.373\n숏 지지구간 $0.350–$0.388 · 손절 $0.300 · 1차목표 $0.400\n⚠ 424B 증자 설명서 2건 (30일 내, 최근 12/14)\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.3881,
+  "level": 3,
+  "score": 41.3,
+  "prob": 38.456237077877326,
+  "cp": 26.48811847958255,
+  "rl": 0.40000000000000013,
+  "stop": 0.3000000000000001,
+  "zone": [
+   0.3500000000000001,
+   0.3880999982357025
+  ],
+  "bp": 0.3687,
+  "tgt": 0.40000000000000013,
+  "stp": 0.3000000000000001,
+  "penalties": [
+   "424B 증자 설명서 2건 (30일 내, 최근 12/14)",
+   "역분할 관련 8-K (90일 내)",
+   "희석 위험 85/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210824002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210824002",
+  "grade": "open"
  }
 ]
