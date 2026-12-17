@@ -2,23 +2,6 @@
  {
   "ticker": "BANL",
   "form": "4",
-  "acc": "0001493152-26-056319",
-  "items": "",
-  "filed": "2026-12-11",
-  "accepted": "2026-12-11T14:06:53+00:00",
-  "accepted_kst": "12/11 23:06",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1914805/000149315226056319/0001493152-26-056319-index.htm",
-  "seen_kst": "2026-12-11 23:59"
- },
- {
-  "ticker": "BANL",
-  "form": "4",
   "acc": "0001493152-26-056321",
   "items": "",
   "filed": "2026-12-11",
@@ -8701,5 +8684,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/910612/000119312526500912/0001193125-26-500912-index.htm",
   "seen_kst": "2026-12-18 03:52"
+ },
+ {
+  "ticker": "CBL",
+  "form": "4",
+  "acc": "0001193125-26-500921",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T18:54:09+00:00",
+  "accepted_kst": "12/18 03:54",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/910612/000119312526500921/0001193125-26-500921-index.htm",
+  "seen_kst": "2026-12-18 03:55"
  }
 ]
