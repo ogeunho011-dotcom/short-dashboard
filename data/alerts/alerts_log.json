@@ -1,88 +1,5 @@
 [
  {
-  "id": "JXG-1793805915",
-  "ts_kst": "2026-11-05 00:25",
-  "ts_utc": "2026-11-04T15:25:15+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "JXG",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +25.9% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ JXG 장중 급등 포착",
-  "body": "$8.700 (+25.9%) · 정규장 · 레벨 1 · 점수 23\n공매도 물량 대부분 손해 중, $9.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 143만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +25.9% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $8.265 지정가(기준가 $8.700의 −5%) · 체결 가능성 약 52% · 손익분기 $8.365\n숏 지지구간 $8.000–$8.500 · 손절 $7.500 · 1차목표 $9.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 8.7,
-  "level": 1,
-  "score": 23.1,
-  "prob": 52.91666666666666,
-  "cp": 70.96672890724595,
-  "rl": 9.0,
-  "stop": 7.5,
-  "zone": [
-   8.0,
-   8.5
-  ],
-  "bp": 8.265,
-  "tgt": 9.0,
-  "stp": 7.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230426003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230426003",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.25262066773162495,
-  "graded_bars": 10
- },
- {
-  "id": "KPTI-1793806354",
-  "ts_kst": "2026-11-05 00:32",
-  "ts_utc": "2026-11-04T15:32:34+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "KPTI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.0% · 거래량 평소의 5.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ KPTI 장중 급등 포착",
-  "body": "$0.109 (+20.0%) · 정규장 · 레벨 2 · 점수 35\n최근 회사 공시 있음 · $1 미만, 상장폐지 주의\n• 전일 대비 +20.0% · 거래량 평소의 5.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.103 지정가(기준가 $0.109의 −5%) · 체결 가능성 약 85% · 손익분기 $0.104\n숏 지지구간 $0.076–$0.109 · 손절 $0.054 · 1차목표 $0.163\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.1086,
-  "level": 2,
-  "score": 34.8,
-  "prob": 31.25,
-  "cp": 29.678186,
-  "rl": 1.0,
-  "stop": 0.05429999902844429,
-  "zone": [
-   0.076019998639822,
-   0.10859999805688858
-  ],
-  "bp": 0.1032,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20131105002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20131105002",
-  "grade": "n/a"
- },
- {
   "id": "XCH-1793806354",
   "ts_kst": "2026-11-05 00:32",
   "ts_utc": "2026-11-04T15:32:34+00:00",
@@ -85859,6 +85776,84 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250203003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250203003",
+  "grade": "open"
+ },
+ {
+  "id": "EUDA-1797521238",
+  "ts_kst": "2026-12-18 00:27",
+  "ts_utc": "2026-12-17T15:27:18+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "EUDA",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +39.4% · 거래량 평소의 116.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ EUDA 장중 급등 포착",
+  "body": "$2.300 (+39.4%) · 정규장 · 레벨 4 · 점수 59\n시장에 도는 주식 189만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 35배 이상, 관심 급증\n• 전일 대비 +39.4% · 거래량 평소의 116.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 28%\n추천 매수가 $2.130 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -7.4%) · 체결 가능성 약 73% · 손익분기 $2.155\n숏 지지구간 $1.610–$2.000 · 손절 $1.150 · 1차목표 $4.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.3001,
+  "level": 4,
+  "score": 59.0,
+  "prob": 28.24755277723125,
+  "cp": 24.780178049821384,
+  "rl": 4.0,
+  "stop": 1.1500500440597534,
+  "zone": [
+   1.6100700616836547,
+   2.0
+  ],
+  "bp": 2.1296,
+  "tgt": 4.0,
+  "stp": 1.1500500440597534,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
+  "grade": "open"
+ },
+ {
+  "id": "DLHC-1797521238",
+  "ts_kst": "2026-12-18 00:27",
+  "ts_utc": "2026-12-17T15:27:18+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "DLHC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +27.7% · 거래량 평소의 5.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ DLHC 장중 급등 포착",
+  "body": "$1.890 (+27.7%) · 정규장 · 레벨 1 · 점수 13\n$2.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,449만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +27.7% · 거래량 평소의 5.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $1.795 지정가(기준가 $1.890의 −5%) · 체결 가능성 약 78% · 손익분기 $1.817\n숏 지지구간 $1.250–$1.500 · 손절 $1.000 · 1차목표 $2.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.8898,
+  "level": 1,
+  "score": 13.0,
+  "prob": 31.25,
+  "cp": 43.440132637346224,
+  "rl": 2.0,
+  "stop": 1.0,
+  "zone": [
+   1.25,
+   1.5
+  ],
+  "bp": 1.7953,
+  "tgt": 2.0,
+  "stp": 1.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19950818002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19950818002",
   "grade": "open"
  }
 ]
