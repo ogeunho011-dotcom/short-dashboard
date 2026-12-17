@@ -1,91 +1,5 @@
 [
  {
-  "id": "WEYS-1793817442",
-  "ts_kst": "2026-11-05 03:37",
-  "ts_utc": "2026-11-04T18:37:22+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "WEYS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.6% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ WEYS 장중 급등 포착",
-  "body": "$61.370 (+16.6%) · 정규장 · 레벨 2 · 점수 32\n공매도 물량 대부분 손해 중, $61.65 넘으면 급등 가능성 ↑ · 시장에 도는 주식 955만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +16.6% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $58.301 지정가(기준가 $61.370의 −5%) · 체결 가능성 약 13% · 손익분기 $59.005\n숏 지지구간 $58.000–$60.000 · 손절 $57.000 · 1차목표 $61.650\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 61.37,
-  "level": 2,
-  "score": 32.2,
-  "prob": 53.44827586206896,
-  "cp": 66.9172126660569,
-  "rl": 61.650001525878906,
-  "stop": 57.0,
-  "zone": [
-   58.0,
-   60.0
-  ],
-  "bp": 58.3015,
-  "tgt": 70.89750175476074,
-  "stp": 57.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19900326057%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19900326057",
-  "grade": "miss",
-  "grade_day": 9,
-  "grade_ret": -0.07981456489183814,
-  "graded_bars": 9
- },
- {
-  "id": "TREE-1793817589",
-  "ts_kst": "2026-11-05 03:39",
-  "ts_utc": "2026-11-04T18:39:49+00:00",
-  "date_et": "2026-11-04",
-  "session": "regular",
-  "ticker": "TREE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +32.1% · 거래량 평소의 6.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TREE 장중 급등 포착",
-  "body": "$38.375 (+32.1%) · 정규장 · 레벨 2 · 점수 40\n공매도 물량 대부분 손해 중, $41.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,404만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +32.1% · 거래량 평소의 6.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $38.000–$38.375 · 손절 $37.000 · 1차목표 $41.000\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 38.375,
-  "level": 2,
-  "score": 39.6,
-  "prob": 53.44827586206896,
-  "cp": 57.98800016408749,
-  "rl": 41.0,
-  "stop": 37.0,
-  "zone": [
-   38.0,
-   38.375
-  ],
-  "bp": null,
-  "tgt": 41.0,
-  "stp": 37.0,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20080812001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20080812001",
-  "grade": "miss",
-  "grade_day": 2,
-  "grade_ret": -0.04594790738879272,
-  "graded_bars": 2
- },
- {
   "id": "CMTG-1793818501",
   "ts_kst": "2026-11-05 03:55",
   "ts_utc": "2026-11-04T18:55:01+00:00",
@@ -85768,6 +85682,86 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220315003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220315003",
+  "grade": "open"
+ },
+ {
+  "id": "ORKT-1797532044",
+  "ts_kst": "2026-12-18 03:27",
+  "ts_utc": "2026-12-17T18:27:24+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "ORKT",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +31.6% · 거래량 평소의 5.9배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 ORKT 장중 급등 포착 · 상위 확률 신호",
+  "body": "$0.875 (+31.6%) · 정규장 · 레벨 3 · 점수 47\n$0.900 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 584만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +31.6% · 거래량 평소의 5.9배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.831 지정가(기준가 $0.875의 −5%) · 체결 가능성 약 69% · 손익분기 $0.841\n숏 지지구간 $0.850–$0.875 · 손절 $0.800 · 1차목표 $0.900\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.875,
+  "level": 3,
+  "score": 46.9,
+  "prob": 52.91666666666666,
+  "cp": 43.50032990007748,
+  "rl": 0.9000000000000004,
+  "stop": 0.8000000000000003,
+  "zone": [
+   0.8500000000000003,
+   0.875
+  ],
+  "bp": 0.8312,
+  "tgt": 0.9000000000000004,
+  "stp": 0.8000000000000003,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240725004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240725004",
+  "grade": "open"
+ },
+ {
+  "id": "ABR-1797532044",
+  "ts_kst": "2026-12-18 03:27",
+  "ts_utc": "2026-12-17T18:27:24+00:00",
+  "date_et": "2026-12-17",
+  "session": "regular",
+  "ticker": "ABR",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +26.1% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ABR 장중 급등 포착",
+  "body": "$0.782 (+26.1%) · 정규장 · 레벨 1 · 점수 13\n$1.00 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 전일 대비 +26.1% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.743 지정가(기준가 $0.782의 −5%) · 체결 가능성 약 69% · 손익분기 $0.752\n숏 지지구간 $0.500–$0.750 · 손절 $0.391 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.7821,
+  "level": 1,
+  "score": 13.0,
+  "prob": 38.456237077877326,
+  "cp": 20.65875994470052,
+  "rl": 1.0,
+  "stop": 0.3910500109195709,
+  "zone": [
+   0.5,
+   0.75
+  ],
+  "bp": 0.743,
+  "tgt": 1.0,
+  "stp": 0.3910500109195709,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
