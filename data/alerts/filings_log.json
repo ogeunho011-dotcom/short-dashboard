@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ATS",
-  "form": "6-K",
-  "acc": "0001628280-26-079981",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:15:42+00:00",
-  "accepted_kst": "12/17 23:15",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "6-K 1 cfopressrelease-vdec16post.htm 6-K ATS Corporation Appoints Todd Patriacca as Chief Financial Officer Accomplished finance leader with more than 30 years ",
-  "url": "https://www.sec.gov/Archives/edgar/data/1394832/000162828026079981/0001628280-26-079981-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "AYTU",
   "form": "25-NSE",
   "acc": "0001354457-26-001207",
@@ -8669,5 +8652,24 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1494891/000135475026000003/0001354750-26-000003-index.htm",
   "seen_kst": "2026-12-19 01:07"
+ },
+ {
+  "ticker": "BBCI",
+  "form": "6-K",
+  "acc": "0001493152-26-057316",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T16:06:43+00:00",
+  "accepted_kst": "12/19 01:06",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "SUBSCRIPTION AGREEMENT This SUBSCRIPTION AGREEMENT (this “ Subscription Agreement ”) is entered into this 17th day of December, 2026, by and between Bradbury Ca",
+  "url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226057316/0001493152-26-057316-index.htm",
+  "seen_kst": "2026-12-19 01:09"
  }
 ]
