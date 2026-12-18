@@ -1,44 +1,5 @@
 [
  {
-  "id": "PLCE-1793889537",
-  "ts_kst": "2026-11-05 23:38",
-  "ts_utc": "2026-11-05T14:38:57+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "PLCE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.9% · 거래량 평소의 56.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PLCE 장중 급등 포착",
-  "body": "$0.295 (+22.9%) · 정규장 · 레벨 3 · 점수 54\n오늘 거래량 평소의 17배 이상, 관심 급증 · 갭 상승 후 버티는 중 · $1 미만, 상장폐지 주의\n• 전일 대비 +22.9% · 거래량 평소의 56.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $0.280 지정가(기준가 $0.295의 −5%) · 체결 가능성 약 84% · 손익분기 $0.284\n숏 지지구간 $0.250–$0.295 · 손절 $0.147 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.295,
-  "level": 3,
-  "score": 54.1,
-  "prob": 41.48807904228051,
-  "cp": 36.197515322443124,
-  "rl": 0.75,
-  "stop": 0.14749999344348907,
-  "zone": [
-   0.25,
-   0.29499998688697815
-  ],
-  "bp": 0.2802,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19970919001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19970919001",
-  "grade": "n/a"
- },
- {
   "id": "JDZG-1793889736",
   "ts_kst": "2026-11-05 23:42",
   "ts_utc": "2026-11-05T14:42:16+00:00",
@@ -85766,6 +85727,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241119001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241119001",
+  "grade": "open"
+ },
+ {
+  "id": "TRVG-1797613478",
+  "ts_kst": "2026-12-19 02:04",
+  "ts_utc": "2026-12-18T17:04:38+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "TRVG",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.9% · 거래량 평소의 6.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ TRVG 장중 급등 포착",
+  "body": "$4.673 (+23.9%) · 정규장 · 레벨 1 · 점수 25\n$5.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 859만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.9% · 거래량 평소의 6.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $4.388 지정가(60일선, 기준가 대비 -6.1%) · 체결 가능성 약 59% · 손익분기 $4.441\n숏 지지구간 $4.000–$4.250 · 손절 $3.750 · 1차목표 $5.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.6725,
+  "level": 1,
+  "score": 25.0,
+  "prob": 45.01661129568107,
+  "cp": 37.99718518534707,
+  "rl": 5.0,
+  "stop": 3.75,
+  "zone": [
+   4.0,
+   4.25
+  ],
+  "bp": 4.3876,
+  "tgt": 5.0,
+  "stp": 3.75,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161216001",
   "grade": "open"
  }
 ]
