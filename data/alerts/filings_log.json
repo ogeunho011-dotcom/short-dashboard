@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "MOBX",
-  "form": "8-K",
-  "acc": "0001493152-26-057147",
-  "items": "7.01,8.01,9.01",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:15:31+00:00",
-  "accepted_kst": "12/17 23:15",
-  "polarity": "neg",
-  "label": "파산·청산",
-  "cats": [],
-  "negs": [
-   "파산·청산"
-  ],
-  "strength": 0,
-  "headline": "Item 7.01. Regulation FD Disclosure. Mobix Labs, Inc. (the “Company”) has engaged in preliminary discussions with multiple parties regarding potential business",
-  "url": "https://www.sec.gov/Archives/edgar/data/1855467/000149315226057147/0001493152-26-057147-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
-  "ticker": "QTEX",
-  "form": "6-K",
-  "acc": "0001185185-26-006103",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:15:36+00:00",
-  "accepted_kst": "12/17 23:15",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "QTREX Among Eight Companies Forming Israel’s Cryogenics Consortium for Quantum Computing The group also includes NVIDIA, Ricor, CryoR, Elbit Systems Aerospace,",
-  "url": "https://www.sec.gov/Archives/edgar/data/1837493/000118518526006103/0001185185-26-006103-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "ATS",
   "form": "6-K",
   "acc": "0001628280-26-079981",
@@ -8671,5 +8635,39 @@
   "headline": "LOO SEE YUEN",
   "url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226057312/0001493152-26-057312-index.htm",
   "seen_kst": "2026-12-19 00:59"
+ },
+ {
+  "ticker": "BBCI",
+  "form": "SCHEDULE 13D/A",
+  "acc": "0001493152-26-057314",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T16:03:18+00:00",
+  "accepted_kst": "12/19 01:03",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226057314/0001493152-26-057314-index.htm",
+  "seen_kst": "2026-12-19 01:07"
+ },
+ {
+  "ticker": "SRTS",
+  "form": "4",
+  "acc": "0001354750-26-000003",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T16:04:14+00:00",
+  "accepted_kst": "12/19 01:04",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1494891/000135475026000003/0001354750-26-000003-index.htm",
+  "seen_kst": "2026-12-19 01:07"
  }
 ]
