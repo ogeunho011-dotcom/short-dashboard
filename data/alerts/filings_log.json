@@ -2,23 +2,6 @@
  {
   "ticker": "AYTU",
   "form": "POS AM",
-  "acc": "0001104659-26-138250",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T15:53:57+00:00",
-  "accepted_kst": "12/18 00:53",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926138250/0001104659-26-138250-index.htm",
-  "seen_kst": "2026-12-18 00:57"
- },
- {
-  "ticker": "AYTU",
-  "form": "POS AM",
   "acc": "0001104659-26-138251",
   "items": "",
   "filed": "2026-12-17",
@@ -8664,5 +8647,22 @@
   "headline": "Item 1.01. Entry into a Material Definitive Agreement. As disclosed in the Current Report on Form 8-K of Alpha Modus Holdings, Inc. (the “ Company ”) filed on D",
   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226057383/0001493152-26-057383-index.htm",
   "seen_kst": "2026-12-19 05:23"
+ },
+ {
+  "ticker": "CFFN",
+  "form": "8-K",
+  "acc": "0001490906-26-000051",
+  "items": "7.01,9.01",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T20:32:26+00:00",
+  "accepted_kst": "12/19 05:32",
+  "polarity": "neutral",
+  "label": "IR 자료",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "0001490906 FALSE 0001490906 2026-12-18 2026-12-18 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Se",
+  "url": "https://www.sec.gov/Archives/edgar/data/1490906/000149090626000051/0001490906-26-000051-index.htm",
+  "seen_kst": "2026-12-19 05:34"
  }
 ]
