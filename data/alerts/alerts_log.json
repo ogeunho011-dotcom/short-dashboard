@@ -1,48 +1,5 @@
 [
  {
-  "id": "CLGN-fil-0001213900-26-116147",
-  "ts_kst": "2026-11-05 23:02",
-  "ts_utc": "2026-11-05T14:02:23+00:00",
-  "date_et": "2026-11-05",
-  "session": "filing",
-  "ticker": "CLGN",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "6-K 제휴·라이선스"
-  ],
-  "title": "📢 CLGN 호재 공시",
-  "body": "6-K · 제휴·라이선스 (11/05 22:55 KST)\nLightSolver Secures ~$1.8 Million Grant from Israel’s Innovation Authority to Advance its Laser Processing Unit (LPU) Government-backed R&D \n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180131001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180131001",
-  "grade": "n/a",
-  "filing": {
-   "form": "6-K",
-   "acc": "0001213900-26-116147",
-   "items": "",
-   "label": "제휴·라이선스",
-   "cats": [
-    "제휴·라이선스"
-   ],
-   "strength": 4,
-   "headline": "LightSolver Secures ~$1.8 Million Grant from Israel’s Innovation Authority to Advance its Laser Processing Unit (LPU) Government-backed R&D program to advance n",
-   "url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026116147/0001213900-26-116147-index.htm",
-   "accepted_kst": "11/05 22:55",
-   "polarity": "pos"
-  }
- },
- {
   "id": "OMH-1793887781",
   "ts_kst": "2026-11-05 23:09",
   "ts_utc": "2026-11-05T14:09:41+00:00",
@@ -85781,6 +85738,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220103006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220103006",
+  "grade": "open"
+ },
+ {
+  "id": "ALTI-1797612113",
+  "ts_kst": "2026-12-19 01:41",
+  "ts_utc": "2026-12-18T16:41:53+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "ALTI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +32.9% · 거래량 평소의 3.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ALTI 장중 급등 포착",
+  "body": "$2.059 (+32.9%) · 정규장 · 레벨 1 · 점수 22\n$2.75 넘으면 공매도 되사기 압박 ↑ · 한 달 고점 돌파\n• 전일 대비 +32.9% · 거래량 평소의 3.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.957 지정가(기준가 $2.059의 −5%) · 체결 가능성 약 59% · 손익분기 $1.980\n숏 지지구간 $2.000–$2.059 · 손절 $1.750 · 1차목표 $2.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.0595,
+  "level": 1,
+  "score": 22.5,
+  "prob": 53.44827586206896,
+  "cp": 34.7133946094417,
+  "rl": 2.75,
+  "stop": 1.75,
+  "zone": [
+   2.0,
+   2.059499979019165
+  ],
+  "bp": 1.9565,
+  "tgt": 2.75,
+  "stp": 1.75,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230104001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230104001",
   "grade": "open"
  }
 ]
