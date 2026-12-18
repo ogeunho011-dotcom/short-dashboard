@@ -1,47 +1,5 @@
 [
  {
-  "id": "HLP-1793892684",
-  "ts_kst": "2026-11-06 00:31",
-  "ts_utc": "2026-11-05T15:31:24+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "HLP",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 48%)"
-  ],
-  "title": "🚀 HLP 상위 확률 신호",
-  "body": "$3.375 (+15.2%) · 정규장 · 레벨 3 · 점수 40\n$4.69 넘으면 공매도 되사기 압박 ↑ · $3 다시 회복\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $3.316 지정가(20일선, 기준가 대비 -1.8%) · 체결 가능성 약 83% · 손익분기 $3.356\n숏 지지구간 $2.362–$2.362 · 손절 $1.688 · 1차목표 $4.690\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.375,
-  "level": 3,
-  "score": 40.4,
-  "prob": 47.808764940239065,
-  "cp": 29.77548994025694,
-  "rl": 4.690000057220459,
-  "stop": 1.6875,
-  "zone": [
-   2.3625,
-   2.3625
-  ],
-  "bp": 3.3158,
-  "tgt": 4.690000057220459,
-  "stp": 1.6875,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230329002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230329002",
-  "grade": "hit",
-  "grade_day": 7,
-  "grade_ret": 0.1888148232919199,
-  "graded_bars": 7
- },
- {
   "id": "FLYE-1793893077",
   "ts_kst": "2026-11-06 00:37",
   "ts_utc": "2026-11-05T15:37:57+00:00",
@@ -85753,5 +85711,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211110005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211110005",
   "grade": "open"
+ },
+ {
+  "id": "DCX-1797617859",
+  "ts_kst": "2026-12-19 03:17",
+  "ts_utc": "2026-12-18T18:17:39+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "DCX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "5분 +11.4% 급변 · 전일 대비 +400.4% — 추격 매수 주의"
+  ],
+  "title": "⚡ DCX 장중 급등 포착",
+  "body": "$0.624 (+400.4%) · 정규장 · 레벨 2 · 점수 33\n시장에 도는 주식 1,956만 주뿐이라 쉽게 크게 움직임 · 최근 회사 공시 있음 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +11.4% 급변 · 전일 대비 +400.4% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 13%\n추천 매수가 $0.593 지정가(기준가 $0.624의 −5%) · 체결 가능성 약 72% · 손익분기 $0.600\n숏 지지구간 $0.437–$0.624 · 손절 $0.312 · 1차목표 $1.580\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 12/01)\n⚠ 역분할 2026-12-18\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.624,
+  "level": 2,
+  "score": 32.6,
+  "prob": 12.916666666666668,
+  "cp": 2.0,
+  "rl": 20.0,
+  "stop": 0.31200000643730164,
+  "zone": [
+   0.43680000901222227,
+   0.6240000128746033
+  ],
+  "bp": 0.5928,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 12/01)",
+   "역분할 2026-12-18",
+   "희석 위험 60/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220107002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220107002",
+  "grade": "n/a"
  }
 ]
