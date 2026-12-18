@@ -1,50 +1,5 @@
 [
  {
-  "id": "BDMD-1793886708",
-  "ts_kst": "2026-11-05 22:51",
-  "ts_utc": "2026-11-05T13:51:48+00:00",
-  "date_et": "2026-11-05",
-  "session": "pre",
-  "ticker": "BDMD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "5분 +11.2% 급변 · 전일 대비 +33.9% — 추격 매수 주의"
-  ],
-  "title": "⚡ BDMD 장중 급등 포착",
-  "body": "$0.146 (+33.9%) · 프리마켓 · 레벨 1 · 점수 24\n공매도 물량 대부분 손해 중, $0.150 넘으면 급등 가능성 ↑ · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +11.2% 급변 · 전일 대비 +33.9% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 44%\n추천 매수가 $0.136 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -6.7%) · 체결 가능성 약 84% · 손익분기 $0.138\n숏 지지구간 $0.102–$0.102 · 손절 $0.073 · 1차목표 $0.150\n⚠ 희석 위험 70/100\n⚠ 최근 악재 공시: 6-K 상장 유지 기준 미달·상폐 위험 (11/05)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.146,
-  "level": 1,
-  "score": 24.5,
-  "prob": 44.09070718010198,
-  "cp": 47.95592385573191,
-  "rl": 0.15000000000000002,
-  "stop": 0.073,
-  "zone": [
-   0.10219999999999999,
-   0.10219999999999999
-  ],
-  "bp": 0.1362,
-  "tgt": 0.15000000000000002,
-  "stp": 0.073,
-  "penalties": [
-   "희석 위험 70/100",
-   "최근 악재 공시: 6-K 상장 유지 기준 미달·상폐 위험 (11/05)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211213015%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211213015",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": -0.13750683963951993,
-  "graded_bars": 5
- },
- {
   "id": "PRE-fil-0001628280-26-070655",
   "ts_kst": "2026-11-05 22:54",
   "ts_utc": "2026-11-05T13:54:50+00:00",
@@ -85784,5 +85739,46 @@
    "accepted_kst": "12/19 00:58",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "ZYN-1797610321",
+  "ts_kst": "2026-12-19 01:12",
+  "ts_utc": "2026-12-18T16:12:01+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "ZYN",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 10k (당일 평균 5.9배)"
+  ],
+  "title": "🚀 ZYN 거래량 급증",
+  "body": "$2.713 (+1091.3%) · 정규장 · 레벨 3 · 점수 54\n공매도 물량 대부분 손해 중 · 시장에 도는 주식 1,269만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 5분 거래량 10k (당일 평균 5.9배)\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $2.508 지정가(20일선, 기준가 대비 -7.6%) · 체결 가능성 약 46% · 손익분기 $2.538\n숏 지지구간 $1.899–$1.899 · 손절 $1.356 · 1차목표 $4.069\n⚠ 역분할 2026-12-18\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.7127,
+  "level": 3,
+  "score": 54.0,
+  "prob": 24.587706146926536,
+  "cp": 40.51634046325475,
+  "rl": 12.399999618530273,
+  "stop": 1.3563499450683594,
+  "zone": [
+   1.898889923095703,
+   1.898889923095703
+  ],
+  "bp": 2.5076,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 2026-12-18"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a"
  }
 ]
