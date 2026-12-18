@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "NXL",
-  "form": "EFFECT",
-  "acc": "9999999995-26-003848",
-  "items": ",,",
-  "filed": "2026-12-16",
-  "accepted": "2026-12-17T05:15:11+00:00",
-  "accepted_kst": "12/17 14:15",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1527352/999999999526003848/9999999995-26-003848-index.htm",
-  "seen_kst": "2026-12-18 00:32"
- },
- {
   "ticker": "AYTU",
   "form": "POS AM",
   "acc": "0001104659-26-138213",
@@ -8668,5 +8651,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526503095/0001193125-26-503095-index.htm",
   "seen_kst": "2026-12-19 04:58"
+ },
+ {
+  "ticker": "PZG",
+  "form": "4",
+  "acc": "0001193125-26-503096",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T19:57:58+00:00",
+  "accepted_kst": "12/19 04:57",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1629210/000119312526503096/0001193125-26-503096-index.htm",
+  "seen_kst": "2026-12-19 05:00"
  }
 ]
