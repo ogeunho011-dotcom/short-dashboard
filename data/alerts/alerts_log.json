@@ -1,178 +1,5 @@
 [
  {
-  "id": "DNUT-1793897489",
-  "ts_kst": "2026-11-06 01:51",
-  "ts_utc": "2026-11-05T16:51:29+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "DNUT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +28.8% · 거래량 평소의 10.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DNUT 장중 급등 포착",
-  "body": "$4.535 (+28.8%) · 정규장 · 레벨 1 · 점수 19\n공매도 물량 대부분 손해 중, $4.60 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +28.8% · 거래량 평소의 10.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.308 지정가(기준가 $4.535의 −5%) · 체결 가능성 약 28% · 손익분기 $4.360\n숏 지지구간 $3.900–$4.122 · 손절 $3.850 · 1차목표 $4.600\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.535,
-  "level": 1,
-  "score": 19.3,
-  "prob": 53.44827586206896,
-  "cp": 75.92975084046657,
-  "rl": 4.600000000000001,
-  "stop": 3.8500000000000014,
-  "zone": [
-   3.9000000000000012,
-   4.1222499465942395
-  ],
-  "bp": 4.3082,
-  "tgt": 4.600000000000001,
-  "stp": 3.8500000000000014,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210630006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210630006",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.1570474090407935,
-  "graded_bars": 1
- },
- {
-  "id": "INTZ-1793898237",
-  "ts_kst": "2026-11-06 02:03",
-  "ts_utc": "2026-11-05T17:03:57+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "INTZ",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +34.7% · 거래량 평소의 39.3배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 INTZ 장중 급등 포착 · 상위 확률 신호",
-  "body": "$0.647 (+34.7%) · 정규장 · 레벨 3 · 점수 46\n$0.700 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 21배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +34.7% · 거래량 평소의 39.3배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.599 지정가(20일선, 기준가 대비 -7.3%) · 체결 가능성 약 50% · 손익분기 $0.607\n숏 지지구간 $0.550–$0.600 · 손절 $0.525 · 1차목표 $0.700\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 최근 악재 공시: 8-K 역분할 (11/05)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.6468,
-  "level": 3,
-  "score": 46.1,
-  "prob": 52.91666666666666,
-  "cp": 46.004659091989076,
-  "rl": 0.7,
-  "stop": 0.525,
-  "zone": [
-   0.55,
-   0.6000000000000001
-  ],
-  "bp": 0.5993,
-  "tgt": 0.7,
-  "stp": 0.525,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "최근 악재 공시: 8-K 역분할 (11/05)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201009002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201009002",
-  "grade": "miss",
-  "grade_day": 2,
-  "grade_ret": -0.19431168831168832,
-  "graded_bars": 2
- },
- {
-  "id": "TBI-1793898237",
-  "ts_kst": "2026-11-06 02:03",
-  "ts_utc": "2026-11-05T17:03:57+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "TBI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.0% · 거래량 평소의 9.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TBI 장중 급등 포착",
-  "body": "$12.000 (+22.0%) · 정규장 · 레벨 1 · 점수 24\n공매도 물량 대부분 손해 중, $13.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +22.0% · 거래량 평소의 9.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $11.400 지정가(기준가 $12.000의 −5%) · 체결 가능성 약 32% · 손익분기 $11.538\n숏 지지구간 $9.500–$10.025 · 손절 $9.000 · 1차목표 $13.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 12.0,
-  "level": 1,
-  "score": 24.3,
-  "prob": 53.43533888189172,
-  "cp": 55.001300867636175,
-  "rl": 13.0,
-  "stop": 9.0,
-  "zone": [
-   9.5,
-   10.025
-  ],
-  "bp": 11.4,
-  "tgt": 13.0,
-  "stp": 9.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19900326070%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19900326070",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.05099999682108557,
-  "graded_bars": 10
- },
- {
-  "id": "ARDT-1793898549",
-  "ts_kst": "2026-11-06 02:09",
-  "ts_utc": "2026-11-05T17:09:09+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "ARDT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +17.4% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ARDT 장중 급등 포착",
-  "body": "$15.250 (+17.4%) · 정규장 · 레벨 2 · 점수 31\n공매도 물량 대부분 손해 중, $16.23 넘으면 급등 가능성 ↑ · 1년 최고가 돌파\n• 전일 대비 +17.4% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $14.487 지정가(기준가 $15.250의 −5%) · 체결 가능성 약 26% · 손익분기 $14.662\n숏 지지구간 $11.500–$12.000 · 손절 $11.000 · 1차목표 $16.230\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 15.25,
-  "level": 2,
-  "score": 30.6,
-  "prob": 53.44827586206896,
-  "cp": 67.90634144517,
-  "rl": 16.229999542236328,
-  "stop": 11.0,
-  "zone": [
-   11.5,
-   12.0
-  ],
-  "bp": 14.4875,
-  "tgt": 16.229999542236328,
-  "stp": 11.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNYS0240718001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNYS0240718001",
-  "grade": "hit",
-  "grade_day": 9,
-  "grade_ret": -0.023049195336513777,
-  "graded_bars": 9
- },
- {
   "id": "EDHL-1793898688",
   "ts_kst": "2026-11-06 02:11",
   "ts_utc": "2026-11-05T17:11:28+00:00",
@@ -85738,6 +85565,178 @@
    "headline": "Forman Michael C.",
    "url": "https://www.sec.gov/Archives/edgar/data/1568194/000110465926138589/0001104659-26-138589-index.htm",
    "accepted_kst": "12/18 07:59",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "CTO-fil-0000023795-26-000003",
+  "ts_kst": "2026-12-19 06:44",
+  "ts_utc": "2026-12-18T21:44:29+00:00",
+  "date_et": "2026-12-18",
+  "session": "filing",
+  "ticker": "CTO",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "4 내부자 장내 매수 $357,450"
+  ],
+  "title": "📢 CTO 호재 공시",
+  "body": "4 · 내부자 장내 매수 $357,450 (12/19 06:30 KST)\nCTO Realty Growth, Inc.\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a",
+  "filing": {
+   "form": "4",
+   "acc": "0000023795-26-000003",
+   "items": "",
+   "label": "내부자 장내 매수 $357,450",
+   "cats": [
+    "내부자 장내 매수"
+   ],
+   "strength": 4,
+   "headline": "CTO Realty Growth, Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/23795/000002379526000003/0000023795-26-000003-index.htm",
+   "accepted_kst": "12/19 06:30",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "LX-fil-0001193125-26-503318",
+  "ts_kst": "2026-12-19 06:44",
+  "ts_utc": "2026-12-18T21:44:29+00:00",
+  "date_et": "2026-12-18",
+  "session": "filing",
+  "ticker": "LX",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "4 내부자 장내 매수 $464,429"
+  ],
+  "title": "📢 LX 호재 공시",
+  "body": "4 · 내부자 장내 매수 $464,429 (12/19 06:30 KST)\nXiao Wenjie\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171220002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171220002",
+  "grade": "n/a",
+  "filing": {
+   "form": "4",
+   "acc": "0001193125-26-503318",
+   "items": "",
+   "label": "내부자 장내 매수 $464,429",
+   "cats": [
+    "내부자 장내 매수"
+   ],
+   "strength": 4,
+   "headline": "Xiao Wenjie",
+   "url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526503318/0001193125-26-503318-index.htm",
+   "accepted_kst": "12/19 06:30",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "SPRO-fil-0001193125-26-503326",
+  "ts_kst": "2026-12-19 06:44",
+  "ts_utc": "2026-12-18T21:44:29+00:00",
+  "date_et": "2026-12-18",
+  "session": "filing",
+  "ticker": "SPRO",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "8-K FDA 승인·허가"
+  ],
+  "title": "📢 SPRO 호재 공시",
+  "body": "8-K · FDA 승인·허가 (12/19 06:32 KST)\nItem 8.01 Other Events. On December 10, 2026, Spero Therapeutics, Inc. (the “Company”) was notified by GlaxoSmithKline Intellectual Property\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171101005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171101005",
+  "grade": "n/a",
+  "filing": {
+   "form": "8-K",
+   "acc": "0001193125-26-503326",
+   "items": "8.01",
+   "label": "FDA 승인·허가",
+   "cats": [
+    "FDA 승인·허가"
+   ],
+   "strength": 5,
+   "headline": "Item 8.01 Other Events. On December 10, 2026, Spero Therapeutics, Inc. (the “Company”) was notified by GlaxoSmithKline Intellectual Property (No. 3) Limited (“G",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701108/000119312526503326/0001193125-26-503326-index.htm",
+   "accepted_kst": "12/19 06:32",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "ZVIA-fil-0001792549-26-000043",
+  "ts_kst": "2026-12-19 06:44",
+  "ts_utc": "2026-12-18T21:44:29+00:00",
+  "date_et": "2026-12-18",
+  "session": "filing",
+  "ticker": "ZVIA",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "4 내부자 장내 매수 $1,156,442"
+  ],
+  "title": "📢 ZVIA 호재 공시",
+  "body": "4 · 내부자 장내 매수 $1,156,442 (12/19 06:39 KST)\nTopline Capital Management, LLC\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a",
+  "filing": {
+   "form": "4",
+   "acc": "0001792549-26-000043",
+   "items": "",
+   "label": "내부자 장내 매수 $1,156,442",
+   "cats": [
+    "내부자 장내 매수"
+   ],
+   "strength": 4,
+   "headline": "Topline Capital Management, LLC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854139/000179254926000043/0001792549-26-000043-index.htm",
+   "accepted_kst": "12/19 06:39",
    "polarity": "pos"
   }
  }
