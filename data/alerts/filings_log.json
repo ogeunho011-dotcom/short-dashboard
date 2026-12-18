@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "AYTU",
-  "form": "POS AM",
-  "acc": "0001104659-26-138176",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T15:04:10+00:00",
-  "accepted_kst": "12/18 00:04",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926138176/0001104659-26-138176-index.htm",
-  "seen_kst": "2026-12-18 00:08"
- },
- {
   "ticker": "HTOO",
   "form": "6-K",
   "acc": "0001493152-26-057166",
@@ -8666,5 +8649,22 @@
   "headline": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. ​",
   "url": "https://www.sec.gov/Archives/edgar/data/916907/000110465926139045/0001104659-26-139045-index.htm",
   "seen_kst": "2026-12-19 03:58"
+ },
+ {
+  "ticker": "FRAF",
+  "form": "4",
+  "acc": "0001370014-26-000006",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T19:00:22+00:00",
+  "accepted_kst": "12/19 04:00",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $12,816 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Kerlin Stanley J",
+  "url": "https://www.sec.gov/Archives/edgar/data/723646/000137001426000006/0001370014-26-000006-index.htm",
+  "seen_kst": "2026-12-19 04:02"
  }
 ]
