@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "HTOO",
-  "form": "6-K",
-  "acc": "0001493152-26-057166",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T15:09:35+00:00",
-  "accepted_kst": "12/18 00:09",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Fusion Fuel Strengthens Board with Appointment of Veteran M&A and Securities Attorney Scott Reeves Brings 30 Years of Experience Advising Public Companies on St",
-  "url": "https://www.sec.gov/Archives/edgar/data/1819794/000149315226057166/0001493152-26-057166-index.htm",
-  "seen_kst": "2026-12-18 00:12"
- },
- {
   "ticker": "AYTU",
   "form": "POS AM",
   "acc": "0001104659-26-138191",
@@ -8666,5 +8649,22 @@
   "headline": "Kerlin Stanley J",
   "url": "https://www.sec.gov/Archives/edgar/data/723646/000137001426000006/0001370014-26-000006-index.htm",
   "seen_kst": "2026-12-19 04:02"
+ },
+ {
+  "ticker": "RVP",
+  "form": "4",
+  "acc": "0001174567-26-000007",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T19:13:16+00:00",
+  "accepted_kst": "12/19 04:13",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $10,909 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "SHAW THOMAS J",
+  "url": "https://www.sec.gov/Archives/edgar/data/946563/000117456726000007/0001174567-26-000007-index.htm",
+  "seen_kst": "2026-12-19 04:15"
  }
 ]
