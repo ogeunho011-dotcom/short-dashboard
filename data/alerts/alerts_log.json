@@ -1,44 +1,5 @@
 [
  {
-  "id": "PLCE-1793896744",
-  "ts_kst": "2026-11-06 01:39",
-  "ts_utc": "2026-11-05T16:39:04+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "PLCE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +34.0% · 거래량 평소의 67.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PLCE 장중 급등 포착",
-  "body": "$0.322 (+34.0%) · 정규장 · 레벨 3 · 점수 55\n오늘 거래량 평소의 44배 이상, 관심 급증 · 갭 상승 후 버티는 중 · $1 미만, 상장폐지 주의\n• 전일 대비 +34.0% · 거래량 평소의 67.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 39%\n추천 매수가 $0.306 지정가(기준가 $0.322의 −5%) · 체결 가능성 약 84% · 손익분기 $0.309\n숏 지지구간 $0.225–$0.250 · 손절 $0.161 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.3216,
-  "level": 3,
-  "score": 54.9,
-  "prob": 38.8663967611336,
-  "cp": 43.910839175319836,
-  "rl": 0.75,
-  "stop": 0.1607999950647354,
-  "zone": [
-   0.22511999309062955,
-   0.25
-  ],
-  "bp": 0.3055,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19970919001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19970919001",
-  "grade": "n/a"
- },
- {
   "id": "LYNX-1793896744",
   "ts_kst": "2026-11-06 01:39",
   "ts_utc": "2026-11-05T16:39:04+00:00",
@@ -85740,6 +85701,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "BGLC-1797623739",
+  "ts_kst": "2026-12-19 04:55",
+  "ts_utc": "2026-12-18T19:55:39+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "BGLC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +93.1% · 거래량 평소의 37.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ BGLC 장중 급등 포착",
+  "body": "$1.120 (+93.1%) · 정규장 · 레벨 3 · 점수 52\n$1.30 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 349만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +93.1% · 거래량 평소의 37.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.064 지정가(기준가 $1.120의 −5%) · 체결 가능성 약 73% · 손익분기 $1.077\n숏 지지구간 $1.100–$1.120 · 손절 $1.000 · 1차목표 $1.300\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.1201,
+  "level": 3,
+  "score": 52.3,
+  "prob": 47.808764940239065,
+  "cp": 53.949037090379434,
+  "rl": 1.2999999999999998,
+  "stop": 0.9999999999999999,
+  "zone": [
+   1.0999999999999999,
+   1.1201000213623047
+  ],
+  "bp": 1.0641,
+  "tgt": 1.2999999999999998,
+  "stp": 0.9999999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230720001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230720001",
   "grade": "open"
  }
 ]
