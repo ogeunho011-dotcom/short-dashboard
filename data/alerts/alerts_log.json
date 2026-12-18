@@ -1,93 +1,5 @@
 [
  {
-  "id": "EZGO-1793895514",
-  "ts_kst": "2026-11-06 01:18",
-  "ts_utc": "2026-11-05T16:18:34+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "EZGO",
-  "types": [
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 75/100"
-  ],
-  "title": "🚀 EZGO 상위 확률 신호 · 커버 압력",
-  "body": "$1.969 (+236.0%) · 정규장 · 레벨 4 · 점수 58\n공매도 물량 대부분 손해 중, $2.18 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 75/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.871 지정가(기준가 $1.969의 −5%) · 체결 가능성 약 59% · 손익분기 $1.893\n숏 지지구간 $1.200–$1.300 · 손절 $1.100 · 1차목표 $2.185\n⚠ 역분할 2026-11-05\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.9692,
-  "level": 4,
-  "score": 57.5,
-  "prob": 52.91666666666666,
-  "cp": 74.94448868944889,
-  "rl": 2.184999942779541,
-  "stop": 1.0999999999999996,
-  "zone": [
-   1.1999999999999997,
-   1.2999999999999998
-  ],
-  "bp": 1.8707,
-  "tgt": 2.184999942779541,
-  "stp": 1.0999999999999996,
-  "penalties": [
-   "역분할 2026-11-05"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210126005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210126005",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.24421855748835408,
-  "graded_bars": 10
- },
- {
-  "id": "DTIL-1793895832",
-  "ts_kst": "2026-11-06 01:23",
-  "ts_utc": "2026-11-05T16:23:52+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "DTIL",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.8% · 거래량 평소의 23.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DTIL 장중 급등 포착",
-  "body": "$9.650 (+18.8%) · 정규장 · 레벨 1 · 점수 25\n공매도 물량 대부분 손해 중, $10.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 7배 이상, 관심 급증\n• 전일 대비 +18.8% · 거래량 평소의 23.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $9.500–$9.650 · 손절 $9.250 · 1차목표 $10.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 9.65,
-  "level": 1,
-  "score": 25.0,
-  "prob": 53.44827586206896,
-  "cp": 69.78448221280375,
-  "rl": 10.0,
-  "stop": 9.25,
-  "zone": [
-   9.5,
-   9.649999618530273
-  ],
-  "bp": null,
-  "tgt": 10.0,
-  "stp": 9.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190327001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190327001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.047450777202072573,
-  "graded_bars": 1
- },
- {
   "id": "HUHU-1793895983",
   "ts_kst": "2026-11-06 01:26",
   "ts_utc": "2026-11-05T16:26:23+00:00",
@@ -85747,5 +85659,87 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "n/a"
+ },
+ {
+  "id": "RUBI-1797621478",
+  "ts_kst": "2026-12-19 04:17",
+  "ts_utc": "2026-12-18T19:17:58+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "RUBI",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 51%)"
+  ],
+  "title": "🚀 RUBI 상위 확률 신호",
+  "body": "$1.957 (+8754.3%) · 정규장 · 레벨 3 · 점수 49\n공매도 물량 대부분 손해 중, $2.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 39만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 검증 모델 상위 신호 (보정확률 51%)\n10일 내 셋업 성공 확률(보정): 51%\n추천 매수가 $1.859 지정가(기준가 $1.957의 −5%) · 체결 가능성 약 60% · 손익분기 $1.881\n숏 지지구간 $1.370–$1.957 · 손절 $0.978 · 1차목표 $2.000\n⚠ 424B 증자 설명서 6건 (30일 내, 최근 12/17)\n⚠ 역분할 2026-12-18\n⚠ 최근 악재 공시: 424B3 증자 서류(424B3) (12/17)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.9568,
+  "level": 3,
+  "score": 49.3,
+  "prob": 51.21443351689873,
+  "cp": 44.92711898787722,
+  "rl": 2.0,
+  "stop": 0.9783999919891357,
+  "zone": [
+   1.36975998878479,
+   1.9567999839782715
+  ],
+  "bp": 1.859,
+  "tgt": 2.0,
+  "stp": 0.9783999919891357,
+  "penalties": [
+   "424B 증자 설명서 6건 (30일 내, 최근 12/17)",
+   "역분할 2026-12-18",
+   "최근 악재 공시: 424B3 증자 서류(424B3) (12/17)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250804007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250804007",
+  "grade": "open"
+ },
+ {
+  "id": "CGTL-1797621478",
+  "ts_kst": "2026-12-19 04:17",
+  "ts_utc": "2026-12-18T19:17:58+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "CGTL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +45.9% · 거래량 평소의 24.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CGTL 장중 급등 포착",
+  "body": "$2.130 (+45.9%) · 정규장 · 레벨 3 · 점수 46\n$2.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 109만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +45.9% · 거래량 평소의 24.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $2.024 지정가(기준가 $2.130의 −5%) · 체결 가능성 약 80% · 손익분기 $2.048\n숏 지지구간 $1.750–$2.000 · 손절 $1.625 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.13,
+  "level": 3,
+  "score": 46.1,
+  "prob": 45.01661129568107,
+  "cp": 54.95290786190726,
+  "rl": 2.5,
+  "stop": 1.625,
+  "zone": [
+   1.75,
+   2.0
+  ],
+  "bp": 2.0235,
+  "tgt": 2.5,
+  "stp": 1.625,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241119001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241119001",
+  "grade": "open"
  }
 ]
