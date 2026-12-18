@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "RMSG",
-  "form": "6-K",
-  "acc": "0001493152-26-057142",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:00:12+00:00",
-  "accepted_kst": "12/17 23:00",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할"
-  ],
-  "strength": 0,
-  "headline": "Submission of Matters to a Vote of Security Holders. On December 16, 2026, Real Messenger Corporation (the “Company”) held the Company’s Extraordinary Meeting o",
-  "url": "https://www.sec.gov/Archives/edgar/data/1983324/000149315226057142/0001493152-26-057142-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "TUSK",
   "form": "8-K",
   "acc": "0001628280-26-079978",
@@ -8678,5 +8659,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1531031/000143774926040246/0001437749-26-040246-index.htm",
   "seen_kst": "2026-12-19 00:52"
+ },
+ {
+  "ticker": "SBFG",
+  "form": "8-K",
+  "acc": "0001213900-26-130746",
+  "items": "8.01,9.01",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T15:53:30+00:00",
+  "accepted_kst": "12/19 00:53",
+  "polarity": "neutral",
+  "label": "기타 중요 사항",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 8.01. Other Events On December 16, 2026, the Board of Directors of SB Financial Group, Inc., authorized a new share repurchase program for up to 300,000 co",
+  "url": "https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/0001213900-26-130746-index.htm",
+  "seen_kst": "2026-12-19 00:54"
  }
 ]
