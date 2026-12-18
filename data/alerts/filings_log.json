@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "MVIS",
-  "form": "8-K",
-  "acc": "0001493152-26-057156",
-  "items": "7.01,9.01",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:29:40+00:00",
-  "accepted_kst": "12/17 23:29",
-  "polarity": "neutral",
-  "label": "IR 자료",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "MicroVision Outlines Plan to Fund Full Year 2027 Operations Expected $40 million 2027 cash burn to be funded with top-line growth and collections on record ship",
-  "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226057156/0001493152-26-057156-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "LAES",
   "form": "6-K",
   "acc": "0001213900-26-130319",
@@ -8666,5 +8649,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561326000150/0001385613-26-000150-index.htm",
   "seen_kst": "2026-12-19 02:12"
+ },
+ {
+  "ticker": "LAES",
+  "form": "6-K",
+  "acc": "0001213900-26-130777",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T17:23:44+00:00",
+  "accepted_kst": "12/19 02:23",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "SEALSQ Issues CEO Letter to Shareholders 2027 to Be The Year of Post-Quantum Cryptography With Accelerated Revenue Growth, Commercialization of Post-Quantum Tec",
+  "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130777/0001213900-26-130777-index.htm",
+  "seen_kst": "2026-12-19 02:24"
  }
 ]
