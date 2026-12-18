@@ -1,47 +1,5 @@
 [
  {
-  "id": "ZNB-1793884480",
-  "ts_kst": "2026-11-05 22:14",
-  "ts_utc": "2026-11-05T13:14:40+00:00",
-  "date_et": "2026-11-05",
-  "session": "pre",
-  "ticker": "ZNB",
-  "types": [
-   "pregap"
-  ],
-  "msgs": [
-   "프리마켓 갭 +118.0%"
-  ],
-  "title": "🚀 ZNB 프리마켓 갭",
-  "body": "$1.351 (+118.0%) · 프리마켓 · 레벨 4 · 점수 56\n$2.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 63만 주뿐이라 쉽게 크게 움직임\n• 프리마켓 갭 +118.0%\n10일 내 셋업 성공 확률(보정): 42%\n추천 매수가 $1.274 지정가(60일선, 기준가 대비 -5.7%) · 체결 가능성 약 73% · 손익분기 $1.289\n숏 지지구간 $1.250–$1.351 · 손절 $1.000 · 1차목표 $2.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.3515,
-  "level": 4,
-  "score": 55.9,
-  "prob": 41.781924441773704,
-  "cp": 36.42630707372793,
-  "rl": 2.0,
-  "stop": 1.0,
-  "zone": [
-   1.25,
-   1.3515
-  ],
-  "bp": 1.2739,
-  "tgt": 2.0,
-  "stp": 1.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20221101001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20221101001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.2683751224344234,
-  "graded_bars": 1
- },
- {
   "id": "ELPW-1793884480",
   "ts_kst": "2026-11-05 22:14",
   "ts_utc": "2026-11-05T13:14:40+00:00",
@@ -85793,6 +85751,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210804016%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210804016",
+  "grade": "open"
+ },
+ {
+  "id": "BGLC-1797607778",
+  "ts_kst": "2026-12-19 00:29",
+  "ts_utc": "2026-12-18T15:29:38+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "BGLC",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 50%)"
+  ],
+  "title": "🚀 BGLC 상위 확률 신호",
+  "body": "$0.970 (+67.2%) · 정규장 · 레벨 3 · 점수 45\n$1.000 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 349만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 50%)\n10일 내 셋업 성공 확률(보정): 50%\n추천 매수가 $0.921 지정가(기준가 $0.970의 −5%) · 체결 가능성 약 72% · 손익분기 $0.932\n숏 지지구간 $0.700–$0.800 · 손절 $0.650 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.9698,
+  "level": 3,
+  "score": 44.9,
+  "prob": 49.507434621049796,
+  "cp": 43.523588422852185,
+  "rl": 0.9999999999999999,
+  "stop": 0.6499999999999999,
+  "zone": [
+   0.7,
+   0.7999999999999999
+  ],
+  "bp": 0.9213,
+  "tgt": 0.9999999999999999,
+  "stp": 0.6499999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230720001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230720001",
   "grade": "open"
  }
 ]
