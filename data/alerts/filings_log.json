@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "IRS",
-  "form": "6-K",
-  "acc": "0000933267-26-000105",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T13:44:25+00:00",
-  "accepted_kst": "12/17 22:44",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Indicate by check mark whether the registrant by furnishing the information contained in this Form is also thereby furnishing the information to the Commission",
-  "url": "https://www.sec.gov/Archives/edgar/data/933267/000093326726000105/0000933267-26-000105-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "MMA",
   "form": "6-K",
   "acc": "0001493152-26-057140",
@@ -8686,5 +8669,22 @@
   "headline": "SEALSQ Announces $150.0 Million Registered Direct Offering Offering to be led by an affiliate of Heights Capital Management, Inc., and will consist of ordinary ",
   "url": "https://www.sec.gov/Archives/edgar/data/1738699/000121390026130722/0001213900-26-130722-index.htm",
   "seen_kst": "2026-12-19 00:06"
+ },
+ {
+  "ticker": "DAKT",
+  "form": "4",
+  "acc": "0001628280-26-080264",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T15:17:10+00:00",
+  "accepted_kst": "12/19 00:17",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026080264/0001628280-26-080264-index.htm",
+  "seen_kst": "2026-12-19 00:19"
  }
 ]
