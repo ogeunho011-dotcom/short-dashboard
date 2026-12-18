@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "NUR",
-  "form": "6-K",
-  "acc": "0001493152-26-057139",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T13:42:50+00:00",
-  "accepted_kst": "12/17 22:42",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "For immediate release NuRAN Wireless Adds Eight New 2G/4G Towers in Ivory Coast; Monthly Revenue Across Three 4G-Upgraded Towers in Cameroon Up by More Than 60%",
-  "url": "https://www.sec.gov/Archives/edgar/data/1680637/000149315226057139/0001493152-26-057139-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "IRS",
   "form": "6-K",
   "acc": "0000933267-26-000105",
@@ -8684,5 +8667,24 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/794685/000182912626013594/0001829126-26-013594-index.htm",
   "seen_kst": "2026-12-19 00:01"
+ },
+ {
+  "ticker": "WQEY",
+  "form": "6-K",
+  "acc": "0001213900-26-130722",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T15:04:05+00:00",
+  "accepted_kst": "12/19 00:04",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "SEALSQ Announces $150.0 Million Registered Direct Offering Offering to be led by an affiliate of Heights Capital Management, Inc., and will consist of ordinary ",
+  "url": "https://www.sec.gov/Archives/edgar/data/1738699/000121390026130722/0001213900-26-130722-index.htm",
+  "seen_kst": "2026-12-19 00:06"
  }
 ]
