@@ -1,47 +1,5 @@
 [
  {
-  "id": "KAZR-1793891159",
-  "ts_kst": "2026-11-06 00:05",
-  "ts_utc": "2026-11-05T15:05:59+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "KAZR",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.7% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ KAZR 장중 급등 포착",
-  "body": "$1.330 (+16.7%) · 정규장 · 레벨 2 · 점수 28\n$1.40 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 33만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +16.7% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.272 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -4.4%) · 체결 가능성 약 77% · 손익분기 $1.287\n숏 지지구간 $1.000–$1.116 · 손절 $0.950 · 1차목표 $1.400\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.33,
-  "level": 2,
-  "score": 27.7,
-  "prob": 38.456237077877326,
-  "cp": 25.393236754098936,
-  "rl": 1.4,
-  "stop": 0.95,
-  "zone": [
-   1.0,
-   1.1155000150203704
-  ],
-  "bp": 1.2717,
-  "tgt": 1.4,
-  "stp": 0.95,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250123003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250123003",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 0.020315789473684183,
-  "graded_bars": 3
- },
- {
   "id": "AEHL-1793891347",
   "ts_kst": "2026-11-06 00:09",
   "ts_utc": "2026-11-05T15:09:07+00:00",
@@ -85762,6 +85720,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "RUBI-1797614235",
+  "ts_kst": "2026-12-19 02:17",
+  "ts_utc": "2026-12-18T17:17:15+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "RUBI",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 51%)"
+  ],
+  "title": "🚀 RUBI 상위 확률 신호",
+  "body": "$1.938 (+8669.7%) · 정규장 · 레벨 3 · 점수 48\n공매도 물량 대부분 손해 중, $2.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 39만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 검증 모델 상위 신호 (보정확률 51%)\n10일 내 셋업 성공 확률(보정): 51%\n추천 매수가 $1.841 지정가(기준가 $1.938의 −5%) · 체결 가능성 약 60% · 손익분기 $1.863\n숏 지지구간 $1.357–$1.938 · 손절 $0.969 · 1차목표 $2.000\n⚠ 424B 증자 설명서 6건 (30일 내, 최근 12/17)\n⚠ 역분할 2026-12-18\n⚠ 최근 악재 공시: 424B3 증자 서류(424B3) (12/17)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.9381,
+  "level": 3,
+  "score": 47.5,
+  "prob": 51.210396762459624,
+  "cp": 44.35274136356058,
+  "rl": 2.0,
+  "stop": 0.9690499901771545,
+  "zone": [
+   1.3566699862480163,
+   1.938099980354309
+  ],
+  "bp": 1.8412,
+  "tgt": 2.0,
+  "stp": 0.9690499901771545,
+  "penalties": [
+   "424B 증자 설명서 6건 (30일 내, 최근 12/17)",
+   "역분할 2026-12-18",
+   "최근 악재 공시: 424B3 증자 서류(424B3) (12/17)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250804007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250804007",
   "grade": "open"
  }
 ]
