@@ -1,50 +1,5 @@
 [
  {
-  "id": "OMH-1793887781",
-  "ts_kst": "2026-11-05 23:09",
-  "ts_utc": "2026-11-05T14:09:41+00:00",
-  "date_et": "2026-11-05",
-  "session": "pre",
-  "ticker": "OMH",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "5분 +15.2% 급변 · 전일 대비 +13.4% — 추격 매수 주의"
-  ],
-  "title": "⚡ OMH 장중 급등 포착",
-  "body": "$17.640 (+13.4%) · 프리마켓 · 레벨 2 · 점수 28\n공매도 물량 대부분 손해 중, $25.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 236만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +15.2% 급변 · 전일 대비 +13.4% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $16.758 지정가(기준가 $17.640의 −5%) · 체결 가능성 약 62% · 손익분기 $16.960\n숏 지지구간 $15.000–$17.640 · 손절 $10.000 · 1차목표 $25.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/07)\n⚠ 역분할 2026-08-31\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 17.64,
-  "level": 2,
-  "score": 27.7,
-  "prob": 31.25,
-  "cp": 51.64670598704579,
-  "rl": 25.0,
-  "stop": 10.0,
-  "zone": [
-   15.0,
-   17.64
-  ],
-  "bp": 16.758,
-  "tgt": 25.0,
-  "stp": 10.0,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/07)",
-   "역분할 2026-08-31"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230320002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230320002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.4391065759637188,
-  "graded_bars": 1
- },
- {
   "id": "EZGO-1793888161",
   "ts_kst": "2026-11-05 23:16",
   "ts_utc": "2026-11-05T14:16:01+00:00",
@@ -85777,6 +85732,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230104001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230104001",
+  "grade": "open"
+ },
+ {
+  "id": "OPTU-1797612558",
+  "ts_kst": "2026-12-19 01:49",
+  "ts_utc": "2026-12-18T16:49:18+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "OPTU",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +24.4% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ OPTU 장중 급등 포착",
+  "body": "$0.544 (+24.4%) · 정규장 · 레벨 2 · 점수 27\n$0.550 넘으면 공매도 되사기 압박 ↑ · 최근 회사 공시 있음 · $1 미만, 상장폐지 주의\n• 전일 대비 +24.4% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 47%\n추천 매수가 $0.497 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -8.6%) · 체결 가능성 약 71% · 손익분기 $0.503\n숏 지지구간 $0.400–$0.450 · 손절 $0.350 · 1차목표 $0.550\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5435,
+  "level": 2,
+  "score": 27.4,
+  "prob": 46.628196574306656,
+  "cp": 49.855151554713174,
+  "rl": 0.55,
+  "stop": 0.35000000000000003,
+  "zone": [
+   0.4,
+   0.4502250021696091
+  ],
+  "bp": 0.4965,
+  "tgt": 0.55,
+  "stp": 0.35000000000000003,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
