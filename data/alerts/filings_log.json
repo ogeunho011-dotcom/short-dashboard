@@ -2,23 +2,6 @@
  {
   "ticker": "AYTU",
   "form": "POS AM",
-  "acc": "0001104659-26-138213",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T15:29:56+00:00",
-  "accepted_kst": "12/18 00:29",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926138213/0001104659-26-138213-index.htm",
-  "seen_kst": "2026-12-18 00:32"
- },
- {
-  "ticker": "AYTU",
-  "form": "POS AM",
   "acc": "0001104659-26-138216",
   "items": "",
   "filed": "2026-12-17",
@@ -8668,5 +8651,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1629210/000119312526503096/0001193125-26-503096-index.htm",
   "seen_kst": "2026-12-19 05:00"
+ },
+ {
+  "ticker": "PZG",
+  "form": "4",
+  "acc": "0001193125-26-503101",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T20:01:01+00:00",
+  "accepted_kst": "12/19 05:01",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1629210/000119312526503101/0001193125-26-503101-index.htm",
+  "seen_kst": "2026-12-19 05:03"
  }
 ]
