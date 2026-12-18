@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "NXTC",
-  "form": "S-8",
-  "acc": "0001193125-26-500462",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:18:18+00:00",
-  "accepted_kst": "12/17 23:18",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500462/0001193125-26-500462-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "IVF",
   "form": "8-K",
   "acc": "0001493152-26-057149",
@@ -8671,5 +8654,22 @@
   "headline": "Indicate by check mark if the registrant is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1): Note: Regulation S-T Rule 101(b)(1)",
   "url": "https://www.sec.gov/Archives/edgar/data/1943421/000117184326008160/0001171843-26-008160-index.htm",
   "seen_kst": "2026-12-19 01:19"
+ },
+ {
+  "ticker": "CRT",
+  "form": "8-K",
+  "acc": "0001193125-26-502649",
+  "items": "2.02,9.01",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T16:41:49+00:00",
+  "accepted_kst": "12/19 01:41",
+  "polarity": "neutral",
+  "label": "실적",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "[NEWS RELEASE LETTERHEAD OF CROSS TIMBERS ROYALTY TRUST APPEARS HERE] CROSS TIMBERS ROYALTY TRUST DECLARES DECEMBER CASH DISTRIBUTION Dallas, Texas, December 18",
+  "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
+  "seen_kst": "2026-12-19 01:44"
  }
 ]
