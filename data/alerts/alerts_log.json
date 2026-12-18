@@ -1,50 +1,5 @@
 [
  {
-  "id": "BDMD-1793893969",
-  "ts_kst": "2026-11-06 00:52",
-  "ts_utc": "2026-11-05T15:52:49+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "BDMD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +30.0% · 거래량 평소의 102.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BDMD 장중 급등 포착",
-  "body": "$0.142 (+30.0%) · 정규장 · 레벨 2 · 점수 37\n$0.200 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 43배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +30.0% · 거래량 평소의 102.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 40%\n추천 매수가 $0.136 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -3.9%) · 체결 가능성 약 85% · 손익분기 $0.138\n숏 지지구간 $0.100–$0.142 · 손절 $0.075 · 1차목표 $0.200\n⚠ 희석 위험 70/100\n⚠ 최근 악재 공시: 6-K 상장 유지 기준 미달·상폐 위험 (11/05)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.1417,
-  "level": 2,
-  "score": 37.4,
-  "prob": 39.528071739386824,
-  "cp": 26.544187279566266,
-  "rl": 0.2,
-  "stop": 0.07500000000000001,
-  "zone": [
-   0.1,
-   0.14169999957084656
-  ],
-  "bp": 0.1362,
-  "tgt": 0.2,
-  "stp": 0.07500000000000001,
-  "penalties": [
-   "희석 위험 70/100",
-   "최근 악재 공시: 6-K 상장 유지 기준 미달·상폐 위험 (11/05)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211213015%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211213015",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.4767127734650669,
-  "graded_bars": 10
- },
- {
   "id": "GRI-1793894903",
   "ts_kst": "2026-11-06 01:08",
   "ts_utc": "2026-11-05T16:08:23+00:00",
@@ -85750,5 +85705,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161216001",
   "grade": "open"
+ },
+ {
+  "id": "SHFS-1797620871",
+  "ts_kst": "2026-12-19 04:07",
+  "ts_utc": "2026-12-18T19:07:51+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "SHFS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "5분 +15.4% 급변 · 전일 대비 +25.0% — 추격 매수 주의"
+  ],
+  "title": "⚡ SHFS 장중 급등 포착",
+  "body": "$0.007 (+25.0%) · 정규장 · 레벨 2 · 점수 26\n시장에 도는 주식 1,233만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +15.4% 급변 · 전일 대비 +25.0% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.007 지정가(20일선, 기준가 대비 -8.3%) · 체결 가능성 약 81% · 손익분기 $0.007\n숏 지지구간 $0.005–$0.007 · 손절 $0.004 · 1차목표 $0.017\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-09-30\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.0075,
+  "level": 2,
+  "score": 25.9,
+  "prob": 21.428571428571427,
+  "cp": 2.0,
+  "rl": 0.2,
+  "stop": 0.0037499999161809683,
+  "zone": [
+   0.005249999882653355,
+   0.007499999832361937
+  ],
+  "bp": 0.0069,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-09-30",
+   "희석 위험 65/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220929002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220929002",
+  "grade": "n/a"
  }
 ]
