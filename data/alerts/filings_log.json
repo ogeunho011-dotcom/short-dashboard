@@ -1,25 +1,5 @@
 [
  {
-  "ticker": "IVF",
-  "form": "8-K",
-  "acc": "0001493152-26-057149",
-  "items": "8.01,9.01",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:18:23+00:00",
-  "accepted_kst": "12/17 23:18",
-  "polarity": "pos",
-  "label": "피인수·합병(주당 가격 제시) · 자사주 매입",
-  "cats": [
-   "피인수·합병(주당 가격 제시)",
-   "자사주 매입"
-  ],
-  "negs": [],
-  "strength": 5,
-  "headline": "INVO Fertility Authorizes Share Repurchase Program",
-  "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226057149/0001493152-26-057149-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "BTTC",
   "form": "6-K",
   "acc": "0001493152-26-057151",
@@ -8671,5 +8651,25 @@
   "headline": "[NEWS RELEASE LETTERHEAD OF CROSS TIMBERS ROYALTY TRUST APPEARS HERE] CROSS TIMBERS ROYALTY TRUST DECLARES DECEMBER CASH DISTRIBUTION Dallas, Texas, December 18",
   "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
   "seen_kst": "2026-12-19 01:44"
+ },
+ {
+  "ticker": "ZBAO",
+  "form": "6-K",
+  "acc": "0001213900-26-130763",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T16:45:20+00:00",
+  "accepted_kst": "12/19 01:45",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)",
+   "역분할"
+  ],
+  "strength": 0,
+  "headline": "Zhibao Technology Inc. Announces Reverse Share Split Shanghai, China, (NEWSFILE CORP. - December 18, 2026) – Zhibao Technology Inc. (Nasdaq: “ZBAO”, “Zhibao” or",
+  "url": "https://www.sec.gov/Archives/edgar/data/1966750/000121390026130763/0001213900-26-130763-index.htm",
+  "seen_kst": "2026-12-19 01:47"
  }
 ]
