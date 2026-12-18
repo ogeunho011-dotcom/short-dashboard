@@ -1,78 +1,5 @@
 [
  {
-  "ticker": "SGML",
-  "form": "6-K",
-  "acc": "0001292814-26-005574",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:03:09+00:00",
-  "accepted_kst": "12/17 23:03",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "EX-99.1 2 ex99-1.htm EX-99.1 SIGMA LITHIUM UPGRADES MINING FLEET WITH SANY TO SUPPORT 2027 PRODUCTION RAMP-UP HIGHLIGHTS · Sigma Lithium upgrades its mining fle",
-  "url": "https://www.sec.gov/Archives/edgar/data/1848309/000129281426005574/0001292814-26-005574-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
-  "ticker": "NXTC",
-  "form": "S-3ASR",
-  "acc": "0001193125-26-500444",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:08:11+00:00",
-  "accepted_kst": "12/17 23:08",
-  "polarity": "neg",
-  "label": "증자 서류(S-3ASR)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500444/0001193125-26-500444-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
-  "ticker": "WOLF",
-  "form": "8-K",
-  "acc": "0001193125-26-500457",
-  "items": "1.01,3.02,8.01,9.01",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:12:07+00:00",
-  "accepted_kst": "12/17 23:12",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)",
-   "미등록 주식 발행(사모)(항목 3.02)"
-  ],
-  "strength": 0,
-  "headline": "Item 1.01. Entry into a Material Definitive Agreement. Securities Purchase Agreement On December 16, 2026, Wolfspeed, Inc. (the “Company”) entered into a Securi",
-  "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/0001193125-26-500457-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
-  "ticker": "ALPS",
-  "form": "6-K",
-  "acc": "0001493152-26-057146",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:15:19+00:00",
-  "accepted_kst": "12/17 23:15",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Alps Group’s AI-Powered ALPSeq Platform Identifies Candidate Neoantigens from the KRAS G12V Cancer Mutation, Advancing from Platform Launch to Research Applicat",
-  "url": "https://www.sec.gov/Archives/edgar/data/2025774/000149315226057146/0001493152-26-057146-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "MOBX",
   "form": "8-K",
   "acc": "0001493152-26-057147",
@@ -8672,5 +8599,77 @@
   "headline": "Item 8.01 Other Events. Aspire-Lakewood Holdings, Inc. (the “Company”) has received inquiries regarding the date and time of its 2026 Annual Meeting of Stockhol",
   "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226057309/0001493152-26-057309-index.htm",
   "seen_kst": "2026-12-19 00:57"
+ },
+ {
+  "ticker": "SJT",
+  "form": "4",
+  "acc": "0001104659-26-138595",
+  "items": "",
+  "filed": "2026-12-17",
+  "accepted": "2026-12-17T23:10:06+00:00",
+  "accepted_kst": "12/18 08:10",
+  "polarity": "pos",
+  "label": "내부자 장내 매수 $528,313",
+  "cats": [
+   "내부자 장내 매수"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "OLIVER ERIC L",
+  "url": "https://www.sec.gov/Archives/edgar/data/319655/000110465926138595/0001104659-26-138595-index.htm",
+  "seen_kst": "2026-12-19 00:59"
+ },
+ {
+  "ticker": "ASBP",
+  "form": "425",
+  "acc": "0001493152-26-057310",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T15:56:28+00:00",
+  "accepted_kst": "12/19 00:56",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226057310/0001493152-26-057310-index.htm",
+  "seen_kst": "2026-12-19 00:59"
+ },
+ {
+  "ticker": "SJT",
+  "form": "8-K",
+  "acc": "0001193125-26-502461",
+  "items": "2.02,9.01",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T15:56:57+00:00",
+  "accepted_kst": "12/19 00:56",
+  "polarity": "neutral",
+  "label": "실적",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "EX-99.1 2 sjt-ex99_1.htm EX-99.1 News Release San Juan Basin Royalty Trust Declares No Cash Distribution for December 2026",
+  "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+  "seen_kst": "2026-12-19 00:59"
+ },
+ {
+  "ticker": "BBCI",
+  "form": "4",
+  "acc": "0001493152-26-057312",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T15:58:27+00:00",
+  "accepted_kst": "12/19 00:58",
+  "polarity": "pos",
+  "label": "내부자 장내 매수 $665,180",
+  "cats": [
+   "내부자 장내 매수"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "LOO SEE YUEN",
+  "url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226057312/0001493152-26-057312-index.htm",
+  "seen_kst": "2026-12-19 00:59"
  }
 ]
