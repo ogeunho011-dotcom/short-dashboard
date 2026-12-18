@@ -1,89 +1,5 @@
 [
  {
-  "id": "ARDT-1793891347",
-  "ts_kst": "2026-11-06 00:09",
-  "ts_utc": "2026-11-05T15:09:07+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "ARDT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.9% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ARDT 장중 급등 포착",
-  "body": "$15.710 (+20.9%) · 정규장 · 레벨 2 · 점수 27\n공매도 물량 대부분 손해 중, $16.23 넘으면 급등 가능성 ↑ · 1년 최고가 돌파\n• 전일 대비 +20.9% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $14.924 지정가(기준가 $15.710의 −5%) · 체결 가능성 약 25% · 손익분기 $15.105\n숏 지지구간 $11.500–$12.000 · 손절 $11.000 · 1차목표 $16.230\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 15.7099,
-  "level": 2,
-  "score": 26.6,
-  "prob": 53.35067151940088,
-  "cp": 70.94300171254386,
-  "rl": 16.229999542236328,
-  "stop": 11.0,
-  "zone": [
-   11.5,
-   12.0
-  ],
-  "bp": 14.9244,
-  "tgt": 16.229999542236328,
-  "stp": 11.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNYS0240718001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNYS0240718001",
-  "grade": "hit",
-  "grade_day": 9,
-  "grade_ret": -0.05182462198243364,
-  "graded_bars": 9
- },
- {
-  "id": "ARQ-1793892109",
-  "ts_kst": "2026-11-06 00:21",
-  "ts_utc": "2026-11-05T15:21:49+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "ARQ",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +26.8% · 거래량 평소의 206.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ARQ 장중 급등 포착",
-  "body": "$2.345 (+26.8%) · 정규장 · 레벨 2 · 점수 29\n$2.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 36배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +26.8% · 거래량 평소의 206.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.228 지정가(기준가 $2.345의 −5%) · 체결 가능성 약 39% · 손익분기 $2.255\n숏 지지구간 $2.100–$2.186 · 손절 $2.050 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.345,
-  "level": 2,
-  "score": 28.9,
-  "prob": 53.37416319334179,
-  "cp": 39.49618539930185,
-  "rl": 2.500000000000001,
-  "stop": 2.0500000000000007,
-  "zone": [
-   2.1000000000000005,
-   2.1857500100135807
-  ],
-  "bp": 2.2278,
-  "tgt": 2.500000000000001,
-  "stp": 2.0500000000000007,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20160707001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20160707001",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.14965033609679013,
-  "graded_bars": 10
- },
- {
   "id": "ENOV-1793892244",
   "ts_kst": "2026-11-06 00:24",
   "ts_utc": "2026-11-05T15:24:04+00:00",
@@ -85762,5 +85678,87 @@
    "accepted_kst": "12/19 02:32",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "CABO-1797615440",
+  "ts_kst": "2026-12-19 02:37",
+  "ts_utc": "2026-12-18T17:37:20+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "CABO",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 48%)"
+  ],
+  "title": "🚀 CABO 상위 확률 신호",
+  "body": "$4.174 (+66.3%) · 정규장 · 레벨 3 · 점수 41\n시장에 도는 주식 568만 주뿐이라 쉽게 크게 움직임 · $3 다시 회복\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $3.965 지정가(기준가 $4.174의 −5%) · 체결 가능성 약 80% · 손익분기 $4.013\n숏 지지구간 $4.000–$4.174 · 손절 $2.087 · 1차목표 $8.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.1738,
+  "level": 3,
+  "score": 40.7,
+  "prob": 47.808764940239065,
+  "cp": 26.67406768013647,
+  "rl": 8.0,
+  "stop": 2.086899995803833,
+  "zone": [
+   4.0,
+   4.173799991607666
+  ],
+  "bp": 3.9651,
+  "tgt": 8.0,
+  "stp": 2.086899995803833,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "SER-1797615440",
+  "ts_kst": "2026-12-19 02:37",
+  "ts_utc": "2026-12-18T17:37:20+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "SER",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +26.4% · 거래량 평소의 639.8배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 SER 장중 급등 포착 · 상위 확률 신호",
+  "body": "$1.985 (+26.4%) · 정규장 · 레벨 3 · 점수 44\n공매도 물량 대부분 손해 중, $2.20 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증\n• 전일 대비 +26.4% · 거래량 평소의 639.8배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.886 지정가(기준가 $1.985의 −5%) · 체결 가능성 약 64% · 손익분기 $1.909\n숏 지지구간 $1.800–$1.900 · 손절 $1.750 · 1차목표 $2.200\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.985,
+  "level": 3,
+  "score": 44.2,
+  "prob": 52.91666666666666,
+  "cp": 45.16301794545578,
+  "rl": 2.200000000000001,
+  "stop": 1.7500000000000007,
+  "zone": [
+   1.8000000000000007,
+   1.9000000000000008
+  ],
+  "bp": 1.8858,
+  "tgt": 2.200000000000001,
+  "stp": 1.7500000000000007,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
  }
 ]
