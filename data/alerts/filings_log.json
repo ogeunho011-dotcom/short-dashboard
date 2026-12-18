@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "EPAC",
-  "form": "4",
-  "acc": "0000006955-26-000125",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:49:37+00:00",
-  "accepted_kst": "12/17 23:49",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/6955/000000695526000125/0000006955-26-000125-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "LAW",
   "form": "4",
   "acc": "0001193125-26-500490",
@@ -8666,5 +8649,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1494891/000172060226000003/0001720602-26-000003-index.htm",
   "seen_kst": "2026-12-19 02:39"
+ },
+ {
+  "ticker": "PLBC",
+  "form": "4",
+  "acc": "0001437749-26-040263",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T17:40:53+00:00",
+  "accepted_kst": "12/19 02:40",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1168455/000143774926040263/0001437749-26-040263-index.htm",
+  "seen_kst": "2026-12-19 02:42"
  }
 ]
