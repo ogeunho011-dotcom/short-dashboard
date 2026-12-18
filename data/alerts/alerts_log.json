@@ -1,51 +1,5 @@
 [
  {
-  "id": "XXII-1793890966",
-  "ts_kst": "2026-11-06 00:02",
-  "ts_utc": "2026-11-05T15:02:46+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "XXII",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 XXII 상위 확률 신호",
-  "body": "$2.240 (+5233.3%) · 정규장 · 레벨 3 · 점수 42\n공매도 물량 대부분 손해 중 · 시장에 도는 주식 71만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.128 지정가(기준가 $2.240의 −5%) · 체결 가능성 약 59% · 손익분기 $2.154\n숏 지지구간 $1.568–$1.568 · 손절 $1.120\n⚠ 424B 증자 설명서 2건 (30일 내, 최근 10/28)\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.24,
-  "level": 3,
-  "score": 42.1,
-  "prob": 52.91666666666666,
-  "cp": 61.847457425250454,
-  "rl": 2.240000009536743,
-  "stop": 1.1200000047683716,
-  "zone": [
-   1.56800000667572,
-   1.56800000667572
-  ],
-  "bp": 2.128,
-  "tgt": 2.5760000109672543,
-  "stp": 1.1200000047683716,
-  "penalties": [
-   "424B 증자 설명서 2건 (30일 내, 최근 10/28)",
-   "역분할 관련 8-K (90일 내)",
-   "희석 위험 85/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210816009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210816009",
-  "grade": "miss",
-  "grade_day": 6,
-  "grade_ret": -0.5732321479235377,
-  "graded_bars": 6
- },
- {
   "id": "INTZ-1793890966",
   "ts_kst": "2026-11-06 00:02",
   "ts_utc": "2026-11-05T15:02:46+00:00",
@@ -85771,5 +85725,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "n/a"
+ },
+ {
+  "id": "TKLF-1797613932",
+  "ts_kst": "2026-12-19 02:12",
+  "ts_utc": "2026-12-18T17:12:12+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "TKLF",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +64.1% · 거래량 평소의 7475.4배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 TKLF 장중 급등 포착 · 상위 확률 신호",
+  "body": "$2.380 (+64.1%) · 정규장 · 레벨 3 · 점수 42\n$2.70 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +64.1% · 거래량 평소의 7475.4배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.261 지정가(기준가 $2.380의 −5%) · 체결 가능성 약 54% · 손익분기 $2.288\n숏 지지구간 $2.200–$2.300 · 손절 $2.150 · 1차목표 $2.700\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.38,
+  "level": 3,
+  "score": 41.8,
+  "prob": 53.44827586206896,
+  "cp": 46.543234971127696,
+  "rl": 2.7000000000000015,
+  "stop": 2.1500000000000012,
+  "zone": [
+   2.200000000000001,
+   2.300000000000001
+  ],
+  "bp": 2.261,
+  "tgt": 2.7000000000000015,
+  "stp": 2.1500000000000012,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220118007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220118007",
+  "grade": "open"
  }
 ]
