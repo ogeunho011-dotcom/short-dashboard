@@ -2,23 +2,6 @@
  {
   "ticker": "AYTU",
   "form": "POS AM",
-  "acc": "0001104659-26-138235",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T15:37:08+00:00",
-  "accepted_kst": "12/18 00:37",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926138235/0001104659-26-138235-index.htm",
-  "seen_kst": "2026-12-18 00:39"
- },
- {
-  "ticker": "AYTU",
-  "form": "POS AM",
   "acc": "0001104659-26-138246",
   "items": "",
   "filed": "2026-12-17",
@@ -8664,5 +8647,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/2011514/000114036126048824/0001140361-26-048824-index.htm",
   "seen_kst": "2026-12-19 05:10"
+ },
+ {
+  "ticker": "SRL",
+  "form": "6-K",
+  "acc": "0001104659-26-139082",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T20:14:04+00:00",
+  "accepted_kst": "12/19 05:14",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "SCULLY ROYALTY LTD. REPLACEMENT NOTICE OF MEETING AND PROXY STATEMENT for the Extraordinary General Meeting of Shareholders of SCULLY ROYALTY LTD. to be held on",
+  "url": "https://www.sec.gov/Archives/edgar/data/16859/000110465926139082/0001104659-26-139082-index.htm",
+  "seen_kst": "2026-12-19 05:15"
  }
 ]
