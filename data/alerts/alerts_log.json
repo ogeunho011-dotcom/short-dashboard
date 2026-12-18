@@ -1,86 +1,5 @@
 [
  {
-  "id": "JDZG-1793889736",
-  "ts_kst": "2026-11-05 23:42",
-  "ts_utc": "2026-11-05T14:42:16+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "JDZG",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.3% · 거래량 평소의 148.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ JDZG 장중 급등 포착",
-  "body": "$0.357 (+18.3%) · 정규장 · 레벨 4 · 점수 58\n시장에 도는 주식 41만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 44배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +18.3% · 거래량 평소의 148.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.340 지정가(기준가 $0.357의 −5%) · 체결 가능성 약 85% · 손익분기 $0.344\n숏 지지구간 $0.250–$0.357 · 손절 $0.179 · 1차목표 $0.536\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.3574,
-  "level": 4,
-  "score": 58.0,
-  "prob": 38.456237077877326,
-  "cp": 22.0,
-  "rl": 2.0,
-  "stop": 0.17870000004768372,
-  "zone": [
-   0.25018000006675717,
-   0.35740000009536743
-  ],
-  "bp": 0.3395,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240515002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240515002",
-  "grade": "n/a"
- },
- {
-  "id": "DNUT-1793890176",
-  "ts_kst": "2026-11-05 23:49",
-  "ts_utc": "2026-11-05T14:49:36+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "DNUT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.6% · 거래량 평소의 6.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DNUT 장중 급등 포착",
-  "body": "$4.105 (+16.6%) · 정규장 · 레벨 1 · 점수 9\n공매도 물량 대부분 손해 중, $4.12 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +16.6% · 거래량 평소의 6.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.900 지정가(기준가 $4.105의 −5%) · 체결 가능성 약 23% · 손익분기 $3.947\n숏 지지구간 $3.500–$3.600 · 손절 $3.400 · 1차목표 $4.125\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.105,
-  "level": 1,
-  "score": 9.4,
-  "prob": 53.416189625323454,
-  "cp": 78.10338237032344,
-  "rl": 4.125,
-  "stop": 3.400000000000001,
-  "zone": [
-   3.500000000000001,
-   3.600000000000001
-  ],
-  "bp": 3.8998,
-  "tgt": 4.7437499999999995,
-  "stp": 3.400000000000001,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210630006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210630006",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.17774177831912297,
-  "graded_bars": 10
- },
- {
   "id": "TBI-1793890748",
   "ts_kst": "2026-11-05 23:59",
   "ts_utc": "2026-11-05T14:59:08+00:00",
@@ -85766,6 +85685,92 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161216001",
+  "grade": "open"
+ },
+ {
+  "id": "AZI-1797613633",
+  "ts_kst": "2026-12-19 02:07",
+  "ts_utc": "2026-12-18T17:07:13+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "AZI",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 35k (당일 평균 9.9배)"
+  ],
+  "title": "🚀 AZI 거래량 급증",
+  "body": "$6.520 (+60.0%) · 정규장 · 레벨 3 · 점수 42\n시장에 도는 주식 7만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 3배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 거래량 35k (당일 평균 9.9배)\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $5.685 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -12.8%) · 체결 가능성 약 66% · 손익분기 $5.753\n숏 지지구간 $4.564–$5.000 · 손절 $3.260 · 1차목표 $9.780\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/18)\n⚠ 역분할 2026-12-18\n⚠ 희석 위험 70/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 6.52,
+  "level": 3,
+  "score": 42.4,
+  "prob": 38.456237077877326,
+  "cp": 2.295504377508423,
+  "rl": 25.0,
+  "stop": 3.259999990463257,
+  "zone": [
+   4.563999986648559,
+   5.0
+  ],
+  "bp": 5.6848,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 11/18)",
+   "역분할 2026-12-18",
+   "희석 위험 70/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240828001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240828001",
+  "grade": "n/a"
+ },
+ {
+  "id": "SNTI-1797613633",
+  "ts_kst": "2026-12-19 02:07",
+  "ts_utc": "2026-12-18T17:07:13+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "SNTI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +28.1% · 거래량 평소의 5.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SNTI 장중 급등 포착",
+  "body": "$2.370 (+28.1%) · 정규장 · 레벨 1 · 점수 17\n$2 다시 회복 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +28.1% · 거래량 평소의 5.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $2.252 지정가(기준가 $2.370의 −5%) · 체결 가능성 약 61% · 손익분기 $2.279\n숏 지지구간 $1.659–$2.000 · 손절 $1.185 · 1차목표 $4.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-19\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.3701,
+  "level": 1,
+  "score": 17.4,
+  "prob": 24.587706146926536,
+  "cp": 3.3127682141224124,
+  "rl": 4.0,
+  "stop": 1.1850500106811523,
+  "zone": [
+   1.6590700149536133,
+   2.0
+  ],
+  "bp": 2.2516,
+  "tgt": 4.0,
+  "stp": 1.1850500106811523,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-11-19",
+   "희석 위험 75/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210526002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210526002",
   "grade": "open"
  }
 ]

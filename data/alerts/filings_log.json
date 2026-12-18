@@ -1,42 +1,5 @@
 [
  {
-  "ticker": "BRTX",
-  "form": "8-K/A",
-  "acc": "0001213900-26-130310",
-  "items": "4.02,9.01",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:25:13+00:00",
-  "accepted_kst": "12/17 23:25",
-  "polarity": "neg",
-  "label": "감사인 변경·재무제표 정정",
-  "cats": [],
-  "negs": [
-   "감사인 변경·재무제표 정정",
-   "재무제표 신뢰 불가(항목 4.02)"
-  ],
-  "strength": 0,
-  "headline": "Item 4.02 of the Original Form 8-K in its entirety to report (i) the filing on December 16, 2026 of Amendment No. 1 on Form 10-K/A to the Annual Report on Form",
-  "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
-  "ticker": "FGC",
-  "form": "8-K",
-  "acc": "0001493152-26-057154",
-  "items": "1.01,7.01,9.01",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T14:28:44+00:00",
-  "accepted_kst": "12/17 23:28",
-  "polarity": "neutral",
-  "label": "중요 계약 · IR 자료",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "FG Communities Holdings Provides Update on Its Investment in FG Communities, Inc. Following the Acquisition of Two Charlotte-Area Communities Mount Holly and Ma",
-  "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057154/0001493152-26-057154-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
   "ticker": "XTNT",
   "form": "8-K",
   "acc": "0001493152-26-057155",
@@ -8669,5 +8632,39 @@
   "headline": "Mawjee Jehan",
   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026080296/0001628280-26-080296-index.htm",
   "seen_kst": "2026-12-19 02:04"
+ },
+ {
+  "ticker": "ARAY",
+  "form": "SCHEDULE 13D/A",
+  "acc": "0001104659-26-138988",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T17:01:42+00:00",
+  "accepted_kst": "12/19 02:01",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1138723/000110465926138988/0001104659-26-138988-index.htm",
+  "seen_kst": "2026-12-19 02:07"
+ },
+ {
+  "ticker": "ARAY",
+  "form": "4",
+  "acc": "0001104659-26-138992",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T17:06:24+00:00",
+  "accepted_kst": "12/19 02:06",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1138723/000110465926138992/0001104659-26-138992-index.htm",
+  "seen_kst": "2026-12-19 02:07"
  }
 ]
