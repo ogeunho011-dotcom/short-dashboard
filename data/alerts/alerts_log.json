@@ -1,44 +1,5 @@
 [
  {
-  "id": "HUHU-1793895983",
-  "ts_kst": "2026-11-06 01:26",
-  "ts_utc": "2026-11-05T16:26:23+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "HUHU",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +21.0% · 거래량 평소의 9.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ HUHU 장중 급등 포착",
-  "body": "$0.460 (+21.0%) · 정규장 · 레벨 2 · 점수 33\n오늘 거래량 평소의 4배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +21.0% · 거래량 평소의 9.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $0.401 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -12.8%) · 체결 가능성 약 81% · 손익분기 $0.406\n숏 지지구간 $0.322–$0.460 · 손절 $0.230 · 1차목표 $0.690\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.4599,
-  "level": 2,
-  "score": 33.0,
-  "prob": 25.252525252525253,
-  "cp": 34.752965929091545,
-  "rl": 1.5,
-  "stop": 0.22994999587535858,
-  "zone": [
-   0.321929994225502,
-   0.45989999175071716
-  ],
-  "bp": 0.4009,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241022002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241022002",
-  "grade": "n/a"
- },
- {
   "id": "AMTX-1793896134",
   "ts_kst": "2026-11-06 01:28",
   "ts_utc": "2026-11-05T16:28:54+00:00",
@@ -85740,6 +85701,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241119001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241119001",
+  "grade": "open"
+ },
+ {
+  "id": "TKLF-1797621628",
+  "ts_kst": "2026-12-19 04:20",
+  "ts_utc": "2026-12-18T19:20:28+00:00",
+  "date_et": "2026-12-18",
+  "session": "regular",
+  "ticker": "TKLF",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +49.7% · 거래량 평소의 4437.0배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 TKLF 장중 급등 포착 · 상위 확률 신호",
+  "body": "$2.170 (+49.7%) · 정규장 · 레벨 3 · 점수 41\n$2.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +49.7% · 거래량 평소의 4437.0배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.062 지정가(기준가 $2.170의 −5%) · 체결 가능성 약 58% · 손익분기 $2.086\n숏 지지구간 $2.100–$2.170 · 손절 $2.000 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.1701,
+  "level": 3,
+  "score": 41.1,
+  "prob": 53.22188346250215,
+  "cp": 60.63515743579978,
+  "rl": 2.5000000000000013,
+  "stop": 2.000000000000001,
+  "zone": [
+   2.100000000000001,
+   2.170099973678589
+  ],
+  "bp": 2.0616,
+  "tgt": 2.5000000000000013,
+  "stp": 2.000000000000001,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220118007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220118007",
   "grade": "open"
  }
 ]
