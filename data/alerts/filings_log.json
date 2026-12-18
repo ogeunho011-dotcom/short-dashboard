@@ -2,23 +2,6 @@
  {
   "ticker": "AYTU",
   "form": "POS AM",
-  "acc": "0001104659-26-138174",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T15:02:57+00:00",
-  "accepted_kst": "12/18 00:02",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926138174/0001104659-26-138174-index.htm",
-  "seen_kst": "2026-12-18 00:04"
- },
- {
-  "ticker": "AYTU",
-  "form": "POS AM",
   "acc": "0001104659-26-138175",
   "items": "",
   "filed": "2026-12-17",
@@ -8664,5 +8647,24 @@
   "headline": "Item 2.06 Material Impairments. On December 16, 2026, the Board of Directors of CF Bankshares Inc. (the “Company”) determined that its $5 million of United Fide",
   "url": "https://www.sec.gov/Archives/edgar/data/1070680/000119312526502986/0001193125-26-502986-index.htm",
   "seen_kst": "2026-12-19 03:48"
+ },
+ {
+  "ticker": "STKE",
+  "form": "6-K",
+  "acc": "0001062993-26-006613",
+  "items": "",
+  "filed": "2026-12-18",
+  "accepted": "2026-12-18T18:52:36+00:00",
+  "accepted_kst": "12/19 03:52",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "CORRECTION FROM SOURCE: SOL STRATEGIES ANNOUNCES AGREEMENT WITH INVESTOR TO REPAY HALF OF THE CONVERTIBLE NOTE AT FACE VALUE AND US$9 MILLION TOTAL DEBT REDUCTI",
+  "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006613/0001062993-26-006613-index.htm",
+  "seen_kst": "2026-12-19 03:55"
  }
 ]
