@@ -1,91 +1,5 @@
 [
  {
-  "id": "SVCO-fil-0001628280-26-070138",
-  "ts_kst": "2026-11-05 06:14",
-  "ts_utc": "2026-11-04T21:14:21+00:00",
-  "date_et": "2026-11-04",
-  "session": "filing",
-  "ticker": "SVCO",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 실적 호조·가이던스 상향"
-  ],
-  "title": "📢 SVCO 호재 공시",
-  "body": "8-K · 실적 호조·가이던스 상향 (11/05 06:08 KST)\nSilvaco Reports Third Quarter 2026 Financial Results Won major new tier-1 FTCO customer and 4 tier-1 customers for Jivaro Pro in Q3 Record r\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240509005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240509005",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001628280-26-070138",
-   "items": "2.02,9.01",
-   "label": "실적 호조·가이던스 상향",
-   "cats": [
-    "실적 호조·가이던스 상향"
-   ],
-   "strength": 4,
-   "headline": "Silvaco Reports Third Quarter 2026 Financial Results Won major new tier-1 FTCO customer and 4 tier-1 customers for Jivaro Pro in Q3 Record revenue expected in Q",
-   "url": "https://www.sec.gov/Archives/edgar/data/1943289/000162828026070138/0001628280-26-070138-index.htm",
-   "accepted_kst": "11/05 06:08",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "PACB-fil-0001299130-26-000133",
-  "ts_kst": "2026-11-05 06:14",
-  "ts_utc": "2026-11-04T21:14:21+00:00",
-  "date_et": "2026-11-04",
-  "session": "filing",
-  "ticker": "PACB",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 계약·수주"
-  ],
-  "title": "📢 PACB 호재 공시",
-  "body": "8-K · 계약·수주 (11/05 06:09 KST)\nPacBio Announces Third Quarter 2026 Financial Results\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20101027001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20101027001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001299130-26-000133",
-   "items": "2.02,5.02,9.01",
-   "label": "계약·수주",
-   "cats": [
-    "계약·수주"
-   ],
-   "strength": 4,
-   "headline": "PacBio Announces Third Quarter 2026 Financial Results",
-   "url": "https://www.sec.gov/Archives/edgar/data/1299130/000129913026000133/0001299130-26-000133-index.htm",
-   "accepted_kst": "11/05 06:09",
-   "polarity": "pos"
-  }
- },
- {
   "id": "ECOR-fil-0001493152-26-049958",
   "ts_kst": "2026-11-05 06:14",
   "ts_utc": "2026-11-04T21:14:21+00:00",
@@ -85704,6 +85618,92 @@
    "headline": "Drummond Robert Wayne Jr",
    "url": "https://www.sec.gov/Archives/edgar/data/2126198/000143774926040180/0001437749-26-040180-index.htm",
    "accepted_kst": "12/18 07:05",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "LEO-fil-0001510281-26-000552",
+  "ts_kst": "2026-12-18 09:33",
+  "ts_utc": "2026-12-18T00:33:32+00:00",
+  "date_et": "2026-12-17",
+  "session": "filing",
+  "ticker": "LEO",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "4 내부자 장내 매수 $443,761"
+  ],
+  "title": "📢 LEO 호재 공시",
+  "body": "4 · 내부자 장내 매수 $443,761 (12/18 08:32 KST)\nSaba Capital Management, L.P.\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a",
+  "filing": {
+   "form": "4",
+   "acc": "0001510281-26-000552",
+   "items": "",
+   "label": "내부자 장내 매수 $443,761",
+   "cats": [
+    "내부자 장내 매수"
+   ],
+   "strength": 4,
+   "headline": "Saba Capital Management, L.P.",
+   "url": "https://www.sec.gov/Archives/edgar/data/818972/000151028126000552/0001510281-26-000552-index.htm",
+   "accepted_kst": "12/18 08:32",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "IE-fil-0001104659-26-138625",
+  "ts_kst": "2026-12-18 09:33",
+  "ts_utc": "2026-12-18T00:33:32+00:00",
+  "date_et": "2026-12-17",
+  "session": "filing",
+  "ticker": "IE",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "4 내부자 장내 매수 $150,317"
+  ],
+  "title": "📢 IE 호재 공시",
+  "body": "4 · 내부자 장내 매수 $150,317 (12/18 09:22 KST)\nMelvin Joseph Taylor\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a",
+  "filing": {
+   "form": "4",
+   "acc": "0001104659-26-138625",
+   "items": "",
+   "label": "내부자 장내 매수 $150,317",
+   "cats": [
+    "내부자 장내 매수"
+   ],
+   "strength": 4,
+   "headline": "Melvin Joseph Taylor",
+   "url": "https://www.sec.gov/Archives/edgar/data/1879016/000110465926138625/0001104659-26-138625-index.htm",
+   "accepted_kst": "12/18 09:22",
    "polarity": "pos"
   }
  }
