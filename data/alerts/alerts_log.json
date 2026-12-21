@@ -1,48 +1,5 @@
 [
  {
-  "id": "BRSL-fil-0001628280-26-071131",
-  "ts_kst": "2026-11-06 06:56",
-  "ts_utc": "2026-11-05T21:56:06+00:00",
-  "date_et": "2026-11-05",
-  "session": "filing",
-  "ticker": "BRSL",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "6-K 자사주 매입"
-  ],
-  "title": "📢 BRSL 호재 공시",
-  "body": "6-K · 자사주 매입 (11/06 06:33 KST)\nBrightstar Lottery PLC Announces Repurchase of Ordinary Shares Brightstar Lottery PLC (NYSE: BRSL) (the “Company”) announced today that it h\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19910131002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19910131002",
-  "grade": "n/a",
-  "filing": {
-   "form": "6-K",
-   "acc": "0001628280-26-071131",
-   "items": "",
-   "label": "자사주 매입",
-   "cats": [
-    "자사주 매입"
-   ],
-   "strength": 4,
-   "headline": "Brightstar Lottery PLC Announces Repurchase of Ordinary Shares Brightstar Lottery PLC (NYSE: BRSL) (the “Company”) announced today that it has repurchased the f",
-   "url": "https://www.sec.gov/Archives/edgar/data/1619762/000162828026071131/0001628280-26-071131-index.htm",
-   "accepted_kst": "11/06 06:33",
-   "polarity": "pos"
-  }
- },
- {
   "id": "KBDC-fil-0001213900-26-116414",
   "ts_kst": "2026-11-06 06:56",
   "ts_utc": "2026-11-05T21:56:06+00:00",
@@ -85803,6 +85760,47 @@
   "penalties": [
    "역분할 관련 8-K (90일 내)",
    "역분할 2026-12-15"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "KAPA-1797883418",
+  "ts_kst": "2026-12-22 05:03",
+  "ts_utc": "2026-12-21T20:03:38+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "KAPA",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 52%)"
+  ],
+  "title": "🚀 KAPA 상위 확률 신호",
+  "body": "$1.640 (+816.2%) · 정규장 · 레벨 4 · 점수 56\n공매도 물량 대부분 손해 중, $2.10 넘으면 급등 가능성 ↑ · 시장에 도는 주식 469만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 52%)\n10일 내 셋업 성공 확률(보정): 52%\n추천 매수가 $1.558 지정가(기준가 $1.640의 −5%) · 체결 가능성 약 64% · 손익분기 $1.577\n숏 지지구간 $1.600–$1.640 · 손절 $1.500 · 1차목표 $2.100\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.64,
+  "level": 4,
+  "score": 56.1,
+  "prob": 52.3340174591139,
+  "cp": 64.86900173704039,
+  "rl": 2.1,
+  "stop": 1.5,
+  "zone": [
+   1.6,
+   1.6399999856948853
+  ],
+  "bp": 1.558,
+  "tgt": 2.1,
+  "stp": 1.5,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
   ],
   "sent": true,
   "result": {
