@@ -1,47 +1,5 @@
 [
  {
-  "id": "PTLO-1793908570",
-  "ts_kst": "2026-11-06 04:56",
-  "ts_utc": "2026-11-05T19:56:10+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "PTLO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +21.5% · 거래량 평소의 3.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PTLO 장중 급등 포착",
-  "body": "$6.620 (+21.5%) · 정규장 · 레벨 2 · 점수 30\n공매도 물량 대부분 손해 중, $6.75 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 전일 대비 +21.5% · 거래량 평소의 3.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $6.289 지정가(기준가 $6.620의 −5%) · 체결 가능성 약 35% · 손익분기 $6.365\n숏 지지구간 $6.000–$6.250 · 손절 $5.875 · 1차목표 $6.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 6.62,
-  "level": 2,
-  "score": 30.1,
-  "prob": 53.429566367211045,
-  "cp": 62.08905958407769,
-  "rl": 6.75,
-  "stop": 5.875,
-  "zone": [
-   6.0,
-   6.25
-  ],
-  "bp": 6.289,
-  "tgt": 6.75,
-  "stp": 5.875,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211020012%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211020012",
-  "grade": "hit",
-  "grade_day": 6,
-  "grade_ret": 0.015148043456754695,
-  "graded_bars": 6
- },
- {
   "id": "KXIN-1793909624",
   "ts_kst": "2026-11-06 05:13",
   "ts_utc": "2026-11-05T20:13:44+00:00",
@@ -85844,6 +85802,45 @@
   "penalties": [
    "역분할 2026-11-30"
   ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "SRL-1797878040",
+  "ts_kst": "2026-12-22 03:34",
+  "ts_utc": "2026-12-21T18:34:00+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "SRL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +24.8% · 거래량 평소의 6.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SRL 장중 급등 포착",
+  "body": "$5.230 (+24.8%) · 정규장 · 레벨 2 · 점수 34\n$5.25 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,379만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +24.8% · 거래량 평소의 6.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.969 지정가(기준가 $5.230의 −5%) · 체결 가능성 약 38% · 손익분기 $5.028\n숏 지지구간 $4.500–$4.756 · 손절 $4.250 · 1차목표 $5.250\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 5.23,
+  "level": 2,
+  "score": 34.3,
+  "prob": 52.91666666666666,
+  "cp": 44.01238850605688,
+  "rl": 5.25,
+  "stop": 4.25,
+  "zone": [
+   4.5,
+   4.75550000667572
+  ],
+  "bp": 4.9685,
+  "tgt": 6.0,
+  "stp": 4.25,
+  "penalties": [],
   "sent": true,
   "result": {
    "ntfy": 200
