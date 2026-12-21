@@ -1,47 +1,5 @@
 [
  {
-  "id": "HTCR-1793910504",
-  "ts_kst": "2026-11-06 05:28",
-  "ts_utc": "2026-11-05T20:28:24+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "HTCR",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +23.1% · 거래량 평소의 16.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ HTCR 장중 급등 포착",
-  "body": "$1.600 (+23.1%) · 정규장 · 레벨 1 · 점수 24\n$1.60 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 152만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.1% · 거래량 평소의 16.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.524 지정가(20일선, 기준가 대비 -4.8%) · 체결 가능성 약 56% · 손익분기 $1.542\n숏 지지구간 $1.200–$1.340 · 손절 $1.150 · 1차목표 $1.600\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.5999,
-  "level": 1,
-  "score": 24.5,
-  "prob": 52.91666666666666,
-  "cp": 38.24230538450873,
-  "rl": 1.6000000000000005,
-  "stop": 1.1500000000000001,
-  "zone": [
-   1.2000000000000002,
-   1.3399650025367738
-  ],
-  "bp": 1.5237,
-  "tgt": 1.940000057220459,
-  "stp": 1.1500000000000001,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220209005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220209005",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.21126283429156134,
-  "graded_bars": 10
- },
- {
   "id": "DLX-1793910675",
   "ts_kst": "2026-11-06 05:31",
   "ts_utc": "2026-11-05T20:31:15+00:00",
@@ -85850,5 +85808,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171129002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171129002",
   "grade": "n/a"
+ },
+ {
+  "id": "CURX-1797881931",
+  "ts_kst": "2026-12-22 04:38",
+  "ts_utc": "2026-12-21T19:38:51+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "CURX",
+  "types": [
+   "prob",
+   "cover"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "커버 압력 75/100"
+  ],
+  "title": "🚀 CURX 상위 확률 신호 · 커버 압력",
+  "body": "$5.880 (+53.9%) · 정규장 · 레벨 3 · 점수 41\n공매도 물량 대부분 손해 중, $6.25 넘으면 급등 가능성 ↑ · 시장에 도는 주식 157만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 75/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $5.586 지정가(기준가 $5.880의 −5%) · 체결 가능성 약 61% · 손익분기 $5.653\n숏 지지구간 $5.750–$5.880 · 손절 $5.500 · 1차목표 $6.250\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 5.88,
+  "level": 3,
+  "score": 40.9,
+  "prob": 53.44827586206896,
+  "cp": 75.33010958534034,
+  "rl": 6.25,
+  "stop": 5.5,
+  "zone": [
+   5.75,
+   5.880000114440918
+  ],
+  "bp": 5.586,
+  "tgt": 6.25,
+  "stp": 5.5,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250826004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250826004",
+  "grade": "open"
  }
 ]
