@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "WLTH",
-  "form": "4",
-  "acc": "0002082564-26-000018",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T23:30:23+00:00",
-  "accepted_kst": "12/18 08:30",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1524566/000208256426000018/0002082564-26-000018-index.htm",
-  "seen_kst": "2026-12-18 09:33"
- },
- {
   "ticker": "AMBQ",
   "form": "4",
   "acc": "0002078454-26-000025",
@@ -8729,5 +8712,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000185104426000007/0001851044-26-000007-index.htm",
   "seen_kst": "2026-12-22 04:38"
+ },
+ {
+  "ticker": "ALLO",
+  "form": "4",
+  "acc": "0001611024-26-000007",
+  "items": "",
+  "filed": "2026-12-21",
+  "accepted": "2026-12-21T19:39:43+00:00",
+  "accepted_kst": "12/22 04:39",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1737287/000161102426000007/0001611024-26-000007-index.htm",
+  "seen_kst": "2026-12-22 04:41"
  }
 ]
