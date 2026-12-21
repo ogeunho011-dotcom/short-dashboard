@@ -1,91 +1,5 @@
 [
  {
-  "id": "BCAL-fil-0001493152-26-050239",
-  "ts_kst": "2026-11-06 06:12",
-  "ts_utc": "2026-11-05T21:12:37+00:00",
-  "date_et": "2026-11-05",
-  "session": "filing",
-  "ticker": "BCAL",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 자사주 매입"
-  ],
-  "title": "📢 BCAL 호재 공시",
-  "body": "8-K · 자사주 매입 (11/06 06:10 KST)\nCALIFORNIA BANCORP ANNOUNCES INCREASE IN SHARE REPURCHASE PROGRAM San Diego, Calif., November 5, 2026 – California BanCorp (the “Company”) (\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230511002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230511002",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001493152-26-050239",
-   "items": "7.01,8.01,9.01",
-   "label": "자사주 매입",
-   "cats": [
-    "자사주 매입"
-   ],
-   "strength": 4,
-   "headline": "CALIFORNIA BANCORP ANNOUNCES INCREASE IN SHARE REPURCHASE PROGRAM San Diego, Calif., November 5, 2026 – California BanCorp (the “Company”) (Nasdaq: BCAL), the h",
-   "url": "https://www.sec.gov/Archives/edgar/data/1795815/000149315226050239/0001493152-26-050239-index.htm",
-   "accepted_kst": "11/06 06:10",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "ASTH-fil-0001104659-26-123331",
-  "ts_kst": "2026-11-06 06:12",
-  "ts_utc": "2026-11-05T21:12:37+00:00",
-  "date_et": "2026-11-05",
-  "session": "filing",
-  "ticker": "ASTH",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 실적 호조·가이던스 상향"
-  ],
-  "title": "📢 ASTH 호재 공시",
-  "body": "8-K · 실적 호조·가이던스 상향 (11/06 06:10 KST)\nAstrana Health, Inc. Reports Third Quarter 2026 Results Company to Host Conference Call on Thursday, November 5, 2026, at 2:30 p.m. PT/5:30 \n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171214001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171214001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001104659-26-123331",
-   "items": "2.02,7.01,9.01",
-   "label": "실적 호조·가이던스 상향",
-   "cats": [
-    "실적 호조·가이던스 상향"
-   ],
-   "strength": 4,
-   "headline": "Astrana Health, Inc. Reports Third Quarter 2026 Results Company to Host Conference Call on Thursday, November 5, 2026, at 2:30 p.m. PT/5:30 p.m. ET · Reports re",
-   "url": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926123331/0001104659-26-123331-index.htm",
-   "accepted_kst": "11/06 06:10",
-   "polarity": "pos"
-  }
- },
- {
   "id": "AMPH-fil-0001297184-26-000051",
   "ts_kst": "2026-11-06 06:56",
   "ts_utc": "2026-11-05T21:56:06+00:00",
@@ -76655,10 +76569,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.07653360572565993,
+  "graded_bars": 2
  },
  {
   "id": "LVWR-1797527092",
@@ -85830,6 +85744,86 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "LXEH-1797883138",
+  "ts_kst": "2026-12-22 04:58",
+  "ts_utc": "2026-12-21T19:58:58+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "LXEH",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +49.4% · 거래량 평소의 7.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ LXEH 장중 급등 포착",
+  "body": "$1.800 (+49.4%) · 정규장 · 레벨 2 · 점수 27\n$1.90 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 155만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +49.4% · 거래량 평소의 7.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.710 지정가(기준가 $1.800의 −5%) · 체결 가능성 약 71% · 손익분기 $1.731\n숏 지지구간 $1.600–$1.700 · 손절 $1.500 · 1차목표 $1.900\n⚠ 희석 위험 70/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.8,
+  "level": 2,
+  "score": 26.7,
+  "prob": 52.91666666666666,
+  "cp": 38.04306182248382,
+  "rl": 1.8999999999999997,
+  "stop": 1.4999999999999998,
+  "zone": [
+   1.5999999999999999,
+   1.7
+  ],
+  "bp": 1.71,
+  "tgt": 1.8999999999999997,
+  "stp": 1.4999999999999998,
+  "penalties": [
+   "희석 위험 70/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201001010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201001010",
+  "grade": "open"
+ },
+ {
+  "id": "SANA-1797883138",
+  "ts_kst": "2026-12-22 04:58",
+  "ts_utc": "2026-12-21T19:58:58+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "SANA",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +31.4% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SANA 장중 급등 포착",
+  "body": "$2.970 (+31.4%) · 정규장 · 레벨 2 · 점수 35\n공매도 물량 대부분 손해 중, $3.00 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +31.4% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.822 지정가(기준가 $2.970의 −5%) · 체결 가능성 약 53% · 손익분기 $2.856\n숏 지지구간 $2.500–$2.750 · 손절 $2.250 · 1차목표 $3.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.97,
+  "level": 2,
+  "score": 34.9,
+  "prob": 53.44827586206896,
+  "cp": 68.57882752900268,
+  "rl": 3.0,
+  "stop": 2.25,
+  "zone": [
+   2.5,
+   2.75
+  ],
+  "bp": 2.8215,
+  "tgt": 3.0,
+  "stp": 2.25,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210203004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210203004",
   "grade": "open"
  }
 ]
