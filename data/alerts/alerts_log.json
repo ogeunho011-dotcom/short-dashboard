@@ -1,47 +1,5 @@
 [
  {
-  "id": "DTIL-1793910504",
-  "ts_kst": "2026-11-06 05:28",
-  "ts_utc": "2026-11-05T20:28:24+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "DTIL",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +30.5% · 거래량 평소의 11.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DTIL 장중 급등 포착",
-  "body": "$10.600 (+30.5%) · 정규장 · 레벨 2 · 점수 32\n공매도 물량 대부분 손해 중, $11.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 11배 이상, 관심 급증\n• 전일 대비 +30.5% · 거래량 평소의 11.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $10.500–$10.600 · 손절 $10.250 · 1차목표 $11.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 10.6,
-  "level": 2,
-  "score": 32.5,
-  "prob": 53.44827586206896,
-  "cp": 71.7276027393078,
-  "rl": 11.0,
-  "stop": 10.25,
-  "zone": [
-   10.5,
-   10.600000381469727
-  ],
-  "bp": null,
-  "tgt": 11.0,
-  "stp": 10.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190327001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190327001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.08147168011935246,
-  "graded_bars": 1
- },
- {
   "id": "HTCR-1793910504",
   "ts_kst": "2026-11-06 05:28",
   "ts_utc": "2026-11-05T20:28:24+00:00",
@@ -85849,5 +85807,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250814001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250814001",
   "grade": "open"
+ },
+ {
+  "id": "RETO-1797880897",
+  "ts_kst": "2026-12-22 04:21",
+  "ts_utc": "2026-12-21T19:21:37+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "RETO",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 536k (당일 평균 107.0배)"
+  ],
+  "title": "🚀 RETO 거래량 급증",
+  "body": "$6.340 (+4853.1%) · 정규장 · 레벨 3 · 점수 41\n시장에 도는 주식 189만 주뿐이라 쉽게 크게 움직임 · $1 다시 회복 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 거래량 536k (당일 평균 107.0배)\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $4.512 지정가(20일선, 기준가 대비 -28.8%) · 체결 가능성 약 80% · 손익분기 $4.567\n숏 지지구간 $4.438–$6.340 · 손절 $3.170 · 1차목표 $9.510\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 12/07)\n⚠ 역분할 2026-12-21\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 6.34,
+  "level": 3,
+  "score": 41.0,
+  "prob": 20.50473186119874,
+  "cp": 2.0,
+  "rl": 75.0,
+  "stop": 3.1700000762939453,
+  "zone": [
+   4.438000106811523,
+   6.340000152587891
+  ],
+  "bp": 4.5123,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 12/07)",
+   "역분할 2026-12-21",
+   "희석 위험 85/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171129002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171129002",
+  "grade": "n/a"
  }
 ]
