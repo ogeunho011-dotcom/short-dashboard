@@ -1,767 +1,5 @@
 [
  {
-  "id": "FLYE-1793900364",
-  "ts_kst": "2026-11-06 02:39",
-  "ts_utc": "2026-11-05T17:39:24+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "FLYE",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +33.5% · 거래량 평소의 11.5배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 48%)"
-  ],
-  "title": "🚀 FLYE 장중 급등 포착 · 상위 확률 신호",
-  "body": "$2.270 (+33.5%) · 정규장 · 레벨 4 · 점수 56\n$2.75 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 163만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +33.5% · 거래량 평소의 11.5배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $2.216 지정가(20일선, 기준가 대비 -2.4%) · 체결 가능성 약 79% · 손익분기 $2.242\n숏 지지구간 $2.000–$2.250 · 손절 $1.750 · 1차목표 $2.750\n⚠ 최근 악재 공시: 8-K 채무 가속(항목 2.04) (11/04)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.2702,
-  "level": 4,
-  "score": 56.2,
-  "prob": 47.808764940239065,
-  "cp": 36.878223324016126,
-  "rl": 2.75,
-  "stop": 1.75,
-  "zone": [
-   2.0,
-   2.25
-  ],
-  "bp": 2.2155,
-  "tgt": 2.75,
-  "stp": 1.75,
-  "penalties": [
-   "최근 악재 공시: 8-K 채무 가속(항목 2.04) (11/04)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240606001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240606001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.23514280680116295,
-  "graded_bars": 10
- },
- {
-  "id": "RZAI-1793900364",
-  "ts_kst": "2026-11-06 02:39",
-  "ts_utc": "2026-11-05T17:39:24+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "RZAI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +17.5% · 거래량 평소의 6.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ RZAI 장중 급등 포착",
-  "body": "$2.950 (+17.5%) · 정규장 · 레벨 1 · 점수 24\n오늘 거래량 평소의 4배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +17.5% · 거래량 평소의 6.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $2.803 지정가(기준가 $2.950의 −5%) · 체결 가능성 약 85% · 손익분기 $2.836\n숏 지지구간 $2.000–$2.950 · 손절 $1.475 · 1차목표 $6.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.95,
-  "level": 1,
-  "score": 23.9,
-  "prob": 21.428571428571427,
-  "cp": 22.0,
-  "rl": 6.0,
-  "stop": 1.475000023841858,
-  "zone": [
-   2.0,
-   2.950000047683716
-  ],
-  "bp": 2.8025,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2609029006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2609029006",
-  "grade": "n/a"
- },
- {
-  "id": "XERS-1793900496",
-  "ts_kst": "2026-11-06 02:41",
-  "ts_utc": "2026-11-05T17:41:36+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "XERS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.9% · 거래량 평소의 6.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ XERS 장중 급등 포착",
-  "body": "$12.860 (+22.9%) · 정규장 · 레벨 2 · 점수 37\n공매도 물량 대부분 손해 중, $13.50 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 전일 대비 +22.9% · 거래량 평소의 6.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $12.500–$12.860 · 손절 $12.250 · 1차목표 $13.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 12.86,
-  "level": 2,
-  "score": 36.8,
-  "prob": 53.44827586206896,
-  "cp": 56.43457841833585,
-  "rl": 13.5,
-  "stop": 12.25,
-  "zone": [
-   12.5,
-   12.859999656677246
-  ],
-  "bp": null,
-  "tgt": 13.5,
-  "stp": 12.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180620010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180620010",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.17090511291171684,
-  "graded_bars": 10
- },
- {
-  "id": "PTLO-1793900496",
-  "ts_kst": "2026-11-06 02:41",
-  "ts_utc": "2026-11-05T17:41:36+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "PTLO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.7% · 거래량 평소의 4.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PTLO 장중 급등 포착",
-  "body": "$6.580 (+20.7%) · 정규장 · 레벨 2 · 점수 28\n공매도 물량 대부분 손해 중, $6.75 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +20.7% · 거래량 평소의 4.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $6.251 지정가(기준가 $6.580의 −5%) · 체결 가능성 약 35% · 손익분기 $6.326\n숏 지지구간 $6.000–$6.250 · 손절 $5.875 · 1차목표 $6.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 6.58,
-  "level": 2,
-  "score": 27.6,
-  "prob": 53.23493076939121,
-  "cp": 63.15613705972456,
-  "rl": 6.75,
-  "stop": 5.875,
-  "zone": [
-   6.0,
-   6.25
-  ],
-  "bp": 6.251,
-  "tgt": 6.75,
-  "stp": 5.875,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211020012%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211020012",
-  "grade": "hit",
-  "grade_day": 6,
-  "grade_ret": 0.018316116669257705,
-  "graded_bars": 6
- },
- {
-  "id": "MASK-1793900496",
-  "ts_kst": "2026-11-06 02:41",
-  "ts_utc": "2026-11-05T17:41:36+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "MASK",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 48%)"
-  ],
-  "title": "🚀 MASK 상위 확률 신호",
-  "body": "$1.860 (+13.4%) · 정규장 · 레벨 3 · 점수 48\n$2.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 15만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.868 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 +0.4%) · 체결 가능성 약 85% · 손익분기 $1.891\n숏 지지구간 $1.500–$1.860 · 손절 $1.000 · 1차목표 $2.000\n⚠ 역분할 2026-10-30\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.86,
-  "level": 3,
-  "score": 47.9,
-  "prob": 47.808764940239065,
-  "cp": 21.345149218100566,
-  "rl": 2.0,
-  "stop": 1.0,
-  "zone": [
-   1.5,
-   1.8600000143051147
-  ],
-  "bp": 1.8682,
-  "tgt": 2.0,
-  "stp": 1.0,
-  "penalties": [
-   "역분할 2026-10-30"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250108004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250108004",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.031634408602150506,
-  "graded_bars": 2
- },
- {
-  "id": "BDMD-1793901260",
-  "ts_kst": "2026-11-06 02:54",
-  "ts_utc": "2026-11-05T17:54:20+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "BDMD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +25.2% · 거래량 평소의 52.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BDMD 장중 급등 포착",
-  "body": "$0.137 (+25.2%) · 정규장 · 레벨 2 · 점수 37\n공매도 물량 대부분 손해 중, $0.200 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +25.2% · 거래량 평소의 52.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.136 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -0.2%) · 체결 가능성 약 85% · 손익분기 $0.138\n숏 지지구간 $0.100–$0.137 · 손절 $0.075 · 1차목표 $0.200\n⚠ 희석 위험 70/100\n⚠ 최근 악재 공시: 6-K 상장 유지 기준 미달·상폐 위험 (11/05)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.1365,
-  "level": 2,
-  "score": 37.4,
-  "prob": 38.456237077877326,
-  "cp": 27.03676600581094,
-  "rl": 0.2,
-  "stop": 0.07500000000000001,
-  "zone": [
-   0.1,
-   0.13650000095367432
-  ],
-  "bp": 0.1362,
-  "tgt": 0.2,
-  "stp": 0.07500000000000001,
-  "penalties": [
-   "희석 위험 70/100",
-   "최근 악재 공시: 6-K 상장 유지 기준 미달·상폐 위험 (11/05)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211213015%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211213015",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.4565494505494505,
-  "graded_bars": 10
- },
- {
-  "id": "FLNT-1793902209",
-  "ts_kst": "2026-11-06 03:10",
-  "ts_utc": "2026-11-05T18:10:09+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "FLNT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.5% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ FLNT 장중 급등 포착",
-  "body": "$3.950 (+16.5%) · 정규장 · 레벨 2 · 점수 29\n공매도 물량 대부분 손해 중, $4.20 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 6배 이상, 관심 급증\n• 전일 대비 +16.5% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.753 지정가(기준가 $3.950의 −5%) · 체결 가능성 약 47% · 손익분기 $3.798\n숏 지지구간 $3.800–$3.900 · 손절 $3.700 · 1차목표 $4.200\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.95,
-  "level": 2,
-  "score": 29.3,
-  "prob": 52.91666666666666,
-  "cp": 48.09135846015955,
-  "rl": 4.200000000000002,
-  "stop": 3.7000000000000015,
-  "zone": [
-   3.8000000000000016,
-   3.9000000000000017
-  ],
-  "bp": 3.7525,
-  "tgt": 4.200000000000002,
-  "stp": 3.7000000000000015,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180416001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180416001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.1376455527196957,
-  "graded_bars": 1
- },
- {
-  "id": "KAZR-1793902504",
-  "ts_kst": "2026-11-06 03:15",
-  "ts_utc": "2026-11-05T18:15:04+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "KAZR",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.8% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ KAZR 장중 급등 포착",
-  "body": "$1.320 (+15.8%) · 정규장 · 레벨 2 · 점수 38\n$1.40 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 33만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +15.8% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 39%\n추천 매수가 $1.272 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -3.7%) · 체결 가능성 약 79% · 손익분기 $1.287\n숏 지지구간 $1.000–$1.112 · 손절 $0.950 · 1차목표 $1.400\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.32,
-  "level": 2,
-  "score": 38.1,
-  "prob": 38.728340877070025,
-  "cp": 25.34610219587379,
-  "rl": 1.4,
-  "stop": 0.95,
-  "zone": [
-   1.0,
-   1.1120000183582306
-  ],
-  "bp": 1.2717,
-  "tgt": 1.4,
-  "stp": 0.95,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250123003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250123003",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 0.024303030303030278,
-  "graded_bars": 3
- },
- {
-  "id": "EZGO-1793902800",
-  "ts_kst": "2026-11-06 03:20",
-  "ts_utc": "2026-11-05T18:20:00+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "EZGO",
-  "types": [
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 72/100"
-  ],
-  "title": "🚀 EZGO 상위 확률 신호 · 커버 압력",
-  "body": "$1.990 (+239.6%) · 정규장 · 레벨 4 · 점수 60\n공매도 물량 대부분 손해 중, $2.30 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 72/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.891 지정가(기준가 $1.990의 −5%) · 체결 가능성 약 60% · 손익분기 $1.913\n숏 지지구간 $1.200–$1.300 · 손절 $1.100 · 1차목표 $2.300\n⚠ 역분할 2026-11-05\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.99,
-  "level": 4,
-  "score": 60.0,
-  "prob": 52.91666666666666,
-  "cp": 71.99427668669199,
-  "rl": 2.299999952316284,
-  "stop": 1.0999999999999996,
-  "zone": [
-   1.1999999999999997,
-   1.2999999999999998
-  ],
-  "bp": 1.8905,
-  "tgt": 2.299999952316284,
-  "stp": 1.0999999999999996,
-  "penalties": [
-   "역분할 2026-11-05"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210126005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210126005",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.25218089618395323,
-  "graded_bars": 10
- },
- {
-  "id": "APYX-1793903109",
-  "ts_kst": "2026-11-06 03:25",
-  "ts_utc": "2026-11-05T18:25:09+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "APYX",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.3% · 거래량 평소의 10.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ APYX 장중 급등 포착",
-  "body": "$2.985 (+15.3%) · 정규장 · 레벨 1 · 점수 24\n공매도 물량 대부분 손해 중, $3.25 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 7배 이상, 관심 급증\n• 전일 대비 +15.3% · 거래량 평소의 10.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.795 지정가(60일선, 기준가 대비 -6.4%) · 체결 가능성 약 28% · 손익분기 $2.828\n숏 지지구간 $2.500–$2.750 · 손절 $2.250 · 1차목표 $3.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.985,
-  "level": 1,
-  "score": 23.7,
-  "prob": 53.44827586206896,
-  "cp": 43.78801663303937,
-  "rl": 3.25,
-  "stop": 2.25,
-  "zone": [
-   2.5,
-   2.75
-  ],
-  "bp": 2.7947,
-  "tgt": 3.25,
-  "stp": 2.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190102001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190102001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.0342010114149034,
-  "graded_bars": 2
- },
- {
-  "id": "HLP-1793903109",
-  "ts_kst": "2026-11-06 03:25",
-  "ts_utc": "2026-11-05T18:25:09+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "HLP",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 45k (당일 평균 12.0배)"
-  ],
-  "title": "🚀 HLP 거래량 급증",
-  "body": "$3.340 (+14.0%) · 정규장 · 레벨 3 · 점수 44\n$4.69 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 5분 거래량 45k (당일 평균 12.0배)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $3.173 지정가(기준가 $3.340의 −5%) · 체결 가능성 약 70% · 손익분기 $3.211\n숏 지지구간 $2.338–$2.338 · 손절 $1.670 · 1차목표 $4.690\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.34,
-  "level": 3,
-  "score": 44.4,
-  "prob": 47.808764940239065,
-  "cp": 25.847227136433393,
-  "rl": 4.690000057220459,
-  "stop": 1.6699999570846558,
-  "zone": [
-   2.337999939918518,
-   2.337999939918518
-  ],
-  "bp": 3.173,
-  "tgt": 4.690000057220459,
-  "stp": 1.6699999570846558,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230329002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230329002",
-  "grade": "hit",
-  "grade_day": 7,
-  "grade_ret": 0.19609581694917055,
-  "graded_bars": 7
- },
- {
-  "id": "DTIL-1793903258",
-  "ts_kst": "2026-11-06 03:27",
-  "ts_utc": "2026-11-05T18:27:38+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "DTIL",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.8% · 거래량 평소의 13.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DTIL 장중 급등 포착",
-  "body": "$9.810 (+20.8%) · 정규장 · 레벨 2 · 점수 25\n공매도 물량 대부분 손해 중, $10.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 8배 이상, 관심 급증\n• 전일 대비 +20.8% · 거래량 평소의 13.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $9.500–$9.750 · 손절 $9.250 · 1차목표 $10.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 9.81,
-  "level": 2,
-  "score": 25.1,
-  "prob": 53.44827586206896,
-  "cp": 69.51941933409174,
-  "rl": 10.0,
-  "stop": 9.25,
-  "zone": [
-   9.5,
-   9.75
-  ],
-  "bp": null,
-  "tgt": 10.0,
-  "stp": 9.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190327001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190327001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.06308460754332323,
-  "graded_bars": 1
- },
- {
-  "id": "GRI-1793903258",
-  "ts_kst": "2026-11-06 03:27",
-  "ts_utc": "2026-11-05T18:27:38+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "GRI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.4% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ GRI 장중 급등 포착",
-  "body": "$1.650 (+15.4%) · 정규장 · 레벨 2 · 점수 32\n$1.80 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 219만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +15.4% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $1.567 지정가(기준가 $1.650의 −5%) · 체결 가능성 약 49% · 손익분기 $1.586\n숏 지지구간 $1.400–$1.500 · 손절 $1.350 · 1차목표 $1.800\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.65,
-  "level": 2,
-  "score": 31.5,
-  "prob": 41.1671371450061,
-  "cp": 38.92594145489875,
-  "rl": 1.8000000000000005,
-  "stop": 1.35,
-  "zone": [
-   1.4000000000000001,
-   1.5000000000000002
-  ],
-  "bp": 1.5675,
-  "tgt": 1.8000000000000005,
-  "stp": 1.35,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230424001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230424001",
-  "grade": "hit",
-  "grade_day": 7,
-  "grade_ret": 0.0333939379489785,
-  "graded_bars": 7
- },
- {
-  "id": "AMTX-1793903407",
-  "ts_kst": "2026-11-06 03:30",
-  "ts_utc": "2026-11-05T18:30:07+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "AMTX",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +44.0% · 거래량 평소의 28.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ AMTX 장중 급등 포착",
-  "body": "$1.800 (+44.0%) · 정규장 · 레벨 2 · 점수 31\n공매도 물량 대부분 손해 중, $1.95 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 20배 이상, 관심 급증\n• 전일 대비 +44.0% · 거래량 평소의 28.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.702 지정가(60일선, 기준가 대비 -5.4%) · 체결 가능성 약 50% · 손익분기 $1.723\n숏 지지구간 $1.650–$1.702 · 손절 $1.600 · 1차목표 $1.950\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.7999,
-  "level": 2,
-  "score": 30.8,
-  "prob": 53.44827586206896,
-  "cp": 61.1125598653466,
-  "rl": 1.9500000000000008,
-  "stop": 1.6000000000000005,
-  "zone": [
-   1.6500000000000006,
-   1.7024650192260746
-  ],
-  "bp": 1.7022,
-  "tgt": 1.9500000000000008,
-  "stp": 1.6000000000000005,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140606001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140606001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.11706172565142481,
-  "graded_bars": 1
- },
- {
-  "id": "PLCE-1793904020",
-  "ts_kst": "2026-11-06 03:40",
-  "ts_utc": "2026-11-05T18:40:20+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "PLCE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +30.7% · 거래량 평소의 37.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PLCE 장중 급등 포착",
-  "body": "$0.314 (+30.7%) · 정규장 · 레벨 3 · 점수 55\n오늘 거래량 평소의 48배 이상, 관심 급증 · 갭 상승 후 버티는 중 · $1 미만, 상장폐지 주의\n• 전일 대비 +30.7% · 거래량 평소의 37.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 40%\n추천 매수가 $0.298 지정가(기준가 $0.314의 −5%) · 체결 가능성 약 84% · 손익분기 $0.302\n숏 지지구간 $0.220–$0.250 · 손절 $0.157 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.3136,
-  "level": 3,
-  "score": 55.0,
-  "prob": 39.79044790308326,
-  "cp": 44.297092629142654,
-  "rl": 0.75,
-  "stop": 0.15680000185966492,
-  "zone": [
-   0.21952000260353086,
-   0.25
-  ],
-  "bp": 0.2979,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19970919001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19970919001",
-  "grade": "n/a"
- },
- {
-  "id": "LYNX-1793904020",
-  "ts_kst": "2026-11-06 03:40",
-  "ts_utc": "2026-11-05T18:40:20+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "LYNX",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.7% · 거래량 평소의 8.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ LYNX 장중 급등 포착",
-  "body": "$11.145 (+18.7%) · 정규장 · 레벨 2 · 점수 28\n$11.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 6배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +18.7% · 거래량 평소의 8.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $10.797 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -3.1%) · 체결 가능성 약 70% · 손익분기 $10.927\n숏 지지구간 $10.500–$11.000 · 손절 $10.250 · 1차목표 $11.500\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 11.145,
-  "level": 2,
-  "score": 27.7,
-  "prob": 45.01661129568107,
-  "cp": 23.004791886846853,
-  "rl": 11.5,
-  "stop": 10.25,
-  "zone": [
-   10.5,
-   11.0
-  ],
-  "bp": 10.7968,
-  "tgt": 11.5,
-  "stp": 10.25,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNYS2608019001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNYS2608019001",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.07924004190478318,
-  "graded_bars": 10
- },
- {
-  "id": "JDZG-1793904308",
-  "ts_kst": "2026-11-06 03:45",
-  "ts_utc": "2026-11-05T18:45:08+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "JDZG",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +19.1% · 거래량 평소의 44.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ JDZG 장중 급등 포착",
-  "body": "$0.360 (+19.1%) · 정규장 · 레벨 4 · 점수 57\n시장에 도는 주식 41만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 50배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +19.1% · 거래량 평소의 44.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.342 지정가(기준가 $0.360의 −5%) · 체결 가능성 약 85% · 손익분기 $0.346\n숏 지지구간 $0.252–$0.360 · 손절 $0.180 · 1차목표 $0.539\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.3596,
-  "level": 4,
-  "score": 57.3,
-  "prob": 31.25,
-  "cp": 22.0,
-  "rl": 6.0,
-  "stop": 0.17980000376701355,
-  "zone": [
-   0.25172000527381894,
-   0.3596000075340271
-  ],
-  "bp": 0.3416,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240515002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240515002",
-  "grade": "n/a"
- },
- {
-  "id": "DNUT-1793904762",
-  "ts_kst": "2026-11-06 03:52",
-  "ts_utc": "2026-11-05T18:52:42+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "DNUT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +40.5% · 거래량 평소의 9.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DNUT 장중 급등 포착",
-  "body": "$4.945 (+40.5%) · 정규장 · 레벨 1 · 점수 20\n공매도 물량 대부분 손해 중, $5.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 7배 이상, 관심 급증\n• 전일 대비 +40.5% · 거래량 평소의 9.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.698 지정가(기준가 $4.945의 −5%) · 체결 가능성 약 28% · 손익분기 $4.754\n숏 지지구간 $4.000–$4.331 · 손절 $3.950 · 1차목표 $5.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.945,
-  "level": 1,
-  "score": 19.8,
-  "prob": 53.44827586206896,
-  "cp": 76.5836125675336,
-  "rl": 5.000000000000002,
-  "stop": 3.950000000000002,
-  "zone": [
-   4.000000000000002,
-   4.330750060081483
-  ],
-  "bp": 4.6978,
-  "tgt": 5.000000000000002,
-  "stp": 3.950000000000002,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210630006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210630006",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.20721334681496428,
-  "graded_bars": 1
- },
- {
   "id": "INTZ-1793905527",
   "ts_kst": "2026-11-06 04:05",
   "ts_utc": "2026-11-05T19:05:27+00:00",
@@ -68662,7 +67900,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2604023003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2604023003",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 10,
+  "grade_ret": -0.03369228128286505,
+  "graded_bars": 10
  },
  {
   "id": "JLHL-1796680478",
@@ -73372,10 +72613,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190417011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190417011",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 6,
+  "grade_ret": 0.20202921796367113,
+  "graded_bars": 6
  },
  {
   "id": "MYSZ-1797001175",
@@ -75340,10 +74581,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 3,
+  "grade_ret": 0.039454545454545416,
+  "graded_bars": 3
  },
  {
   "id": "RBCAA-fil-0001078587-26-000002",
@@ -75672,7 +74913,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200929002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200929002",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 3,
+  "grade_ret": -0.20765809123465495,
+  "graded_bars": 3
  },
  {
   "id": "TMCR-1797450197",
@@ -75878,10 +75122,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 3,
+  "grade_ret": 0.037575917988988856,
+  "graded_bars": 3
  },
  {
   "id": "REED-1797454548",
@@ -76785,7 +76029,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.47596466431095397,
+  "graded_bars": 2
  },
  {
   "id": "XPON-1797519868",
@@ -76867,10 +76114,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19960402003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19960402003",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.006295081967213184,
+  "graded_bars": 2
  },
  {
   "id": "OPTU-1797519868",
@@ -77078,10 +76325,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2604008007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2604008007",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.06691666666666674,
+  "graded_bars": 2
  },
  {
   "id": "HOLO-1797519868",
@@ -77122,10 +76369,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220919001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220919001",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.058516140019289405,
+  "graded_bars": 2
  },
  {
   "id": "DXST-1797519868",
@@ -77551,10 +76798,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201021002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201021002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.13290366455289265,
+  "graded_bars": 2
  },
  {
   "id": "SMXT-1797520072",
@@ -77679,10 +76926,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.009325661363272791,
+  "graded_bars": 2
  },
  {
   "id": "BRUN-1797520342",
@@ -77765,10 +77012,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240208002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240208002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.04950807623280063,
+  "graded_bars": 2
  },
  {
   "id": "VBIO-1797520486",
@@ -78143,7 +77390,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 2
  },
  {
   "id": "DLHC-1797521238",
@@ -78182,10 +77432,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19950818002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19950818002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.0363854249963711,
+  "graded_bars": 2
  },
  {
   "id": "IA-1797521390",
@@ -78308,7 +77558,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2610019006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2610019006",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.20782440136830105,
+  "graded_bars": 2
  },
  {
   "id": "DPU-1797521844",
@@ -78841,7 +78094,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.42256942823803956,
+  "graded_bars": 2
  },
  {
   "id": "IMCC-1797527092",
@@ -79005,10 +78261,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220919001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220919001",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.013565229830534603,
+  "graded_bars": 2
  },
  {
   "id": "PPCB-1797527092",
@@ -79173,10 +78429,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221213007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221213007",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.07713817553553715,
+  "graded_bars": 2
  },
  {
   "id": "RNAZ-1797527400",
@@ -79215,10 +78471,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210427005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210427005",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.0042293633539741745,
+  "graded_bars": 2
  },
  {
   "id": "WIMI-1797527542",
@@ -79299,10 +78555,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240208002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240208002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.025719543699032017,
+  "graded_bars": 2
  },
  {
   "id": "VBIO-1797527690",
@@ -79386,10 +78642,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201021002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201021002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.09437021066170564,
+  "graded_bars": 2
  },
  {
   "id": "PMAX-1797528007",
@@ -79430,7 +78686,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240905004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240905004",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.3730084820863401,
+  "graded_bars": 2
  },
  {
   "id": "MEI-1797528007",
@@ -79469,10 +78728,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.007324882778419478,
+  "graded_bars": 2
  },
  {
   "id": "WOLF-1797528007",
@@ -79681,10 +78940,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19950818002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19950818002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.04507525599900109,
+  "graded_bars": 2
  },
  {
   "id": "OPTT-1797528750",
@@ -79770,7 +79029,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210824002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210824002",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.16747580258744577,
+  "graded_bars": 2
  },
  {
   "id": "EUDA-1797529201",
@@ -79809,7 +79071,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 2
  },
  {
   "id": "LCU-1797529347",
@@ -79848,7 +79113,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2610019006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2610019006",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.2194831460674158,
+  "graded_bars": 2
  },
  {
   "id": "IA-1797529347",
@@ -79929,10 +79197,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": -0.021418920245906685,
+  "graded_bars": 2
  },
  {
   "id": "DFSC-1797530104",
@@ -80397,7 +79665,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.46894307196562823,
+  "graded_bars": 2
  },
  {
   "id": "XPON-1797534300",
@@ -80557,7 +79828,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220919001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220919001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.11169105691056924,
+  "graded_bars": 2
  },
  {
   "id": "VBIO-1797534896",
@@ -80641,10 +79915,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221213007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221213007",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.06276932466657426,
+  "graded_bars": 2
  },
  {
   "id": "IMCC-1797535048",
@@ -80767,10 +80041,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201021002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201021002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": -0.04177544124768617,
+  "graded_bars": 2
  },
  {
   "id": "MEI-1797535214",
@@ -80809,10 +80083,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.05861731493099121,
+  "graded_bars": 2
  },
  {
   "id": "ATER-1797535214",
@@ -80941,10 +80215,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240208002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240208002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": -0.02234646461597683,
+  "graded_bars": 2
  },
  {
   "id": "DLHC-1797535796",
@@ -81067,7 +80341,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250130006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250130006",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 2
  },
  {
   "id": "AVAT-1797536092",
@@ -81147,7 +80424,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 2
  },
  {
   "id": "LCU-1797536705",
@@ -81186,7 +80466,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2610019006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2610019006",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.200476409666283,
+  "graded_bars": 2
  },
  {
   "id": "BBGI-1797537597",
@@ -81225,7 +80508,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000211001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000211001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 2
  },
  {
   "id": "BRUN-1797537755",
@@ -81516,10 +80802,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210824002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210824002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.009331100231899208,
+  "graded_bars": 2
  },
  {
   "id": "GIXI-fil-0001493152-26-057211",
@@ -81987,7 +81273,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241203001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241203001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.24713471457298763,
+  "graded_bars": 1
  },
  {
   "id": "BDRX-1797605941",
@@ -82028,7 +81317,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230327002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230327002",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "MOBX-1797605941",
@@ -82272,7 +81564,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210430002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210430002",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "TMCR-fil-0001104659-26-138682",
@@ -82571,7 +81866,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220118007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220118007",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.12276001723395047,
+  "graded_bars": 1
  },
  {
   "id": "PRLD-1797606110",
@@ -82612,7 +81910,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200925008%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200925008",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.07917073170731703,
+  "graded_bars": 1
  },
  {
   "id": "GDC-1797606110",
@@ -82733,7 +82034,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250127006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250127006",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.25251812710137755,
+  "graded_bars": 1
  },
  {
   "id": "TRVG-1797606239",
@@ -82772,7 +82076,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161216001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "WBUY-1797606239",
@@ -82813,7 +82120,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0231019005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0231019005",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "AZI-1797606377",
@@ -83018,7 +82328,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "COOT-1797607153",
@@ -83059,7 +82372,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201210002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201210002",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "PODC-1797607153",
@@ -83098,7 +82414,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230908006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230908006",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "TGE-1797607153",
@@ -83178,7 +82497,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "WKSP-1797607452",
@@ -83258,7 +82580,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230720001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230720001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "BBGI-1797607908",
@@ -83297,7 +82622,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000211001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000211001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "FLNT-1797607908",
@@ -83375,7 +82703,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221213007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221213007",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.19810053859964094,
+  "graded_bars": 1
  },
  {
   "id": "SJT-fil-0001104659-26-138595",
@@ -83544,7 +82875,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220103006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220103006",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "ALTI-1797612113",
@@ -83583,7 +82917,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230104001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230104001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.15627919397912116,
+  "graded_bars": 1
  },
  {
   "id": "OPTU-1797612558",
@@ -83746,7 +83083,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241203001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241203001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.4655276916519321,
+  "graded_bars": 1
  },
  {
   "id": "BDRX-1797613183",
@@ -83787,7 +83127,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230327002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230327002",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "MOBX-1797613183",
@@ -83872,7 +83215,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210430002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210430002",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "CGTL-1797613320",
@@ -83950,7 +83296,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161216001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "AZI-1797613633",
@@ -84118,7 +83467,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220118007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220118007",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.10263865546218431,
+  "graded_bars": 1
  },
  {
   "id": "PZG-1797614086",
@@ -84327,7 +83679,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.14957680217445046,
+  "graded_bars": 1
  },
  {
   "id": "BGLC-1797615739",
@@ -84366,7 +83721,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230720001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230720001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "TGE-1797615894",
@@ -84446,7 +83804,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "BJDX-1797617708",
@@ -84574,7 +83935,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230104001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230104001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "WFF-1797620418",
@@ -84698,7 +84062,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241203001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241203001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.32010253047943116,
+  "graded_bars": 1
  },
  {
   "id": "BDRX-1797620418",
@@ -84822,7 +84189,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161216001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "SHFS-1797620871",
@@ -85029,7 +84399,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220118007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220118007",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.08438348463204426,
+  "graded_bars": 1
  },
  {
   "id": "PZG-1797621933",
@@ -85070,7 +84443,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.07530693305364933,
+  "graded_bars": 1
  },
  {
   "id": "CABO-1797622685",
@@ -85111,7 +84487,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "BGLC-1797623739",
@@ -85150,7 +84529,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230720001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230720001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.11322256941344544,
+  "graded_bars": 1
  },
  {
   "id": "EUDA-1797624342",
@@ -85189,7 +84571,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "FEAM-1797624781",
@@ -85228,7 +84613,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220315003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220315003",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "FSCO-fil-0001104659-26-138589",
@@ -85482,7 +84870,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "RNAZ-1797640272",
@@ -85521,7 +84912,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210427005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210427005",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.46800778932734655,
+  "graded_bars": 1
  },
  {
   "id": "FGC-fil-0001493152-26-057489",
@@ -85735,6 +85129,747 @@
    "headline": "Saba Capital Management, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/818972/000151028126000557/0001510281-26-000557-index.htm",
    "accepted_kst": "12/19 09:26",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "EUDA-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "EUDA",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +47.3% · 거래량 평소의 14.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ EUDA 장중 급등 포착",
+  "body": "$5.760 (+47.3%) · 정규장 · 레벨 4 · 점수 58\n공매도 물량 대부분 손해 중, $7.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 189만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +47.3% · 거래량 평소의 14.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $5.472 지정가(기준가 $5.760의 −5%) · 체결 가능성 약 69% · 손익분기 $5.538\n숏 지지구간 $4.000–$5.000 · 손절 $3.000 · 1차목표 $7.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 5.76,
+  "level": 4,
+  "score": 58.3,
+  "prob": 45.01661129568107,
+  "cp": 41.17985824269947,
+  "rl": 7.0,
+  "stop": 3.0,
+  "zone": [
+   4.0,
+   5.0
+  ],
+  "bp": 5.472,
+  "tgt": 7.0,
+  "stp": 3.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221118001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221118001",
+  "grade": "open"
+ },
+ {
+  "id": "MTEK-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "MTEK",
+  "types": [
+   "cover",
+   "rvol"
+  ],
+  "msgs": [
+   "커버 압력 77/100",
+   "5분 거래량 14k (당일 평균 8.4배)"
+  ],
+  "title": "🚀 MTEK 커버 압력 · 거래량 급증",
+  "body": "$1.660 (+1409.1%) · 정규장 · 레벨 3 · 점수 43\n공매도 물량 대부분 손해 중, $1.79 넘으면 급등 가능성 ↑ · 시장에 도는 주식 807만 주뿐이라 쉽게 크게 움직임\n• 커버 압력 77/100\n• 5분 거래량 14k (당일 평균 8.4배)\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.577 지정가(기준가 $1.660의 −5%) · 체결 가능성 약 57% · 손익분기 $1.596\n숏 지지구간 $1.162–$1.162 · 손절 $0.830 · 1차목표 $1.790\n⚠ 역분할 2026-12-21\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.66,
+  "level": 3,
+  "score": 42.6,
+  "prob": 45.01661129568107,
+  "cp": 77.12924213258744,
+  "rl": 1.7899999618530273,
+  "stop": 0.8299999833106995,
+  "zone": [
+   1.1619999766349791,
+   1.1619999766349791
+  ],
+  "bp": 1.577,
+  "tgt": 1.7899999618530273,
+  "stp": 0.8299999833106995,
+  "penalties": [
+   "역분할 2026-12-21"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220202004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220202004",
+  "grade": "open"
+ },
+ {
+  "id": "BMGL-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "BMGL",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 BMGL 상위 확률 신호",
+  "body": "$3.000 (+883.5%) · 정규장 · 레벨 4 · 점수 58\n$3.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 158만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.850 지정가(기준가 $3.000의 −5%) · 체결 가능성 약 51% · 손익분기 $2.884\n숏 지지구간 $2.100–$2.100 · 손절 $1.500 · 1차목표 $3.500\n⚠ 역분할 2026-12-21\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.9998,
+  "level": 4,
+  "score": 58.4,
+  "prob": 53.40112835520656,
+  "cp": 30.785721094509356,
+  "rl": 3.5,
+  "stop": 1.499899983406067,
+  "zone": [
+   2.0998599767684936,
+   2.0998599767684936
+  ],
+  "bp": 2.8498,
+  "tgt": 3.5,
+  "stp": 1.499899983406067,
+  "penalties": [
+   "역분할 2026-12-21"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250225001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250225001",
+  "grade": "open"
+ },
+ {
+  "id": "KAPA-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "KAPA",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 KAPA 상위 확률 신호",
+  "body": "$1.680 (+838.5%) · 정규장 · 레벨 4 · 점수 56\n공매도 물량 대부분 손해 중, $2.10 넘으면 급등 가능성 ↑ · 시장에 도는 주식 469만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.596 지정가(기준가 $1.680의 −5%) · 체결 가능성 약 63% · 손익분기 $1.615\n숏 지지구간 $1.600–$1.680 · 손절 $1.500 · 1차목표 $2.100\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.68,
+  "level": 4,
+  "score": 56.0,
+  "prob": 52.91666666666666,
+  "cp": 67.77047484787721,
+  "rl": 2.1,
+  "stop": 1.5,
+  "zone": [
+   1.6,
+   1.6799999475479126
+  ],
+  "bp": 1.596,
+  "tgt": 2.1,
+  "stp": 1.5,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "DOGZ-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "DOGZ",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 DOGZ 상위 확률 신호",
+  "body": "$1.075 (+137.3%) · 정규장 · 레벨 5 · 점수 72\n공매도 물량 대부분 손해 중, $1.10 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,423만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.021 지정가(기준가 $1.075의 −5%) · 체결 가능성 약 71% · 손익분기 $1.034\n숏 지지구간 $1.000–$1.050 · 손절 $0.950 · 1차목표 $1.100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.075,
+  "level": 5,
+  "score": 72.5,
+  "prob": 53.0321260444055,
+  "cp": 53.83119758634044,
+  "rl": 1.0999999999999996,
+  "stop": 0.9499999999999998,
+  "zone": [
+   0.9999999999999999,
+   1.0499999999999998
+  ],
+  "bp": 1.0213,
+  "tgt": 1.0999999999999996,
+  "stp": 0.9499999999999998,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20171220001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20171220001",
+  "grade": "open"
+ },
+ {
+  "id": "CSBR-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "CSBR",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +121.2% · 거래량 평소의 7429.7배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 CSBR 장중 급등 포착 · 상위 확률 신호",
+  "body": "$14.930 (+121.2%) · 정규장 · 레벨 3 · 점수 54\n$17.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,392만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +121.2% · 거래량 평소의 7429.7배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $14.184 지정가(기준가 $14.930의 −5%) · 체결 가능성 약 55% · 손익분기 $14.355\n숏 지지구간 $14.000–$14.930 · 손절 $13.000 · 1차목표 $17.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 14.9301,
+  "level": 3,
+  "score": 54.3,
+  "prob": 53.44827586206896,
+  "cp": 49.65786328230382,
+  "rl": 17.0,
+  "stop": 13.0,
+  "zone": [
+   14.0,
+   14.930100440979004
+  ],
+  "bp": 14.1836,
+  "tgt": 17.0,
+  "stp": 13.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150821002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150821002",
+  "grade": "open"
+ },
+ {
+  "id": "IZM-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "IZM",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 48%)"
+  ],
+  "title": "🚀 IZM 상위 확률 신호",
+  "body": "$2.720 (+87.6%) · 정규장 · 레벨 3 · 점수 49\n공매도 물량 대부분 손해 중, $3.23 넘으면 급등 가능성 ↑ · 시장에 도는 주식 78만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $2.584 지정가(기준가 $2.720의 −5%) · 체결 가능성 약 74% · 손익분기 $2.615\n숏 지지구간 $1.904–$1.904 · 손절 $1.360 · 1차목표 $3.230\n⚠ 역분할 2026-12-21\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.72,
+  "level": 3,
+  "score": 49.1,
+  "prob": 47.808764940239065,
+  "cp": 51.33580467735557,
+  "rl": 3.2300000190734863,
+  "stop": 1.3600000143051147,
+  "zone": [
+   1.9040000200271605,
+   1.9040000200271605
+  ],
+  "bp": 2.584,
+  "tgt": 3.2300000190734863,
+  "stp": 1.3600000143051147,
+  "penalties": [
+   "역분할 2026-12-21"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230315002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230315002",
+  "grade": "open"
+ },
+ {
+  "id": "AMOD-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "AMOD",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +74.1% · 거래량 평소의 23.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ AMOD 장중 급등 포착",
+  "body": "$0.101 (+74.1%) · 정규장 · 레벨 3 · 점수 44\n오늘 거래량 평소의 25배 이상, 관심 급증 · 최근 회사 공시 있음 · 갭 상승 후 밀리는 중\n• 전일 대비 +74.1% · 거래량 평소의 23.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.076 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -24.9%) · 체결 가능성 약 72% · 손익분기 $0.077\n숏 지지구간 $0.071–$0.101 · 손절 $0.050 · 1차목표 $0.151\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.101,
+  "level": 3,
+  "score": 44.2,
+  "prob": 28.643216080402006,
+  "cp": 2.0,
+  "rl": 0.5,
+  "stop": 0.05047500133514404,
+  "zone": [
+   0.07066500186920166,
+   0.10095000267028809
+  ],
+  "bp": 0.0758,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "희석 위험 85/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241216001",
+  "grade": "n/a"
+ },
+ {
+  "id": "CSAI-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "CSAI",
+  "types": [
+   "spike",
+   "prob",
+   "cover"
+  ],
+  "msgs": [
+   "전일 대비 +50.1% · 거래량 평소의 5.3배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "커버 압력 76/100"
+  ],
+  "title": "🚀 CSAI 장중 급등 포착 · 상위 확률 신호 · 커버 압력",
+  "body": "$1.499 (+50.1%) · 정규장 · 레벨 4 · 점수 64\n공매도 물량 대부분 손해 중, $1.50 넘으면 급등 가능성 ↑ · 시장에 도는 주식 121만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +50.1% · 거래량 평소의 5.3배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 76/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.424 지정가(기준가 $1.499의 −5%) · 체결 가능성 약 69% · 손익분기 $1.442\n숏 지지구간 $1.000–$1.250 · 손절 $0.750 · 1차목표 $1.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.4994,
+  "level": 4,
+  "score": 63.8,
+  "prob": 53.21013783537659,
+  "cp": 76.07796770396509,
+  "rl": 1.5,
+  "stop": 0.75,
+  "zone": [
+   1.0,
+   1.25
+  ],
+  "bp": 1.4244,
+  "tgt": 2.0,
+  "stp": 0.75,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250130006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250130006",
+  "grade": "open"
+ },
+ {
+  "id": "LXEH-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "LXEH",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +40.4% · 거래량 평소의 6.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ LXEH 장중 급등 포착",
+  "body": "$1.692 (+40.4%) · 정규장 · 레벨 1 · 점수 23\n$1.90 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 155만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +40.4% · 거래량 평소의 6.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.607 지정가(기준가 $1.692의 −5%) · 체결 가능성 약 71% · 손익분기 $1.627\n숏 지지구간 $1.600–$1.692 · 손절 $1.500 · 1차목표 $1.900\n⚠ 희석 위험 70/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.6919,
+  "level": 1,
+  "score": 22.6,
+  "prob": 45.01661129568107,
+  "cp": 28.27039412349474,
+  "rl": 1.8999999999999997,
+  "stop": 1.4999999999999998,
+  "zone": [
+   1.5999999999999999,
+   1.6919000148773193
+  ],
+  "bp": 1.6073,
+  "tgt": 1.8999999999999997,
+  "stp": 1.4999999999999998,
+  "penalties": [
+   "희석 위험 70/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201001010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201001010",
+  "grade": "open"
+ },
+ {
+  "id": "ATPC-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "ATPC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +40.4% · 거래량 평소의 14.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ATPC 장중 급등 포착",
+  "body": "$1.699 (+40.4%) · 정규장 · 레벨 3 · 점수 49\n$1.90 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 100만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +40.4% · 거래량 평소의 14.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.614 지정가(기준가 $1.699의 −5%) · 체결 가능성 약 72% · 손익분기 $1.633\n숏 지지구간 $1.600–$1.699 · 손절 $1.500 · 1차목표 $1.900\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.6985,
+  "level": 3,
+  "score": 48.8,
+  "prob": 45.01661129568107,
+  "cp": 55.34601430303967,
+  "rl": 1.9000000000000008,
+  "stop": 1.5000000000000004,
+  "zone": [
+   1.6000000000000005,
+   1.6985000371932983
+  ],
+  "bp": 1.6136,
+  "tgt": 1.9000000000000008,
+  "stp": 1.5000000000000004,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0231011003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0231011003",
+  "grade": "open"
+ },
+ {
+  "id": "JAGX-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "JAGX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +39.2% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ JAGX 장중 급등 포착",
+  "body": "$7.460 (+39.2%) · 정규장 · 레벨 2 · 점수 30\n시장에 도는 주식 53만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 5배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +39.2% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 33%\n추천 매수가 $7.462 지정가(20일선, 기준가 대비 +0.0%) · 체결 가능성 약 85% · 손익분기 $7.552\n숏 지지구간 $5.222–$7.460 · 손절 $3.730 · 1차목표 $16.660\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-24\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 7.46,
+  "level": 2,
+  "score": 29.6,
+  "prob": 33.1858407079646,
+  "cp": 22.0,
+  "rl": 50.0,
+  "stop": 3.7300000190734863,
+  "zone": [
+   5.22200002670288,
+   7.460000038146973
+  ],
+  "bp": 7.4622,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-11-24",
+   "희석 위험 65/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230123003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230123003",
+  "grade": "n/a"
+ },
+ {
+  "id": "MODD-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "MODD",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +34.2% · 거래량 평소의 10.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ MODD 장중 급등 포착",
+  "body": "$0.980 (+34.2%) · 정규장 · 레벨 2 · 점수 29\n$1.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 974만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +34.2% · 거래량 평소의 10.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 40%\n추천 매수가 $0.931 지정가(기준가 $0.980의 −5%) · 체결 가능성 약 82% · 손익분기 $0.942\n숏 지지구간 $0.750–$0.980 · 손절 $0.625 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.98,
+  "level": 2,
+  "score": 28.9,
+  "prob": 40.068880650830955,
+  "cp": 34.942751079176396,
+  "rl": 1.0,
+  "stop": 0.625,
+  "zone": [
+   0.75,
+   0.9800000190734863
+  ],
+  "bp": 0.931,
+  "tgt": 1.0,
+  "stp": 0.625,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220210007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220210007",
+  "grade": "open"
+ },
+ {
+  "id": "INVZ-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "INVZ",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +31.6% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ INVZ 장중 급등 포착",
+  "body": "$2.520 (+31.6%) · 정규장 · 레벨 1 · 점수 16\n$3.50 넘으면 공매도 되사기 압박 ↑ · $2 다시 회복\n• 전일 대비 +31.6% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $2.434 지정가(20일선, 기준가 대비 -3.4%) · 체결 가능성 약 80% · 손익분기 $2.464\n숏 지지구간 $2.500–$2.520 · 손절 $2.000 · 1차목표 $3.500\n⚠ 역분할 2026-12-04\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.5204,
+  "level": 1,
+  "score": 16.1,
+  "prob": 41.15942028985507,
+  "cp": 13.184507627832271,
+  "rl": 3.5,
+  "stop": 2.0,
+  "zone": [
+   2.5,
+   2.520400047302246
+  ],
+  "bp": 2.4343,
+  "tgt": 3.5,
+  "stp": 2.0,
+  "penalties": [
+   "역분할 2026-12-04"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210406001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210406001",
+  "grade": "open"
+ },
+ {
+  "id": "KITT-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "KITT",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +31.3% · 거래량 평소의 10.9배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 KITT 장중 급등 포착 · 상위 확률 신호",
+  "body": "$0.935 (+31.3%) · 정규장 · 레벨 3 · 점수 45\n$1.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 264만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +31.3% · 거래량 평소의 10.9배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.888 지정가(기준가 $0.935의 −5%) · 체결 가능성 약 60% · 손익분기 $0.899\n숏 지지구간 $0.654–$0.750 · 손절 $0.467 · 1차목표 $1.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-09-25\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.9348,
+  "level": 3,
+  "score": 45.0,
+  "prob": 52.91666666666666,
+  "cp": 49.94563486752166,
+  "rl": 1.0,
+  "stop": 0.4674000144004822,
+  "zone": [
+   0.654360020160675,
+   0.75
+  ],
+  "bp": 0.8881,
+  "tgt": 1.0,
+  "stp": 0.4674000144004822,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-09-25"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220913003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220913003",
+  "grade": "open"
+ },
+ {
+  "id": "JAGU-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "JAGU",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +29.2% · 거래량 평소의 8.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ JAGU 장중 급등 포착",
+  "body": "$0.530 (+29.2%) · 정규장 · 레벨 2 · 점수 29\n$0.700 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 9배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +29.2% · 거래량 평소의 8.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.503 지정가(기준가 $0.530의 −5%) · 체결 가능성 약 76% · 손익분기 $0.509\n숏 지지구간 $0.400–$0.500 · 손절 $0.350 · 1차목표 $0.700\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5298,
+  "level": 2,
+  "score": 29.3,
+  "prob": 28.834355828220865,
+  "cp": 11.430357059348765,
+  "rl": 0.7,
+  "stop": 0.35000000000000003,
+  "zone": [
+   0.4,
+   0.5
+  ],
+  "bp": 0.5033,
+  "tgt": 0.7,
+  "stp": 0.35000000000000003,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "DXLG-1797875652",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:12+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "DXLG",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +29.4% · 거래량 평소의 932.6배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 DXLG 장중 급등 포착 · 상위 확률 신호",
+  "body": "$0.517 (+29.4%) · 정규장 · 레벨 3 · 점수 40\n$0.540 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +29.4% · 거래량 평소의 932.6배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.492 지정가(기준가 $0.517의 −5%) · 체결 가능성 약 59% · 손익분기 $0.498\n숏 지지구간 $0.460–$0.480 · 손절 $0.450 · 1차목표 $0.540\n⚠ 최근 악재 공시: 8-K 역분할 (12/18)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5175,
+  "level": 3,
+  "score": 40.4,
+  "prob": 52.91666666666666,
+  "cp": 47.21561492651672,
+  "rl": 0.5400000000000003,
+  "stop": 0.4500000000000001,
+  "zone": [
+   0.46000000000000013,
+   0.4801249941587449
+  ],
+  "bp": 0.4916,
+  "tgt": 0.5400000000000003,
+  "stp": 0.4500000000000001,
+  "penalties": [
+   "최근 악재 공시: 8-K 역분할 (12/18)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210908002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210908002",
+  "grade": "open"
+ },
+ {
+  "id": "CSBR-fil-0001628280-26-080560",
+  "ts_kst": "2026-12-22 02:54",
+  "ts_utc": "2026-12-21T17:54:18+00:00",
+  "date_et": "2026-12-21",
+  "session": "filing",
+  "ticker": "CSBR",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "8-K 제휴·라이선스"
+  ],
+  "title": "📢 CSBR 호재 공시",
+  "body": "8-K · 제휴·라이선스 (12/21 23:16 KST)\nEX-99.1 6 csbrex991_corelliapressrel.htm EX-99.1 Champions Oncology Announces Corellia AI’s Exclusive Licensing Agreement with Ipsen in a De\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150821002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150821002",
+  "grade": "n/a",
+  "filing": {
+   "form": "8-K",
+   "acc": "0001628280-26-080560",
+   "items": "1.01,8.01,9.01",
+   "label": "제휴·라이선스",
+   "cats": [
+    "제휴·라이선스"
+   ],
+   "strength": 4,
+   "headline": "EX-99.1 6 csbrex991_corelliapressrel.htm EX-99.1 Champions Oncology Announces Corellia AI’s Exclusive Licensing Agreement with Ipsen in a Deal Worth up to $880",
+   "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/0001628280-26-080560-index.htm",
+   "accepted_kst": "12/21 23:16",
    "polarity": "pos"
   }
  }
