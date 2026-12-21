@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "SST",
-  "form": "4",
-  "acc": "0001628280-26-080180",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T23:28:41+00:00",
-  "accepted_kst": "12/18 08:28",
-  "polarity": "neutral",
-  "label": "소액 내부자 매수 $21,518 (기준 $100,000 미만)",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Blend Stanley",
-  "url": "https://www.sec.gov/Archives/edgar/data/1805833/000162828026080180/0001628280-26-080180-index.htm",
-  "seen_kst": "2026-12-18 09:33"
- },
- {
   "ticker": "EVCM",
   "form": "4",
   "acc": "0001856906-26-000102",
@@ -8729,5 +8712,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1653384/000175093226000008/0001750932-26-000008-index.htm",
   "seen_kst": "2026-12-22 04:32"
+ },
+ {
+  "ticker": "UMH",
+  "form": "4",
+  "acc": "0000752642-26-000148",
+  "items": "",
+  "filed": "2026-12-21",
+  "accepted": "2026-12-21T19:31:41+00:00",
+  "accepted_kst": "12/22 04:31",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/752642/000075264226000148/0000752642-26-000148-index.htm",
+  "seen_kst": "2026-12-22 04:34"
  }
 ]
