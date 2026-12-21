@@ -1,172 +1,5 @@
 [
  {
-  "id": "RZAI-1793907635",
-  "ts_kst": "2026-11-06 04:40",
-  "ts_utc": "2026-11-05T19:40:35+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "RZAI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +17.5% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ RZAI 장중 급등 포착",
-  "body": "$2.950 (+17.5%) · 정규장 · 레벨 2 · 점수 27\n오늘 거래량 평소의 6배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +17.5% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $2.803 지정가(기준가 $2.950의 −5%) · 체결 가능성 약 85% · 손익분기 $2.836\n숏 지지구간 $2.000–$2.950 · 손절 $1.475 · 1차목표 $6.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.95,
-  "level": 2,
-  "score": 27.0,
-  "prob": 31.25,
-  "cp": 22.0,
-  "rl": 6.0,
-  "stop": 1.475000023841858,
-  "zone": [
-   2.0,
-   2.950000047683716
-  ],
-  "bp": 2.8025,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2609029006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2609029006",
-  "grade": "n/a"
- },
- {
-  "id": "XERS-1793907784",
-  "ts_kst": "2026-11-06 04:43",
-  "ts_utc": "2026-11-05T19:43:04+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "XERS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +25.4% · 거래량 평소의 5.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ XERS 장중 급등 포착",
-  "body": "$13.115 (+25.4%) · 정규장 · 레벨 2 · 점수 37\n공매도 물량 대부분 손해 중, $14.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +25.4% · 거래량 평소의 5.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $12.459 지정가(기준가 $13.115의 −5%) · 체결 가능성 약 32% · 손익분기 $12.610\n숏 지지구간 $12.500–$13.000 · 손절 $12.250 · 1차목표 $14.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 13.115,
-  "level": 2,
-  "score": 36.9,
-  "prob": 53.44827586206896,
-  "cp": 52.30481452534454,
-  "rl": 14.0,
-  "stop": 12.25,
-  "zone": [
-   12.5,
-   13.0
-  ],
-  "bp": 12.4592,
-  "tgt": 14.0,
-  "stp": 12.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180620010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180620010",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.15602819451911276,
-  "graded_bars": 10
- },
- {
-  "id": "MASK-1793907784",
-  "ts_kst": "2026-11-06 04:43",
-  "ts_utc": "2026-11-05T19:43:04+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "MASK",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 50%)"
-  ],
-  "title": "🚀 MASK 상위 확률 신호",
-  "body": "$2.010 (+22.6%) · 정규장 · 레벨 3 · 점수 54\n$2.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 15만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 50%)\n10일 내 셋업 성공 확률(보정): 50%\n추천 매수가 $1.868 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -7.1%) · 체결 가능성 약 75% · 손익분기 $1.891\n숏 지지구간 $1.500–$2.000 · 손절 $1.005 · 1차목표 $2.500\n⚠ 역분할 2026-10-30\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.01,
-  "level": 3,
-  "score": 53.5,
-  "prob": 50.063614030053486,
-  "cp": 12.251820043809476,
-  "rl": 2.5,
-  "stop": 1.0049999952316284,
-  "zone": [
-   1.5,
-   2.0
-  ],
-  "bp": 1.8682,
-  "tgt": 2.5,
-  "stp": 1.0049999952316284,
-  "penalties": [
-   "역분할 2026-10-30"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250108004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250108004",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.19505472874048324,
-  "graded_bars": 10
- },
- {
-  "id": "AGL-1793907784",
-  "ts_kst": "2026-11-06 04:43",
-  "ts_utc": "2026-11-05T19:43:04+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "AGL",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.2% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ AGL 장중 급등 포착",
-  "body": "$110.902 (+15.2%) · 정규장 · 레벨 2 · 점수 29\n공매도 물량 대부분 손해 중, $115.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,679만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +15.2% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $105.357 지정가(기준가 $110.902의 −5%) · 체결 가능성 약 42% · 손익분기 $106.629\n숏 지지구간 $100.000–$105.000 · 손절 $95.000 · 1차목표 $115.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 110.9025,
-  "level": 2,
-  "score": 29.3,
-  "prob": 53.44827586206896,
-  "cp": 57.34058363670004,
-  "rl": 115.0,
-  "stop": 95.0,
-  "zone": [
-   100.0,
-   105.0
-  ],
-  "bp": 105.3574,
-  "tgt": 115.0,
-  "stp": 95.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210414007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210414007",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 0.01247343387209488,
-  "graded_bars": 3
- },
- {
   "id": "LODE-1793907784",
   "ts_kst": "2026-11-06 04:43",
   "ts_utc": "2026-11-05T19:43:04+00:00",
@@ -85858,5 +85691,174 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230105002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230105002",
   "grade": "open"
+ },
+ {
+  "id": "PWCM-1797876834",
+  "ts_kst": "2026-12-22 03:13",
+  "ts_utc": "2026-12-21T18:13:54+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "PWCM",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 49%)"
+  ],
+  "title": "🚀 PWCM 상위 확률 신호",
+  "body": "$1.950 (+509.4%) · 정규장 · 레벨 4 · 점수 59\n공매도 물량 대부분 손해 중, $2.06 넘으면 급등 가능성 ↑ · 시장에 도는 주식 254만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 49%)\n10일 내 셋업 성공 확률(보정): 49%\n추천 매수가 $1.853 지정가(기준가 $1.950의 −5%) · 체결 가능성 약 55% · 손익분기 $1.875\n숏 지지구간 $1.400–$1.540 · 손절 $1.300 · 1차목표 $2.060\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 최근 악재 공시: 8-K 역분할 (12/18)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.95,
+  "level": 4,
+  "score": 59.2,
+  "prob": 49.345627719432514,
+  "cp": 58.42538907069939,
+  "rl": 2.059999942779541,
+  "stop": 1.3000000000000003,
+  "zone": [
+   1.4000000000000004,
+   1.5400000000000005
+  ],
+  "bp": 1.8525,
+  "tgt": 2.059999942779541,
+  "stp": 1.3000000000000003,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "최근 악재 공시: 8-K 역분할 (12/18)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20151208001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20151208001",
+  "grade": "open"
+ },
+ {
+  "id": "XRX-1797876834",
+  "ts_kst": "2026-12-22 03:13",
+  "ts_utc": "2026-12-21T18:13:54+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "XRX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +29.4% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ XRX 장중 급등 포착",
+  "body": "$0.970 (+29.4%) · 정규장 · 레벨 1 · 점수 10\n$1.25 넘으면 공매도 되사기 압박 ↑ · 한 달 고점 돌파 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +29.4% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.922 지정가(기준가 $0.970의 −5%) · 체결 가능성 약 67% · 손익분기 $0.933\n숏 지지구간 $0.679–$0.750 · 손절 $0.485 · 1차목표 $1.250\n⚠ 희석 위험 80/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.9704,
+  "level": 1,
+  "score": 10.1,
+  "prob": 52.91666666666666,
+  "cp": 39.39496801000466,
+  "rl": 1.25,
+  "stop": 0.4851999878883362,
+  "zone": [
+   0.6792799830436707,
+   0.75
+  ],
+  "bp": 0.9219,
+  "tgt": 1.25,
+  "stp": 0.4851999878883362,
+  "penalties": [
+   "희석 위험 80/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19610711001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19610711001",
+  "grade": "open"
+ },
+ {
+  "id": "SANA-fil-0001193125-26-504334",
+  "ts_kst": "2026-12-22 03:13",
+  "ts_utc": "2026-12-21T18:13:58+00:00",
+  "date_et": "2026-12-21",
+  "session": "filing",
+  "ticker": "SANA",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "8-K FDA 승인·허가"
+  ],
+  "title": "📢 SANA 호재 공시",
+  "body": "8-K · FDA 승인·허가 (12/21 22:00 KST)\nItem 8.01 Other Events. On December 21, 2026, Sana Biotechnology, Inc. (the “Company”) announced that the U.S. Food and Drug Administration \n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210203004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210203004",
+  "grade": "n/a",
+  "filing": {
+   "form": "8-K",
+   "acc": "0001193125-26-504334",
+   "items": "8.01",
+   "label": "FDA 승인·허가",
+   "cats": [
+    "FDA 승인·허가"
+   ],
+   "strength": 5,
+   "headline": "Item 8.01 Other Events. On December 21, 2026, Sana Biotechnology, Inc. (the “Company”) announced that the U.S. Food and Drug Administration (“FDA”) cleared the",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/0001193125-26-504334-index.htm",
+   "accepted_kst": "12/21 22:00",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "CARS-fil-0001193125-26-504359",
+  "ts_kst": "2026-12-22 03:13",
+  "ts_utc": "2026-12-21T18:13:58+00:00",
+  "date_et": "2026-12-21",
+  "session": "filing",
+  "ticker": "CARS",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "8-K 피인수·합병(주당 가격 제시)"
+  ],
+  "title": "📢 CARS 호재 공시",
+  "body": "8-K · 피인수·합병(주당 가격 제시) (12/21 22:00 KST)\nMedia Release Investor Relations Danielle Dietz danielle.dietz@capitalone.com Jeff Norris jeff.norris@capitalone.com Media Relations Sie Soh\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a",
+  "filing": {
+   "form": "8-K",
+   "acc": "0001193125-26-504359",
+   "items": "1.01,7.01,9.01",
+   "label": "피인수·합병(주당 가격 제시)",
+   "cats": [
+    "피인수·합병(주당 가격 제시)"
+   ],
+   "strength": 5,
+   "headline": "Media Release Investor Relations Danielle Dietz danielle.dietz@capitalone.com Jeff Norris jeff.norris@capitalone.com Media Relations Sie Soheili sie.soheili@cap",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+   "accepted_kst": "12/21 22:00",
+   "polarity": "pos"
+  }
  }
 ]
