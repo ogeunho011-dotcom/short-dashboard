@@ -2,23 +2,6 @@
  {
   "ticker": "WLTH",
   "form": "4",
-  "acc": "0001497487-26-000014",
-  "items": "",
-  "filed": "2026-12-17",
-  "accepted": "2026-12-17T23:34:17+00:00",
-  "accepted_kst": "12/18 08:34",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1524566/000149748726000014/0001497487-26-000014-index.htm",
-  "seen_kst": "2026-12-18 09:33"
- },
- {
-  "ticker": "WLTH",
-  "form": "4",
   "acc": "0001239764-26-000010",
   "items": "",
   "filed": "2026-12-17",
@@ -8727,5 +8710,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1737287/000176415726000006/0001764157-26-000006-index.htm",
   "seen_kst": "2026-12-22 04:48"
+ },
+ {
+  "ticker": "ALLO",
+  "form": "4",
+  "acc": "0001849061-26-000002",
+  "items": "",
+  "filed": "2026-12-21",
+  "accepted": "2026-12-21T19:50:05+00:00",
+  "accepted_kst": "12/22 04:50",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1737287/000184906126000002/0001849061-26-000002-index.htm",
+  "seen_kst": "2026-12-22 04:51"
  }
 ]
