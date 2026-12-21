@@ -1,44 +1,5 @@
 [
  {
-  "id": "NTCL-1793906898",
-  "ts_kst": "2026-11-06 04:28",
-  "ts_utc": "2026-11-05T19:28:18+00:00",
-  "date_et": "2026-11-05",
-  "session": "regular",
-  "ticker": "NTCL",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +67.1% · 거래량 평소의 168.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ NTCL 장중 급등 포착",
-  "body": "$0.635 (+67.1%) · 정규장 · 레벨 3 · 점수 46\n오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 회사 공시 있음 · $1 미만, 상장폐지 주의\n• 전일 대비 +67.1% · 거래량 평소의 168.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.603 지정가(기준가 $0.635의 −5%) · 체결 가능성 약 79% · 손익분기 $0.611\n숏 지지구간 $0.444–$0.500 · 손절 $0.317 · 1차목표 $1.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.635,
-  "level": 3,
-  "score": 46.2,
-  "prob": 38.456237077877326,
-  "cp": 6.047207342019689,
-  "rl": 1.5,
-  "stop": 0.3174999952316284,
-  "zone": [
-   0.44449999332427975,
-   0.5
-  ],
-  "bp": 0.6032,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241213009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241213009",
-  "grade": "n/a"
- },
- {
   "id": "TLSA-fil-0001213900-26-116277",
   "ts_kst": "2026-11-06 04:28",
   "ts_utc": "2026-11-05T19:28:37+00:00",
@@ -85848,6 +85809,45 @@
   "bp": 5.6268,
   "tgt": 7.0,
   "stp": 5.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "CARS-1797875920",
+  "ts_kst": "2026-12-22 02:58",
+  "ts_utc": "2026-12-21T17:58:40+00:00",
+  "date_et": "2026-12-21",
+  "session": "regular",
+  "ticker": "CARS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +32.3% · 거래량 평소의 14.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CARS 장중 급등 포착",
+  "body": "$16.975 (+32.3%) · 정규장 · 레벨 1 · 점수 23\n공매도 물량 대부분 손해 중, $17.50 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 9배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +32.3% · 거래량 평소의 14.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $16.500–$16.975 · 손절 $16.250 · 1차목표 $17.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 16.975,
+  "level": 1,
+  "score": 23.2,
+  "prob": 53.44827586206896,
+  "cp": 61.98239918454515,
+  "rl": 17.5,
+  "stop": 16.25,
+  "zone": [
+   16.5,
+   16.975000381469727
+  ],
+  "bp": null,
+  "tgt": 17.5,
+  "stp": 16.25,
   "penalties": [],
   "sent": true,
   "result": {
