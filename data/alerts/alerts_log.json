@@ -1,47 +1,5 @@
 [
  {
-  "id": "SDA-1793975570",
-  "ts_kst": "2026-11-06 23:32",
-  "ts_utc": "2026-11-06T14:32:50+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "SDA",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "5분 +10.6% 급변 · 전일 대비 +14.9% — 추격 매수 주의"
-  ],
-  "title": "⚡ SDA 장중 급등 포착",
-  "body": "$0.177 (+14.9%) · 정규장 · 레벨 1 · 점수 19\n$0.250 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 5분 +10.6% 급변 · 전일 대비 +14.9% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 19%\n추천 매수가 $0.169 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -4.8%) · 체결 가능성 약 81% · 손익분기 $0.171\n숏 지지구간 $0.100–$0.150 · 손절 $0.089 · 1차목표 $0.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.177,
-  "level": 1,
-  "score": 19.0,
-  "prob": 18.993839835728956,
-  "cp": 13.404602885519802,
-  "rl": 0.25000000000000006,
-  "stop": 0.0885000005364418,
-  "zone": [
-   0.1,
-   0.15000000000000002
-  ],
-  "bp": 0.1686,
-  "tgt": 0.25000000000000006,
-  "stp": 0.0885000005364418,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210416003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210416003",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.44117514009798997,
-  "graded_bars": 10
- },
- {
   "id": "NEXR-1793975865",
   "ts_kst": "2026-11-06 23:37",
   "ts_utc": "2026-11-06T14:37:45+00:00",
@@ -80391,7 +80349,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211110005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211110005",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.4074598447330967,
+  "graded_bars": 2
  },
  {
   "id": "DCX-1797617859",
@@ -85854,6 +85815,45 @@
    "역분할 관련 8-K (90일 내)",
    "역분할 2026-12-15"
   ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "UAMY-1797955304",
+  "ts_kst": "2026-12-23 01:01",
+  "ts_utc": "2026-12-22T16:01:44+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "UAMY",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +20.9% · 거래량 평소의 7.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ UAMY 장중 급등 포착",
+  "body": "$2.635 (+20.9%) · 정규장 · 레벨 1 · 점수 9\n$2.75 넘으면 공매도 되사기 압박 ↑\n• 전일 대비 +20.9% · 거래량 평소의 7.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $2.503 지정가(기준가 $2.635의 −5%) · 체결 가능성 약 54% · 손익분기 $2.533\n숏 지지구간 $2.250–$2.500 · 손절 $2.000 · 1차목표 $2.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.635,
+  "level": 1,
+  "score": 8.9,
+  "prob": 41.15942028985507,
+  "cp": 43.146237602870485,
+  "rl": 2.75,
+  "stop": 2.0,
+  "zone": [
+   2.25,
+   2.5
+  ],
+  "bp": 2.5032,
+  "tgt": 2.75,
+  "stp": 2.0,
+  "penalties": [],
   "sent": true,
   "result": {
    "ntfy": 200

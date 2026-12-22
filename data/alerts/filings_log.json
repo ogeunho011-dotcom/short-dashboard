@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "PUSA",
-  "form": "8-K",
-  "acc": "0001493152-26-057403",
-  "items": "5.02,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:05:32+00:00",
-  "accepted_kst": "12/19 06:05",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. Ret",
-  "url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226057403/0001493152-26-057403-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
-  "ticker": "INDP",
-  "form": "8-K/A",
-  "acc": "0001493152-26-057404",
-  "items": "1.01,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:05:33+00:00",
-  "accepted_kst": "12/19 06:05",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "Item 1.01 of the Original Form 8-K regarding the Company’s entry into an Undertaking and Assumption Agreement on December 15, 2026, in connection with the Share",
-  "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226057404/0001493152-26-057404-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "TREE",
   "form": "8-K",
   "acc": "0001683168-26-009663",
@@ -8749,5 +8713,39 @@
   "headline": "The board of directors (the “ Board ”) of Creative Global Technology Holdings Limited (“ CGTL ”, the “ Company ”, or “ we ”) (NASDAQ: CGTL), approved, by way of",
   "url": "https://www.sec.gov/Archives/edgar/data/1967822/000121390026131727/0001213900-26-131727-index.htm",
   "seen_kst": "2026-12-23 00:59"
+ },
+ {
+  "ticker": "INBK",
+  "form": "8-K",
+  "acc": "0001562463-26-000116",
+  "items": "5.02,7.01,9.01",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T15:59:29+00:00",
+  "accepted_kst": "12/23 00:59",
+  "polarity": "neutral",
+  "label": "임원 변경 · IR 자료",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On",
+  "url": "https://www.sec.gov/Archives/edgar/data/1562463/000156246326000116/0001562463-26-000116-index.htm",
+  "seen_kst": "2026-12-23 01:01"
+ },
+ {
+  "ticker": "CGTL",
+  "form": "6-K",
+  "acc": "0001213900-26-131732",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T16:00:41+00:00",
+  "accepted_kst": "12/23 01:00",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "NOTICE OF THE 2027 EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS, DATED DECEMBER 22, 2026, TO BE MAILED TO THE SHAREHOLDERS OF THE COMPANY IN CONNECTION WITH TH",
+  "url": "https://www.sec.gov/Archives/edgar/data/1967822/000121390026131732/0001213900-26-131732-index.htm",
+  "seen_kst": "2026-12-23 01:01"
  }
 ]
