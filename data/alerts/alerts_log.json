@@ -1,47 +1,5 @@
 [
  {
-  "id": "ANTA-1793976455",
-  "ts_kst": "2026-11-06 23:47",
-  "ts_utc": "2026-11-06T14:47:35+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "ANTA",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +23.1% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ANTA 장중 급등 포착",
-  "body": "$2.025 (+23.1%) · 정규장 · 레벨 2 · 점수 29\n$2.75 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,925만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.1% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $1.929 지정가(20일선, 기준가 대비 -4.7%) · 체결 가능성 약 67% · 손익분기 $1.952\n숏 지지구간 $2.000–$2.025 · 손절 $1.750 · 1차목표 $2.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.025,
-  "level": 2,
-  "score": 29.3,
-  "prob": 28.643216080402006,
-  "cp": 8.809369229168901,
-  "rl": 2.75,
-  "stop": 1.75,
-  "zone": [
-   2.0,
-   2.0250000953674316
-  ],
-  "bp": 1.9289,
-  "tgt": 2.75,
-  "stp": 1.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250513001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250513001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.2652592592592592,
-  "graded_bars": 1
- },
- {
   "id": "GOGO-1793976614",
   "ts_kst": "2026-11-06 23:50",
   "ts_utc": "2026-11-06T14:50:14+00:00",
@@ -85844,5 +85802,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230731001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230731001",
   "grade": "n/a"
+ },
+ {
+  "id": "CUPR-1797956664",
+  "ts_kst": "2026-12-23 01:24",
+  "ts_utc": "2026-12-22T16:24:24+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "CUPR",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.1% · 거래량 평소의 8.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CUPR 장중 급등 포착",
+  "body": "$1.640 (+17.1%) · 정규장 · 레벨 2 · 점수 28\n$1.90 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 736만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +17.1% · 거래량 평소의 8.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.518 지정가(20일선, 기준가 대비 -7.4%) · 체결 가능성 약 50% · 손익분기 $1.536\n숏 지지구간 $1.600–$1.640 · 손절 $1.500 · 1차목표 $1.900\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.64,
+  "level": 2,
+  "score": 28.2,
+  "prob": 45.01661129568107,
+  "cp": 42.20060634795628,
+  "rl": 1.9000000000000008,
+  "stop": 1.5000000000000004,
+  "zone": [
+   1.6000000000000005,
+   1.6399999856948853
+  ],
+  "bp": 1.518,
+  "tgt": 1.9000000000000008,
+  "stp": 1.5000000000000004,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250410003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250410003",
+  "grade": "open"
  }
 ]
