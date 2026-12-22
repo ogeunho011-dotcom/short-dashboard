@@ -1,49 +1,5 @@
 [
  {
-  "id": "LYNX-1793982850",
-  "ts_kst": "2026-11-07 01:34",
-  "ts_utc": "2026-11-06T16:34:10+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "LYNX",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.8% · 거래량 평소의 5.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ LYNX 장중 급등 포착",
-  "body": "$13.250 (+16.8%) · 정규장 · 레벨 1 · 점수 18\n$14.00 넘으면 공매도 되사기 압박 ↑ · 한 달 고점 돌파\n• 전일 대비 +16.8% · 거래량 평소의 5.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $12.587 지정가(기준가 $13.250의 −5%) · 체결 가능성 약 52% · 손익분기 $12.739\n숏 지지구간 $11.500–$12.113 · 손절 $11.000 · 1차목표 $14.000\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 13.25,
-  "level": 1,
-  "score": 18.5,
-  "prob": 52.91666666666666,
-  "cp": 38.045994831709756,
-  "rl": 14.0,
-  "stop": 11.0,
-  "zone": [
-   11.5,
-   12.1125
-  ],
-  "bp": 12.5875,
-  "tgt": 14.0,
-  "stp": 11.0,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNYS2608019001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNYS2608019001",
-  "grade": "hit",
-  "grade_day": 6,
-  "grade_ret": 0.04984903932967278,
-  "graded_bars": 6
- },
- {
   "id": "ANVS-1793983163",
   "ts_kst": "2026-11-07 01:39",
   "ts_utc": "2026-11-06T16:39:23+00:00",
@@ -85806,5 +85762,47 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230731001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230731001",
   "grade": "n/a"
+ },
+ {
+  "id": "IGC-1797963736",
+  "ts_kst": "2026-12-23 03:22",
+  "ts_utc": "2026-12-22T18:22:16+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "IGC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.0% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ IGC 장중 급등 포착",
+  "body": "$2.200 (+17.0%) · 정규장 · 레벨 2 · 점수 25\n공매도 물량 대부분 손해 중, $2.25 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 전일 대비 +17.0% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.124 지정가(60일선, 기준가 대비 -3.4%) · 체결 가능성 약 78% · 손익분기 $2.150\n숏 지지구간 $1.500–$1.750 · 손절 $1.375 · 1차목표 $2.250\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-12-15\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.2,
+  "level": 2,
+  "score": 25.1,
+  "prob": 52.91666666666666,
+  "cp": 54.219673685543114,
+  "rl": 2.25,
+  "stop": 1.375,
+  "zone": [
+   1.5,
+   1.75
+  ],
+  "bp": 2.1245,
+  "tgt": 2.25,
+  "stp": 1.375,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-12-15"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
  }
 ]
