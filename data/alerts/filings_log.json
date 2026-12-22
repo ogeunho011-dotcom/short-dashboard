@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "FENC",
-  "form": "144",
-  "acc": "0001950047-26-012482",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:11:37+00:00",
-  "accepted_kst": "12/19 06:11",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1211583/000195004726012482/0001950047-26-012482-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "TWAV",
   "form": "8-K",
   "acc": "0001437749-26-040294",
@@ -8743,5 +8726,24 @@
   "headline": "Item 8.01 – Other Events On December 16, 2026, Perma-Fix Environmental Services, Inc. (the “Company”) was issued its first task order (the “Task Order”) under t",
   "url": "https://www.sec.gov/Archives/edgar/data/891532/000149315226057823/0001493152-26-057823-index.htm",
   "seen_kst": "2026-12-23 02:32"
+ },
+ {
+  "ticker": "KTTA",
+  "form": "4",
+  "acc": "0001104659-26-140009",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T17:46:38+00:00",
+  "accepted_kst": "12/23 02:46",
+  "polarity": "pos",
+  "label": "내부자 장내 매수 $670,496",
+  "cats": [
+   "내부자 장내 매수"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "Coastlands Capital LP",
+  "url": "https://www.sec.gov/Archives/edgar/data/1841330/000110465926140009/0001104659-26-140009-index.htm",
+  "seen_kst": "2026-12-23 02:50"
  }
 ]
