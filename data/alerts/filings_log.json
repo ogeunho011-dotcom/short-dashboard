@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ASTI",
-  "form": "8-K",
-  "acc": "0001079973-26-001639",
-  "items": "1.01,2.03,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:30:41+00:00",
-  "accepted_kst": "12/19 06:30",
-  "polarity": "neutral",
-  "label": "중요 계약 · 2.03",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 1.01 Entry into a Material Definitive Agreement. Background As previously disclosed, the Company leases approximately 75,000 square feet for its headquarte",
-  "url": "https://www.sec.gov/Archives/edgar/data/1350102/000107997326001639/0001079973-26-001639-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "GLSI",
   "form": "8-K",
   "acc": "0001493152-26-057431",
@@ -8721,5 +8704,22 @@
   "headline": "COMMISSIONG GERALD",
   "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226057855/0001493152-26-057855-index.htm",
   "seen_kst": "2026-12-23 05:02"
+ },
+ {
+  "ticker": "USCB",
+  "form": "4",
+  "acc": "0001437749-26-040567",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T20:05:10+00:00",
+  "accepted_kst": "12/23 05:05",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1901637/000143774926040567/0001437749-26-040567-index.htm",
+  "seen_kst": "2026-12-23 05:08"
  }
 ]
