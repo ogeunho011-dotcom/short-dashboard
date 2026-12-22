@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "WHR",
-  "form": "8-K",
-  "acc": "0000106640-26-000080",
-  "items": "5.02",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:15:32+00:00",
-  "accepted_kst": "12/19 06:15",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers On",
-  "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000080/0000106640-26-000080-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "FFR",
   "form": "8-K",
   "acc": "0001493152-26-057420",
@@ -8736,5 +8719,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1649739/000143993026000009/0001439930-26-000009-index.htm",
   "seen_kst": "2026-12-23 03:14"
+ },
+ {
+  "ticker": "HURC",
+  "form": "8-K",
+  "acc": "0001104659-26-140016",
+  "items": "1.01,2.03,9.01",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T18:23:35+00:00",
+  "accepted_kst": "12/23 03:23",
+  "polarity": "neutral",
+  "label": "중요 계약 · 2.03",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 1.01 Entry into a Material Definitive Agreement. ​ ​ Effective as of December 18, 2026, Hurco Companies, Inc. (the “Company”), Bank of America, N.A. (the “",
+  "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926140016/0001104659-26-140016-index.htm",
+  "seen_kst": "2026-12-23 03:25"
  }
 ]
