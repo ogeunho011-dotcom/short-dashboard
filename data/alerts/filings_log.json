@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "TOPS",
-  "form": "6-K",
-  "acc": "0001171843-26-008171",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:30:03+00:00",
-  "accepted_kst": "12/19 06:30",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "On December 17, 2026, Top Ships Inc. (the “Company”) held its Annual Meeting of Shareholders (the “Annual Meeting”). At the Annual Meeting, the shareholders of",
-  "url": "https://www.sec.gov/Archives/edgar/data/1296484/000117184326008171/0001171843-26-008171-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
-  "ticker": "HEPS",
-  "form": "6-K",
-  "acc": "0001104659-26-139155",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:30:04+00:00",
-  "accepted_kst": "12/19 06:30",
-  "polarity": "neg",
-  "label": "상장 유지 기준 미달·상폐 위험",
-  "cats": [],
-  "negs": [
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the",
-  "url": "https://www.sec.gov/Archives/edgar/data/1850235/000110465926139155/0001104659-26-139155-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "JDZG",
   "form": "6-K",
   "acc": "0001104659-26-139157",
@@ -8729,5 +8693,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/763563/000205002826000010/0002050028-26-000010-index.htm",
   "seen_kst": "2026-12-23 04:20"
+ },
+ {
+  "ticker": "BCAL",
+  "form": "4",
+  "acc": "0001807459-26-000024",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T19:25:59+00:00",
+  "accepted_kst": "12/23 04:25",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1795815/000180745926000024/0001807459-26-000024-index.htm",
+  "seen_kst": "2026-12-23 04:30"
+ },
+ {
+  "ticker": "CHMG",
+  "form": "4",
+  "acc": "0001954922-26-000006",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T19:29:21+00:00",
+  "accepted_kst": "12/23 04:29",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/763563/000195492226000006/0001954922-26-000006-index.htm",
+  "seen_kst": "2026-12-23 04:30"
  }
 ]
