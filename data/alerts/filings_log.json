@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "INDO",
-  "form": "6-K",
-  "acc": "0001493152-26-057419",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:15:28+00:00",
-  "accepted_kst": "12/19 06:15",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Indonesia Energy Provides Update on Drilling of WK-5 Well at Kruh Block Significantly Deeper Well To Test Additional Oil and Potential Natural Gas-Bearing Forma",
-  "url": "https://www.sec.gov/Archives/edgar/data/1757840/000149315226057419/0001493152-26-057419-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "WHR",
   "form": "8-K",
   "acc": "0000106640-26-000080",
@@ -8736,5 +8719,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1649739/000143985326000004/0001439853-26-000004-index.htm",
   "seen_kst": "2026-12-23 03:12"
+ },
+ {
+  "ticker": "BAFN",
+  "form": "4",
+  "acc": "0001439930-26-000009",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T18:11:56+00:00",
+  "accepted_kst": "12/23 03:11",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1649739/000143993026000009/0001439930-26-000009-index.htm",
+  "seen_kst": "2026-12-23 03:14"
  }
 ]
