@@ -1,42 +1,5 @@
 [
  {
-  "ticker": "HCKT",
-  "form": "8-K",
-  "acc": "0001193125-26-503280",
-  "items": "5.02",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:16:17+00:00",
-  "accepted_kst": "12/19 06:16",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. As",
-  "url": "https://www.sec.gov/Archives/edgar/data/1057379/000119312526503280/0001193125-26-503280-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
-  "ticker": "GRSD",
-  "form": "6-K",
-  "acc": "0001839799-26-000160",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:16:45+00:00",
-  "accepted_kst": "12/19 06:16",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할",
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Nasdaq Notification Regarding Minimum Bid Price Deficiency On December 17, 2026, Grandstand Limited (the “Company”) received a letter (the “Nasdaq Letter”) from",
-  "url": "https://www.sec.gov/Archives/edgar/data/1839799/000183979926000160/0001839799-26-000160-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "LBRX",
   "form": "8-K",
   "acc": "0001193125-26-503281",
@@ -8733,5 +8696,41 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/763563/000178568226000008/0001785682-26-000008-index.htm",
   "seen_kst": "2026-12-23 03:30"
+ },
+ {
+  "ticker": "OPTU",
+  "form": "4",
+  "acc": "0001213900-26-131509",
+  "items": "",
+  "filed": "2026-12-21",
+  "accepted": "2026-12-21T23:57:29+00:00",
+  "accepted_kst": "12/22 08:57",
+  "polarity": "pos",
+  "label": "내부자 장내 매수 $2,500,000",
+  "cats": [
+   "내부자 장내 매수"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "SUBIN NEIL S",
+  "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026131509/0001213900-26-131509-index.htm",
+  "seen_kst": "2026-12-23 03:37"
+ },
+ {
+  "ticker": "OPTU",
+  "form": "SCHEDULE 13G/A",
+  "acc": "0001213900-26-131511",
+  "items": "",
+  "filed": "2026-12-21",
+  "accepted": "2026-12-21T23:58:36+00:00",
+  "accepted_kst": "12/22 08:58",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026131511/0001213900-26-131511-index.htm",
+  "seen_kst": "2026-12-23 03:37"
  }
 ]
