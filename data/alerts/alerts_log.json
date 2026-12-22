@@ -1,87 +1,5 @@
 [
  {
-  "id": "DBGI-1793975570",
-  "ts_kst": "2026-11-06 23:32",
-  "ts_utc": "2026-11-06T14:32:50+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "DBGI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +47.5% · 거래량 평소의 1562.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DBGI 장중 급등 포착",
-  "body": "$0.693 (+47.5%) · 정규장 · 레벨 4 · 점수 56\n시장에 도는 주식 93만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 50배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +47.5% · 거래량 평소의 1562.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.621 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -10.5%) · 체결 가능성 약 75% · 손익분기 $0.628\n숏 지지구간 $0.485–$0.693 · 손절 $0.347 · 1차목표 $2.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.6933,
-  "level": 4,
-  "score": 56.3,
-  "prob": 38.456237077877326,
-  "cp": 2.0,
-  "rl": 2.0,
-  "stop": 0.34665000438690186,
-  "zone": [
-   0.4853100061416626,
-   0.6933000087738037
-  ],
-  "bp": 0.6207,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210514014%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210514014",
-  "grade": "n/a"
- },
- {
-  "id": "SHFS-1793975570",
-  "ts_kst": "2026-11-06 23:32",
-  "ts_utc": "2026-11-06T14:32:50+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "SHFS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +27.8% · 거래량 평소의 18.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SHFS 장중 급등 포착",
-  "body": "$0.034 (+27.8%) · 정규장 · 레벨 4 · 점수 58\n시장에 도는 주식 1,233만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 6배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +27.8% · 거래량 평소의 18.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.038 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 +10.6%) · 체결 가능성 약 85% · 손익분기 $0.039\n숏 지지구간 $0.024–$0.034 · 손절 $0.017 · 1차목표 $0.052\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-09-30\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.0345,
-  "level": 4,
-  "score": 57.5,
-  "prob": 21.428571428571427,
-  "cp": 2.0,
-  "rl": 0.5,
-  "stop": 0.017249999567866325,
-  "zone": [
-   0.024149999395012854,
-   0.03449999913573265
-  ],
-  "bp": 0.0381,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-09-30",
-   "희석 위험 65/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220929002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220929002",
-  "grade": "n/a"
- },
- {
   "id": "SNT-1793975570",
   "ts_kst": "2026-11-06 23:32",
   "ts_utc": "2026-11-06T14:32:50+00:00",
@@ -85862,5 +85780,87 @@
    "accepted_kst": "12/22 23:15",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "AIMD-1797954885",
+  "ts_kst": "2026-12-23 00:54",
+  "ts_utc": "2026-12-22T15:54:45+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "AIMD",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.7% · 거래량 평소의 861.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ AIMD 장중 급등 포착",
+  "body": "$0.725 (+23.7%) · 정규장 · 레벨 3 · 점수 53\n$0.800 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 757만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +23.7% · 거래량 평소의 861.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.716 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -1.2%) · 체결 가능성 약 85% · 손익분기 $0.725\n숏 지지구간 $0.400–$0.514 · 손절 $0.362 · 1차목표 $0.800\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.7249,
+  "level": 3,
+  "score": 53.4,
+  "prob": 38.456237077877326,
+  "cp": 22.90198108865233,
+  "rl": 0.7999999999999999,
+  "stop": 0.3624500036239624,
+  "zone": [
+   0.4,
+   0.5137150025367737
+  ],
+  "bp": 0.7162,
+  "tgt": 0.7999999999999999,
+  "stp": 0.3624500036239624,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220809005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220809005",
+  "grade": "open"
+ },
+ {
+  "id": "FEAM-1797954885",
+  "ts_kst": "2026-12-23 00:54",
+  "ts_utc": "2026-12-22T15:54:45+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "FEAM",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +16.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ FEAM 장중 급등 포착",
+  "body": "$4.290 (+16.3%) · 정규장 · 레벨 1 · 점수 13\n공매도 물량 대부분 손해 중, $4.30 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +16.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $4.075 지정가(기준가 $4.290의 −5%) · 체결 가능성 약 59% · 손익분기 $4.125\n숏 지지구간 $3.750–$4.000 · 손절 $3.500 · 1차목표 $4.300\n⚠ 최근 악재 공시: 8-K 파산·청산 (12/22)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.29,
+  "level": 1,
+  "score": 13.4,
+  "prob": 47.808764940239065,
+  "cp": 66.81822810016573,
+  "rl": 4.300000190734863,
+  "stop": 3.5,
+  "zone": [
+   3.75,
+   4.0
+  ],
+  "bp": 4.0755,
+  "tgt": 4.945000219345093,
+  "stp": 3.5,
+  "penalties": [
+   "최근 악재 공시: 8-K 파산·청산 (12/22)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220315003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220315003",
+  "grade": "open"
  }
 ]
