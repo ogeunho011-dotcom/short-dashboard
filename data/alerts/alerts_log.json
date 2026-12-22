@@ -1,49 +1,5 @@
 [
  {
-  "id": "DVLT-1793976014",
-  "ts_kst": "2026-11-06 23:40",
-  "ts_utc": "2026-11-06T14:40:14+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "DVLT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.3% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DVLT 장중 급등 포착",
-  "body": "$0.069 (+15.3%) · 정규장 · 레벨 2 · 점수 40\n갭 상승 후 버티는 중 · 최근 회사 공시 있음 · $1 미만, 상장폐지 주의\n• 전일 대비 +15.3% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.067 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -2.5%) · 체결 가능성 약 85% · 손익분기 $0.068\n숏 지지구간 $0.040–$0.060 · 손절 $0.035 · 1차목표 $0.120\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.0692,
-  "level": 2,
-  "score": 39.7,
-  "prob": 31.25,
-  "cp": 8.608091235588613,
-  "rl": 0.12,
-  "stop": 0.03460000082850456,
-  "zone": [
-   0.04,
-   0.06
-  ],
-  "bp": 0.0675,
-  "tgt": 0.12,
-  "stp": 0.03460000082850456,
-  "penalties": [
-   "희석 위험 75/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230127008%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230127008",
-  "grade": "miss",
-  "grade_day": 6,
-  "grade_ret": -0.5059999880273907,
-  "graded_bars": 6
- },
- {
   "id": "CLNE-1793976168",
   "ts_kst": "2026-11-06 23:42",
   "ts_utc": "2026-11-06T14:42:48+00:00",
@@ -85852,5 +85808,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220214007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220214007",
   "grade": "n/a"
+ },
+ {
+  "id": "WYY-1797955754",
+  "ts_kst": "2026-12-23 01:09",
+  "ts_utc": "2026-12-22T16:09:14+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "WYY",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +25.7% · 거래량 평소의 180.0배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 WYY 장중 급등 포착 · 상위 확률 신호",
+  "body": "$11.000 (+25.7%) · 정규장 · 레벨 3 · 점수 41\n$13.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,002만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +25.7% · 거래량 평소의 180.0배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $10.450 지정가(기준가 $11.000의 −5%) · 체결 가능성 약 56% · 손익분기 $10.576\n숏 지지구간 $10.000–$10.500 · 손절 $9.500 · 1차목표 $13.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 11.0,
+  "level": 3,
+  "score": 41.2,
+  "prob": 53.44827586206896,
+  "cp": 32.63154176130822,
+  "rl": 13.0,
+  "stop": 9.5,
+  "zone": [
+   10.0,
+   10.5
+  ],
+  "bp": 10.45,
+  "tgt": 13.0,
+  "stp": 9.5,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
  }
 ]
