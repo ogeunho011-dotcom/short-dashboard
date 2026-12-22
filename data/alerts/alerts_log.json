@@ -1,47 +1,5 @@
 [
  {
-  "id": "MTVA-1793977062",
-  "ts_kst": "2026-11-06 23:57",
-  "ts_utc": "2026-11-06T14:57:42+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "MTVA",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.5% · 거래량 평소의 18.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ MTVA 장중 급등 포착",
-  "body": "$1.270 (+16.5%) · 정규장 · 레벨 2 · 점수 33\n$1.30 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 659만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +16.5% · 거래량 평소의 18.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $1.197 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -5.8%) · 체결 가능성 약 61% · 손익분기 $1.211\n숏 지지구간 $1.000–$1.100 · 손절 $0.900 · 1차목표 $1.300\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.27,
-  "level": 2,
-  "score": 32.7,
-  "prob": 28.643216080402006,
-  "cp": 30.086467433246806,
-  "rl": 1.3000000000000003,
-  "stop": 0.9,
-  "zone": [
-   1.0,
-   1.1
-  ],
-  "bp": 1.1966,
-  "tgt": 1.3000000000000003,
-  "stp": 0.9,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20191231025%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20191231025",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 0.056992105333823824,
-  "graded_bars": 5
- },
- {
   "id": "SKIN-1793977217",
   "ts_kst": "2026-11-07 00:00",
   "ts_utc": "2026-11-06T15:00:17+00:00",
@@ -85841,5 +85799,46 @@
    "accepted_kst": "12/23 01:39",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "KLXE-1797958349",
+  "ts_kst": "2026-12-23 01:52",
+  "ts_utc": "2026-12-22T16:52:29+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "KLXE",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +32.4% · 거래량 평소의 19.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ KLXE 장중 급등 포착",
+  "body": "$1.125 (+32.4%) · 정규장 · 레벨 2 · 점수 26\n$1.20 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 7배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +32.4% · 거래량 평소의 19.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.069 지정가(기준가 $1.125의 −5%) · 체결 가능성 약 60% · 손익분기 $1.082\n숏 지지구간 $1.100–$1.125 · 손절 $1.050 · 1차목표 $1.200\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.125,
+  "level": 2,
+  "score": 26.2,
+  "prob": 53.16473330708907,
+  "cp": 58.61397413525543,
+  "rl": 1.2000000000000004,
+  "stop": 1.0500000000000003,
+  "zone": [
+   1.1000000000000003,
+   1.125
+  ],
+  "bp": 1.0687,
+  "tgt": 1.2000000000000004,
+  "stp": 1.0500000000000003,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180917001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180917001",
+  "grade": "open"
  }
 ]
