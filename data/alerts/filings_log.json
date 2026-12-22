@@ -1,25 +1,5 @@
 [
  {
-  "ticker": "FFR",
-  "form": "8-K",
-  "acc": "0001493152-26-057420",
-  "items": "3.01,5.03,8.01,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:15:41+00:00",
-  "accepted_kst": "12/19 06:15",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할",
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 16, 2026, FF EAI Robotics Ecosystem I",
-  "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226057420/0001493152-26-057420-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "HCKT",
   "form": "8-K",
   "acc": "0001193125-26-503280",
@@ -8736,5 +8716,22 @@
   "headline": "Item 1.01 Entry into a Material Definitive Agreement. ​ ​ Effective as of December 18, 2026, Hurco Companies, Inc. (the “Company”), Bank of America, N.A. (the “",
   "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926140016/0001104659-26-140016-index.htm",
   "seen_kst": "2026-12-23 03:25"
+ },
+ {
+  "ticker": "CHMG",
+  "form": "4",
+  "acc": "0001785682-26-000008",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T18:26:15+00:00",
+  "accepted_kst": "12/23 03:26",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/763563/000178568226000008/0001785682-26-000008-index.htm",
+  "seen_kst": "2026-12-23 03:30"
  }
 ]
