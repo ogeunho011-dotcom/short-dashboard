@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "AWRE",
-  "form": "4",
-  "acc": "0001193125-26-503311",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:30:03+00:00",
-  "accepted_kst": "12/19 06:30",
-  "polarity": "neutral",
-  "label": "소액 내부자 매수 $2,790 (기준 $100,000 미만)",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Krause Brian J",
-  "url": "https://www.sec.gov/Archives/edgar/data/1015739/000119312526503311/0001193125-26-503311-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "TOPS",
   "form": "6-K",
   "acc": "0001171843-26-008171",
@@ -8729,5 +8712,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/763563/000183677026000011/0001836770-26-000011-index.htm",
   "seen_kst": "2026-12-23 04:14"
+ },
+ {
+  "ticker": "CHMG",
+  "form": "4",
+  "acc": "0002050028-26-000010",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T19:18:45+00:00",
+  "accepted_kst": "12/23 04:18",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/763563/000205002826000010/0002050028-26-000010-index.htm",
+  "seen_kst": "2026-12-23 04:20"
  }
 ]
