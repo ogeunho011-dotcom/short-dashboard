@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "STIM",
-  "form": "8-K",
-  "acc": "0001193125-26-503250",
-  "items": "5.02,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:09:10+00:00",
-  "accepted_kst": "12/19 06:09",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02 Departure of Director or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensation Arrangements of Certain Officers. On D",
-  "url": "https://www.sec.gov/Archives/edgar/data/1227636/000119312526503250/0001193125-26-503250-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "HLMN",
   "form": "8-K",
   "acc": "0001822492-26-000167",
@@ -8744,5 +8727,24 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1983324/000149315226057819/0001493152-26-057819-index.htm",
   "seen_kst": "2026-12-23 01:35"
+ },
+ {
+  "ticker": "CIGL",
+  "form": "6-K",
+  "acc": "0001213900-26-131744",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T16:39:32+00:00",
+  "accepted_kst": "12/23 01:39",
+  "polarity": "pos",
+  "label": "상장 유지 기준 회복",
+  "cats": [
+   "상장 유지 기준 회복"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "Concorde International Group Ltd. Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+  "url": "https://www.sec.gov/Archives/edgar/data/2001794/000121390026131744/0001213900-26-131744-index.htm",
+  "seen_kst": "2026-12-23 01:42"
  }
 ]

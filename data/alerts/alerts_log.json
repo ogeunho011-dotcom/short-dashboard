@@ -1,47 +1,5 @@
 [
  {
-  "id": "ETON-1793976614",
-  "ts_kst": "2026-11-06 23:50",
-  "ts_utc": "2026-11-06T14:50:14+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "ETON",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.8% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ETON 장중 급등 포착",
-  "body": "$54.620 (+15.8%) · 정규장 · 레벨 1 · 점수 23\n$62.00 넘으면 공매도 되사기 압박 ↑ · 최근 회사 공시 있음 · 갭 상승 후 밀리는 중\n• 전일 대비 +15.8% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $51.253 지정가(20일선, 기준가 대비 -6.2%) · 체결 가능성 약 27% · 손익분기 $51.872\n숏 지지구간 $52.000–$54.000 · 손절 $50.000 · 1차목표 $62.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 54.62,
-  "level": 1,
-  "score": 23.1,
-  "prob": 45.01661129568107,
-  "cp": 30.354304848826274,
-  "rl": 62.0,
-  "stop": 50.0,
-  "zone": [
-   52.0,
-   54.0
-  ],
-  "bp": 51.253,
-  "tgt": 62.0,
-  "stp": 50.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20181029001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20181029001",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.10737422189674117,
-  "graded_bars": 10
- },
- {
   "id": "MTVA-1793977062",
   "ts_kst": "2026-11-06 23:57",
   "ts_utc": "2026-11-06T14:57:42+00:00",
@@ -85840,5 +85798,48 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "CIGL-fil-0001213900-26-131744",
+  "ts_kst": "2026-12-23 01:42",
+  "ts_utc": "2026-12-22T16:42:04+00:00",
+  "date_et": "2026-12-22",
+  "session": "filing",
+  "ticker": "CIGL",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "6-K 상장 유지 기준 회복"
+  ],
+  "title": "📢 CIGL 호재 공시",
+  "body": "6-K · 상장 유지 기준 회복 (12/23 01:39 KST)\nConcorde International Group Ltd. Regains Compliance with Nasdaq Minimum Bid Price Requirement\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250422002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250422002",
+  "grade": "n/a",
+  "filing": {
+   "form": "6-K",
+   "acc": "0001213900-26-131744",
+   "items": "",
+   "label": "상장 유지 기준 회복",
+   "cats": [
+    "상장 유지 기준 회복"
+   ],
+   "strength": 4,
+   "headline": "Concorde International Group Ltd. Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+   "url": "https://www.sec.gov/Archives/edgar/data/2001794/000121390026131744/0001213900-26-131744-index.htm",
+   "accepted_kst": "12/23 01:39",
+   "polarity": "pos"
+  }
  }
 ]
