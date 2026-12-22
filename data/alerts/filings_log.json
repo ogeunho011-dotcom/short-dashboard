@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "OMDA",
-  "form": "8-K/A",
-  "acc": "0001628280-26-080419",
-  "items": "5.02,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:19:39+00:00",
-  "accepted_kst": "12/19 06:19",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02 of Form 8-K, this Current Report on Form 8-K/A (the \"Amendment\") is being filed to disclose modifications to the compensation of Mr. Shao and Mr. Duff",
-  "url": "https://www.sec.gov/Archives/edgar/data/1611115/000162828026080419/0001628280-26-080419-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "TGE",
   "form": "S-8",
   "acc": "0001213900-26-130928",
@@ -8731,5 +8714,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/763563/000172726226000015/0001727262-26-000015-index.htm",
   "seen_kst": "2026-12-23 03:57"
+ },
+ {
+  "ticker": "DFDV",
+  "form": "8-K",
+  "acc": "0001805526-26-000222",
+  "items": "5.07",
+  "filed": "2026-12-21",
+  "accepted": "2026-12-21T21:34:45+00:00",
+  "accepted_kst": "12/22 06:34",
+  "polarity": "neutral",
+  "label": "주총 결과",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 5.07. Submission of Matters to a Vote of Security Holders. On December 16, 2026, DeFi Development Corp. (the “Company”) held its 2026 Annual Meeting of Sto",
+  "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000222/0001805526-26-000222-index.htm",
+  "seen_kst": "2026-12-23 03:59"
  }
 ]
