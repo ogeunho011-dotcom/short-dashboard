@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "SES",
-  "form": "8-K",
-  "acc": "0001819142-26-000081",
-  "items": "8.01,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:15:25+00:00",
-  "accepted_kst": "12/19 06:15",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할"
-  ],
-  "strength": 0,
-  "headline": "Item 8.01 Other Events. On December 18, 2026, SES AI Corporation (the “Company”) announced that it will implement a 1-for-20 reverse stock split of its Class A",
-  "url": "https://www.sec.gov/Archives/edgar/data/1819142/000181914226000081/0001819142-26-000081-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
-  "ticker": "JOB",
-  "form": "8-K",
-  "acc": "0001477932-26-007632",
-  "items": "5.02,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:15:27+00:00",
-  "accepted_kst": "12/19 06:15",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. Eff",
-  "url": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007632/0001477932-26-007632-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "INDO",
   "form": "6-K",
   "acc": "0001493152-26-057419",
@@ -8738,5 +8702,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1840706/000184070626000392/0001840706-26-000392-index.htm",
   "seen_kst": "2026-12-23 03:09"
+ },
+ {
+  "ticker": "JOB",
+  "form": "SCHEDULE 13G",
+  "acc": "0001420506-26-002973",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T18:05:03+00:00",
+  "accepted_kst": "12/23 03:05",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/40570/000142050626002973/0001420506-26-002973-index.htm",
+  "seen_kst": "2026-12-23 03:12"
+ },
+ {
+  "ticker": "BAFN",
+  "form": "4",
+  "acc": "0001439853-26-000004",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T18:11:25+00:00",
+  "accepted_kst": "12/23 03:11",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1649739/000143985326000004/0001439853-26-000004-index.htm",
+  "seen_kst": "2026-12-23 03:12"
  }
 ]
