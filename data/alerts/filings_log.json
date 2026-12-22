@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "VTGN",
-  "form": "8-K",
-  "acc": "0001628280-26-080400",
-  "items": "2.05,8.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:11:29+00:00",
-  "accepted_kst": "12/19 06:11",
-  "polarity": "neutral",
-  "label": "2.05 · 기타 중요 사항",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 2.05 Costs Associated with Exit or Disposal Activities On December 17, 2026, Vistagen Therapeutics, Inc. (the “ Company ”) implemented a Board-approved red",
-  "url": "https://www.sec.gov/Archives/edgar/data/1411685/000162828026080400/0001628280-26-080400-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "FENC",
   "form": "144",
   "acc": "0001950047-26-012482",
@@ -8743,5 +8726,22 @@
   "headline": "POLL RESULTS OF CLASS A MEETING AND THE EXTRAORDINARY GENERAL MEETING HELD ON DECEMBER 21, 2026 References are made to the Notice of Class A Meeting and Proxy S",
   "url": "https://www.sec.gov/Archives/edgar/data/1863218/000121390026131751/0001213900-26-131751-index.htm",
   "seen_kst": "2026-12-23 01:54"
+ },
+ {
+  "ticker": "PESI",
+  "form": "8-K",
+  "acc": "0001493152-26-057823",
+  "items": "8.01,9.01",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T17:30:28+00:00",
+  "accepted_kst": "12/23 02:30",
+  "polarity": "neutral",
+  "label": "기타 중요 사항",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 8.01 – Other Events On December 16, 2026, Perma-Fix Environmental Services, Inc. (the “Company”) was issued its first task order (the “Task Order”) under t",
+  "url": "https://www.sec.gov/Archives/edgar/data/891532/000149315226057823/0001493152-26-057823-index.htm",
+  "seen_kst": "2026-12-23 02:32"
  }
 ]

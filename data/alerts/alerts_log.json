@@ -1,47 +1,5 @@
 [
  {
-  "id": "SLVM-1793977217",
-  "ts_kst": "2026-11-07 00:00",
-  "ts_utc": "2026-11-06T15:00:17+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "SLVM",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.5% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SLVM 장중 급등 포착",
-  "body": "$39.190 (+18.5%) · 정규장 · 레벨 1 · 점수 23\n공매도 물량 대부분 손해 중, $41.00 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +18.5% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $37.230 지정가(기준가 $39.190의 −5%) · 체결 가능성 약 27% · 손익분기 $37.680\n숏 지지구간 $34.000–$35.816 · 손절 $33.500 · 1차목표 $41.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 39.19,
-  "level": 1,
-  "score": 22.6,
-  "prob": 53.44827586206896,
-  "cp": 67.63891675288392,
-  "rl": 41.0,
-  "stop": 33.5,
-  "zone": [
-   34.0,
-   35.81649951934814
-  ],
-  "bp": 37.2305,
-  "tgt": 41.0,
-  "stp": 33.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211001022%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211001022",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.08931208887316788,
-  "graded_bars": 10
- },
- {
   "id": "CYRX-1793977368",
   "ts_kst": "2026-11-07 00:02",
   "ts_utc": "2026-11-06T15:02:48+00:00",
@@ -85841,6 +85799,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241002009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241002009",
+  "grade": "n/a"
+ },
+ {
+  "id": "HUBC-1797960733",
+  "ts_kst": "2026-12-23 02:32",
+  "ts_utc": "2026-12-22T17:32:13+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "HUBC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.6% · 거래량 평소의 28.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ HUBC 장중 급등 포착",
+  "body": "$0.126 (+15.6%) · 정규장 · 레벨 3 · 점수 47\n오늘 거래량 평소의 27배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +15.6% · 거래량 평소의 28.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.119 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -5.7%) · 체결 가능성 약 85% · 손익분기 $0.120\n숏 지지구간 $0.088–$0.126 · 손절 $0.063 · 1차목표 $0.189\n⚠ 역분할 2026-11-13\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.126,
+  "level": 3,
+  "score": 47.0,
+  "prob": 20.50473186119874,
+  "cp": 2.0,
+  "rl": 25.0,
+  "stop": 0.06300000101327896,
+  "zone": [
+   0.08820000141859054,
+   0.12600000202655792
+  ],
+  "bp": 0.1188,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 2026-11-13"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230301002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230301002",
   "grade": "n/a"
  }
 ]
