@@ -1,93 +1,5 @@
 [
  {
-  "id": "CLNE-1793976168",
-  "ts_kst": "2026-11-06 23:42",
-  "ts_utc": "2026-11-06T14:42:48+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "CLNE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +24.5% · 거래량 평소의 4.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CLNE 장중 급등 포착",
-  "body": "$1.880 (+24.5%) · 정규장 · 레벨 2 · 점수 26\n공매도 물량 대부분 손해 중, $1.95 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +24.5% · 거래량 평소의 4.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.786 지정가(기준가 $1.880의 −5%) · 체결 가능성 약 37% · 손익분기 $1.808\n숏 지지구간 $1.800–$1.850 · 손절 $1.750 · 1차목표 $1.950\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.88,
-  "level": 2,
-  "score": 25.5,
-  "prob": 52.91666666666666,
-  "cp": 59.94497032788277,
-  "rl": 1.9500000000000006,
-  "stop": 1.7500000000000004,
-  "zone": [
-   1.8000000000000005,
-   1.8500000000000005
-  ],
-  "bp": 1.786,
-  "tgt": 1.9500000000000006,
-  "stp": 1.7500000000000004,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20070525001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20070525001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.012617021276595924,
-  "graded_bars": 2
- },
- {
-  "id": "VSA-1793976310",
-  "ts_kst": "2026-11-06 23:45",
-  "ts_utc": "2026-11-06T14:45:10+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "VSA",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +27.9% · 거래량 평소의 7316.9배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 VSA 장중 급등 포착 · 상위 확률 신호",
-  "body": "$1.970 (+27.9%) · 정규장 · 레벨 3 · 점수 55\n$2.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 62만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +27.9% · 거래량 평소의 7316.9배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.872 지정가(기준가 $1.970의 −5%) · 체결 가능성 약 50% · 손익분기 $1.894\n숏 지지구간 $1.500–$1.970 · 손절 $1.000 · 1차목표 $2.500\n⚠ 최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (11/06)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.97,
-  "level": 3,
-  "score": 54.9,
-  "prob": 52.91666666666666,
-  "cp": 43.41305327107689,
-  "rl": 2.5,
-  "stop": 1.0,
-  "zone": [
-   1.5,
-   1.9700000286102295
-  ],
-  "bp": 1.8715,
-  "tgt": 2.5,
-  "stp": 1.0,
-  "penalties": [
-   "최근 악재 공시: 6-K 증자·희석(공모·사모·워런트) (11/06)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140403004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140403004",
-  "grade": "hit",
-  "grade_day": 4,
-  "grade_ret": 0.13359390378845526,
-  "graded_bars": 4
- },
- {
   "id": "ANTA-1793976455",
   "ts_kst": "2026-11-06 23:47",
   "ts_utc": "2026-11-06T14:47:35+00:00",
@@ -85849,5 +85761,88 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "CIGL-1797955911",
+  "ts_kst": "2026-12-23 01:11",
+  "ts_utc": "2026-12-22T16:11:51+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "CIGL",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 6k (당일 평균 9.9배)"
+  ],
+  "title": "🚀 CIGL 거래량 급증",
+  "body": "$4.190 (+21.1%) · 정규장 · 레벨 3 · 점수 43\n$4.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 233만 주뿐이라 쉽게 크게 움직임\n• 5분 거래량 6k (당일 평균 9.9배)\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $4.063 지정가(60일선, 기준가 대비 -3.0%) · 체결 가능성 약 85% · 손익분기 $4.112\n숏 지지구간 $3.000–$3.500 · 손절 $2.750 · 1차목표 $4.500\n⚠ 역분할 2026-12-07\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.19,
+  "level": 3,
+  "score": 42.7,
+  "prob": 38.456237077877326,
+  "cp": 46.52173071037224,
+  "rl": 4.5,
+  "stop": 2.75,
+  "zone": [
+   3.0,
+   3.5
+  ],
+  "bp": 4.063,
+  "tgt": 4.5,
+  "stp": 2.75,
+  "penalties": [
+   "역분할 2026-12-07"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250422002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250422002",
+  "grade": "open"
+ },
+ {
+  "id": "CTNT-1797955911",
+  "ts_kst": "2026-12-23 01:11",
+  "ts_utc": "2026-12-22T16:11:51+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "CTNT",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +18.8% · 거래량 평소의 9.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CTNT 장중 급등 포착",
+  "body": "$1.545 (+18.8%) · 정규장 · 레벨 2 · 점수 30\n시장에 도는 주식 133만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 전일 대비 +18.8% · 거래량 평소의 9.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $1.468 지정가(기준가 $1.545의 −5%) · 체결 가능성 약 45% · 손익분기 $1.485\n숏 지지구간 $1.081–$1.545 · 손절 $0.772 · 1차목표 $1.650\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-09-28\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.545,
+  "level": 2,
+  "score": 30.4,
+  "prob": 31.25,
+  "cp": 2.0,
+  "rl": 25.0,
+  "stop": 0.7724999785423279,
+  "zone": [
+   1.081499969959259,
+   1.5449999570846558
+  ],
+  "bp": 1.4677,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-09-28"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230731001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230731001",
+  "grade": "n/a"
  }
 ]

@@ -1,59 +1,5 @@
 [
  {
-  "ticker": "TREE",
-  "form": "8-K",
-  "acc": "0001683168-26-009663",
-  "items": "5.02",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:05:40+00:00",
-  "accepted_kst": "12/19 06:05",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On",
-  "url": "https://www.sec.gov/Archives/edgar/data/1434621/000168316826009663/0001683168-26-009663-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
-  "ticker": "NXL",
-  "form": "8-K",
-  "acc": "0001829126-26-013607",
-  "items": "5.07",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:05:42+00:00",
-  "accepted_kst": "12/19 06:05",
-  "polarity": "neutral",
-  "label": "주총 결과",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.07 Submission of Matters to a Vote of Security Holders. On December 18, 2026, Nexalin Technology, Inc. (the “Company”) reconvened its 2026 special meetin",
-  "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013607/0001829126-26-013607-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
-  "ticker": "SLN",
-  "form": "8-K",
-  "acc": "0001193125-26-503222",
-  "items": "1.02",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:05:52+00:00",
-  "accepted_kst": "12/19 06:05",
-  "polarity": "neg",
-  "label": "계약·합병 해지",
-  "cats": [],
-  "negs": [
-   "계약·합병 해지",
-   "중요 계약 해지(항목 1.02)"
-  ],
-  "strength": 0,
-  "headline": "Item 1.02 Termination of a Material Definitive Agreement On December 14, 2026, Silence Therapeutics plc (the “Company”) received a written notice of termination",
-  "url": "https://www.sec.gov/Archives/edgar/data/1479615/000119312526503222/0001193125-26-503222-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "BIOT",
   "form": "6-K",
   "acc": "0001104659-26-139117",
@@ -8747,5 +8693,58 @@
   "headline": "NOTICE OF THE 2027 EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS, DATED DECEMBER 22, 2026, TO BE MAILED TO THE SHAREHOLDERS OF THE COMPANY IN CONNECTION WITH TH",
   "url": "https://www.sec.gov/Archives/edgar/data/1967822/000121390026131732/0001213900-26-131732-index.htm",
   "seen_kst": "2026-12-23 01:01"
+ },
+ {
+  "ticker": "WYY",
+  "form": "8-K",
+  "acc": "0001654954-26-010714",
+  "items": "1.01,9.01",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T12:00:15+00:00",
+  "accepted_kst": "12/22 21:00",
+  "polarity": "neutral",
+  "label": "중요 계약",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Press Release WidePoint Selected for Award of the $3.1 Billion DHS CWMS 3.0 Contract After Corrective Action Result and Decision",
+  "url": "https://www.sec.gov/Archives/edgar/data/1034760/000165495426010714/0001654954-26-010714-index.htm",
+  "seen_kst": "2026-12-23 01:12"
+ },
+ {
+  "ticker": "DAVA",
+  "form": "6-K",
+  "acc": "0001193125-26-506141",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T12:23:42+00:00",
+  "accepted_kst": "12/22 21:23",
+  "polarity": "neg",
+  "label": "감사인 변경·재무제표 정정",
+  "cats": [],
+  "negs": [
+   "감사인 변경·재무제표 정정"
+  ],
+  "strength": 0,
+  "headline": "EXPLANATORY NOTE On December 22, 2026, Endava plc (the “Company”) announced the following business updates: Proposed Amended Revolving Credit Facility On Decemb",
+  "url": "https://www.sec.gov/Archives/edgar/data/1656081/000119312526506141/0001193125-26-506141-index.htm",
+  "seen_kst": "2026-12-23 01:12"
+ },
+ {
+  "ticker": "FLO",
+  "form": "SCHEDULE 13D",
+  "acc": "0001193805-26-001666",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T13:20:58+00:00",
+  "accepted_kst": "12/22 22:20",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119380526001666/0001193805-26-001666-index.htm",
+  "seen_kst": "2026-12-23 01:12"
  }
 ]
