@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BIOT",
-  "form": "6-K",
-  "acc": "0001104659-26-139122",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:08:18+00:00",
-  "accepted_kst": "12/19 06:08",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Resignation of Independent Director On December 11, 2026 (U.S. Eastern Time) (December 12, 2026, Japan Standard Time), Instinct Bio Technical Company Holdings I",
-  "url": "https://www.sec.gov/Archives/edgar/data/2072188/000110465926139122/0001104659-26-139122-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "STIM",
   "form": "8-K",
   "acc": "0001193125-26-503250",
@@ -8744,5 +8727,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1983324/000149315226057817/0001493152-26-057817-index.htm",
   "seen_kst": "2026-12-23 01:32"
+ },
+ {
+  "ticker": "RMSG",
+  "form": "SCHEDULE 13D/A",
+  "acc": "0001493152-26-057819",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T16:32:42+00:00",
+  "accepted_kst": "12/23 01:32",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1983324/000149315226057819/0001493152-26-057819-index.htm",
+  "seen_kst": "2026-12-23 01:35"
  }
 ]
