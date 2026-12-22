@@ -1,47 +1,5 @@
 [
  {
-  "id": "MTVA-1793992331",
-  "ts_kst": "2026-11-07 04:12",
-  "ts_utc": "2026-11-06T19:12:11+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "MTVA",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +25.0% · 거래량 평소의 9.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ MTVA 장중 급등 포착",
-  "body": "$1.363 (+25.0%) · 정규장 · 레벨 2 · 점수 35\n$1.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 659만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +25.0% · 거래량 평소의 9.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.277 지정가(20일선, 기준가 대비 -6.3%) · 체결 가능성 약 57% · 손익분기 $1.292\n숏 지지구간 $1.300–$1.363 · 손절 $1.200 · 1차목표 $1.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.3629,
-  "level": 2,
-  "score": 34.8,
-  "prob": 38.456237077877326,
-  "cp": 29.368193013294782,
-  "rl": 1.5000000000000004,
-  "stop": 1.2000000000000002,
-  "zone": [
-   1.3000000000000003,
-   1.3629000186920166
-  ],
-  "bp": 1.2769,
-  "tgt": 1.5000000000000004,
-  "stp": 1.2000000000000002,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20191231025%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20191231025",
-  "grade": "hit",
-  "grade_day": 4,
-  "grade_ret": 0.044297160466652115,
-  "graded_bars": 4
- },
- {
   "id": "ANVS-1793992640",
   "ts_kst": "2026-11-07 04:17",
   "ts_utc": "2026-11-06T19:17:20+00:00",
@@ -85734,6 +85692,47 @@
   "bp": 0.6189,
   "tgt": 0.7,
   "stp": 0.5999999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "WYY-1797970811",
+  "ts_kst": "2026-12-23 05:20",
+  "ts_utc": "2026-12-22T20:20:11+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "WYY",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +23.4% · 거래량 평소의 58.9배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 WYY 장중 급등 포착 · 상위 확률 신호",
+  "body": "$10.796 (+23.4%) · 정규장 · 레벨 3 · 점수 42\n$12.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,002만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +23.4% · 거래량 평소의 58.9배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $10.256 지정가(기준가 $10.796의 −5%) · 체결 가능성 약 56% · 손익분기 $10.380\n숏 지지구간 $10.000–$10.500 · 손절 $9.500 · 1차목표 $12.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 10.7962,
+  "level": 3,
+  "score": 42.5,
+  "prob": 53.44827586206896,
+  "cp": 37.40659988304925,
+  "rl": 12.0,
+  "stop": 9.5,
+  "zone": [
+   10.0,
+   10.5
+  ],
+  "bp": 10.2564,
+  "tgt": 12.0,
+  "stp": 9.5,
   "penalties": [],
   "sent": true,
   "result": {
