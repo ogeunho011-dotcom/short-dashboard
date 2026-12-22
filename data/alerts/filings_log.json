@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "MRM",
-  "form": "6-K",
-  "acc": "0001193125-26-503314",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:30:02+00:00",
-  "accepted_kst": "12/19 06:30",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Resignation of Chief Financial Officer and Director On December 1, 2026, Fumitoshi Fujiwara, the Chief Financial Officer (principal financial and accounting off",
-  "url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526503314/0001193125-26-503314-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "AWRE",
   "form": "4",
   "acc": "0001193125-26-503311",
@@ -8729,5 +8712,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/763563/000168254626000008/0001682546-26-000008-index.htm",
   "seen_kst": "2026-12-23 04:07"
+ },
+ {
+  "ticker": "CHMG",
+  "form": "4",
+  "acc": "0001836770-26-000011",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T19:11:46+00:00",
+  "accepted_kst": "12/23 04:11",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/763563/000183677026000011/0001836770-26-000011-index.htm",
+  "seen_kst": "2026-12-23 04:14"
  }
 ]

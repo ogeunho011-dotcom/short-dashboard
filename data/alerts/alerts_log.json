@@ -1,47 +1,5 @@
 [
  {
-  "id": "MTVA-1793984864",
-  "ts_kst": "2026-11-07 02:07",
-  "ts_utc": "2026-11-06T17:07:44+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "MTVA",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +21.1% · 거래량 평소의 15.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ MTVA 장중 급등 포착",
-  "body": "$1.320 (+21.1%) · 정규장 · 레벨 2 · 점수 34\n$1.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 659만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +21.1% · 거래량 평소의 15.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.275 지정가(20일선, 기준가 대비 -3.4%) · 체결 가능성 약 75% · 손익분기 $1.290\n숏 지지구간 $1.300–$1.320 · 손절 $1.200 · 1차목표 $1.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.32,
-  "level": 2,
-  "score": 34.2,
-  "prob": 38.456237077877326,
-  "cp": 24.718598416311988,
-  "rl": 1.5000000000000004,
-  "stop": 1.2000000000000002,
-  "zone": [
-   1.3000000000000003,
-   1.3200000524520874
-  ],
-  "bp": 1.2748,
-  "tgt": 1.5000000000000004,
-  "stp": 1.2000000000000002,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20191231025%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20191231025",
-  "grade": "hit",
-  "grade_day": 4,
-  "grade_ret": 0.062181818181818345,
-  "graded_bars": 4
- },
- {
   "id": "SKIN-1793985027",
   "ts_kst": "2026-11-07 02:10",
   "ts_utc": "2026-11-06T17:10:27+00:00",
@@ -85786,5 +85744,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180917001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180917001",
   "grade": "open"
+ },
+ {
+  "id": "OLOX-1797966880",
+  "ts_kst": "2026-12-23 04:14",
+  "ts_utc": "2026-12-22T19:14:40+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "OLOX",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 165k (당일 평균 46.7배)"
+  ],
+  "title": "🚀 OLOX 거래량 급증",
+  "body": "$0.166 (+19.4%) · 정규장 · 레벨 3 · 점수 46\n시장에 도는 주식 768만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 5분 거래량 165k (당일 평균 46.7배)\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $0.158 지정가(기준가 $0.166의 −5%) · 체결 가능성 약 85% · 손익분기 $0.160\n숏 지지구간 $0.116–$0.166 · 손절 $0.083 · 1차목표 $0.249\n⚠ 최근 악재 공시: 8-K 감사인 변경·재무제표 정정 (12/18)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.1659,
+  "level": 3,
+  "score": 46.5,
+  "prob": 24.587706146926536,
+  "cp": 14.230789040724055,
+  "rl": 0.5,
+  "stop": 0.08295000344514847,
+  "zone": [
+   0.11613000482320784,
+   0.16590000689029694
+  ],
+  "bp": 0.1576,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "최근 악재 공시: 8-K 감사인 변경·재무제표 정정 (12/18)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20170612005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20170612005",
+  "grade": "n/a"
  }
 ]
