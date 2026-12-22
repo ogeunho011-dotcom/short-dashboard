@@ -1,92 +1,5 @@
 [
  {
-  "id": "SKIN-1793985027",
-  "ts_kst": "2026-11-07 02:10",
-  "ts_utc": "2026-11-06T17:10:27+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "SKIN",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +38.5% · 거래량 평소의 13.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SKIN 장중 급등 포착",
-  "body": "$14.330 (+38.5%) · 정규장 · 레벨 2 · 점수 27\n$15.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증\n• 전일 대비 +38.5% · 거래량 평소의 13.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $13.613 지정가(기준가 $14.330의 −5%) · 체결 가능성 약 48% · 손익분기 $13.778\n숏 지지구간 $12.000–$13.000 · 손절 $11.000 · 1차목표 $15.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-14\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 14.33,
-  "level": 2,
-  "score": 26.6,
-  "prob": 52.91666666666666,
-  "cp": 40.80229123348871,
-  "rl": 15.0,
-  "stop": 11.0,
-  "zone": [
-   12.0,
-   13.0
-  ],
-  "bp": 13.6135,
-  "tgt": 15.0,
-  "stp": 11.0,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-10-14"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210506004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210506004",
-  "grade": "hit",
-  "grade_day": 7,
-  "grade_ret": 0.06029447111780629,
-  "graded_bars": 7
- },
- {
-  "id": "INDI-1793985184",
-  "ts_kst": "2026-11-07 02:13",
-  "ts_utc": "2026-11-06T17:13:04+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "INDI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +34.7% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ INDI 장중 급등 포착",
-  "body": "$1.825 (+34.7%) · 정규장 · 레벨 2 · 점수 36\n$2.25 넘으면 공매도 되사기 압박 ↑ · 갭 상승 후 버티는 중\n• 전일 대비 +34.7% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 52%\n추천 매수가 $1.773 지정가(20일선, 기준가 대비 -2.9%) · 체결 가능성 약 75% · 손익분기 $1.794\n숏 지지구간 $1.250–$1.500 · 손절 $1.000 · 1차목표 $2.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.825,
-  "level": 2,
-  "score": 36.2,
-  "prob": 51.787668802638585,
-  "cp": 34.826465428714855,
-  "rl": 2.25,
-  "stop": 1.0,
-  "zone": [
-   1.25,
-   1.5
-  ],
-  "bp": 1.7728,
-  "tgt": 2.25,
-  "stp": 1.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210611003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210611003",
-  "grade": "hit",
-  "grade_day": 7,
-  "grade_ret": 0.11043835616438358,
-  "graded_bars": 7
- },
- {
   "id": "SERV-1793985335",
   "ts_kst": "2026-11-07 02:15",
   "ts_utc": "2026-11-06T17:15:35+00:00",
@@ -85785,5 +85698,85 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20170612005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20170612005",
   "grade": "n/a"
+ },
+ {
+  "id": "CELU-1797967637",
+  "ts_kst": "2026-12-23 04:27",
+  "ts_utc": "2026-12-22T19:27:17+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "CELU",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +38.4% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CELU 장중 급등 포착",
+  "body": "$0.699 (+38.4%) · 정규장 · 레벨 1 · 점수 20\n오늘 거래량 평소의 4배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +38.4% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $0.664 지정가(기준가 $0.699의 −5%) · 체결 가능성 약 62% · 손익분기 $0.672\n숏 지지구간 $0.500–$0.600 · 손절 $0.450 · 1차목표 $1.300\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6991,
+  "level": 1,
+  "score": 19.8,
+  "prob": 41.15942028985507,
+  "cp": 4.925703159199463,
+  "rl": 1.2999999999999998,
+  "stop": 0.45,
+  "zone": [
+   0.5,
+   0.6
+  ],
+  "bp": 0.6641,
+  "tgt": 1.2999999999999998,
+  "stp": 0.45,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210719003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210719003",
+  "grade": "open"
+ },
+ {
+  "id": "ENSC-1797967637",
+  "ts_kst": "2026-12-23 04:27",
+  "ts_utc": "2026-12-22T19:27:17+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "ENSC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.3% · 거래량 평소의 7.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ENSC 장중 급등 포착",
+  "body": "$0.412 (+17.3%) · 정규장 · 레벨 2 · 점수 31\n공매도 물량 대부분 손해 중, $0.440 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,946만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +17.3% · 거래량 평소의 7.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.401 지정가(60일선, 기준가 대비 -2.5%) · 체결 가능성 약 78% · 손익분기 $0.406\n숏 지지구간 $0.400–$0.412 · 손절 $0.380 · 1차목표 $0.440\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4116,
+  "level": 2,
+  "score": 30.9,
+  "prob": 47.808764940239065,
+  "cp": 42.25216443145041,
+  "rl": 0.44000000000000017,
+  "stop": 0.3800000000000001,
+  "zone": [
+   0.40000000000000013,
+   0.4115999937057495
+  ],
+  "bp": 0.4014,
+  "tgt": 0.44000000000000017,
+  "stp": 0.3800000000000001,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230331002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230331002",
+  "grade": "open"
  }
 ]
