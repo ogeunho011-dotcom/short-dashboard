@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "HKD",
-  "form": "S-8",
-  "acc": "0001213900-26-130915",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:10:48+00:00",
-  "accepted_kst": "12/19 06:10",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1809691/000121390026130915/0001213900-26-130915-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "VTGN",
   "form": "8-K",
   "acc": "0001628280-26-080400",
@@ -8743,5 +8726,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1562463/000156246326000119/0001562463-26-000119-index.htm",
   "seen_kst": "2026-12-23 01:52"
+ },
+ {
+  "ticker": "SFWL",
+  "form": "6-K",
+  "acc": "0001213900-26-131751",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T16:51:41+00:00",
+  "accepted_kst": "12/23 01:51",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "POLL RESULTS OF CLASS A MEETING AND THE EXTRAORDINARY GENERAL MEETING HELD ON DECEMBER 21, 2026 References are made to the Notice of Class A Meeting and Proxy S",
+  "url": "https://www.sec.gov/Archives/edgar/data/1863218/000121390026131751/0001213900-26-131751-index.htm",
+  "seen_kst": "2026-12-23 01:54"
  }
 ]
