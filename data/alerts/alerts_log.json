@@ -1,50 +1,5 @@
 [
  {
-  "id": "ONCO-1793991241",
-  "ts_kst": "2026-11-07 03:54",
-  "ts_utc": "2026-11-06T18:54:01+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "ONCO",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 ONCO 상위 확률 신호",
-  "body": "$7.431 (+36.4%) · 정규장 · 레벨 3 · 점수 48\n$8.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 395만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $7.059 지정가(기준가 $7.431의 −5%) · 체결 가능성 약 68% · 손익분기 $7.145\n숏 지지구간 $7.000–$7.431 · 손절 $6.500 · 1차목표 $8.000\n⚠ 역분할 2026-11-06\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 7.431,
-  "level": 3,
-  "score": 47.5,
-  "prob": 52.91666666666666,
-  "cp": 36.81748204442863,
-  "rl": 8.0,
-  "stop": 6.5,
-  "zone": [
-   7.0,
-   7.431000232696533
-  ],
-  "bp": 7.0595,
-  "tgt": 8.0,
-  "stp": 6.5,
-  "penalties": [
-   "역분할 2026-11-06",
-   "희석 위험 65/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220218001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220218001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.13128596420401029,
-  "graded_bars": 1
- },
- {
   "id": "SLQT-1793991395",
   "ts_kst": "2026-11-07 03:56",
   "ts_utc": "2026-11-06T18:56:35+00:00",
@@ -85749,6 +85704,45 @@
   "penalties": [
    "최근 악재 공시: 6-K 감사인 변경·재무제표 정정 (12/22)"
   ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "FLO-1797970511",
+  "ts_kst": "2026-12-23 05:15",
+  "ts_utc": "2026-12-22T20:15:11+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "FLO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +16.1% · 거래량 평소의 6.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ FLO 장중 급등 포착",
+  "body": "$5.295 (+16.1%) · 정규장 · 레벨 2 · 점수 29\n$6.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증\n• 전일 대비 +16.1% · 거래량 평소의 6.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $5.250–$5.295 · 손절 $5.000 · 1차목표 $6.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 5.295,
+  "level": 2,
+  "score": 29.3,
+  "prob": 53.14550834565236,
+  "cp": 32.47870505222813,
+  "rl": 6.5,
+  "stop": 5.0,
+  "zone": [
+   5.25,
+   5.295000076293945
+  ],
+  "bp": null,
+  "tgt": 6.5,
+  "stp": 5.0,
+  "penalties": [],
   "sent": true,
   "result": {
    "ntfy": 200
