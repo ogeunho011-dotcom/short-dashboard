@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "MPB",
-  "form": "8-K",
-  "acc": "0000879635-26-000073",
-  "items": "5.02,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:18:04+00:00",
-  "accepted_kst": "12/19 06:18",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "ue to disability, death, or within two years following a change in control of the Bank; (iii) due to disability; (iv) due to death; or (v) within two years foll",
-  "url": "https://www.sec.gov/Archives/edgar/data/879635/000087963526000073/0000879635-26-000073-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "ABOS",
   "form": "8-K",
   "acc": "0001628280-26-080412",
@@ -8732,5 +8715,24 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/763563/000176285526000014/0001762855-26-000014-index.htm",
   "seen_kst": "2026-12-23 03:39"
+ },
+ {
+  "ticker": "SNES",
+  "form": "8-K",
+  "acc": "0001628280-26-080816",
+  "items": "1.01,8.01,9.01",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T18:49:00+00:00",
+  "accepted_kst": "12/23 03:49",
+  "polarity": "neg",
+  "label": "계약·합병 해지",
+  "cats": [],
+  "negs": [
+   "계약·합병 해지"
+  ],
+  "strength": 0,
+  "headline": "Item 1.01. Entry into a Material Definitive Agreement. On December 17, 2026, SenesTech, Inc. (the “Company”) entered into a Professional Services Agreement (the",
+  "url": "https://www.sec.gov/Archives/edgar/data/1680378/000162828026080816/0001628280-26-080816-index.htm",
+  "seen_kst": "2026-12-23 03:50"
  }
 ]
