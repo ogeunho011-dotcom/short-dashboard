@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "GLSI",
-  "form": "8-K",
-  "acc": "0001493152-26-057431",
-  "items": "5.07",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:30:41+00:00",
-  "accepted_kst": "12/19 06:30",
-  "polarity": "neutral",
-  "label": "주총 결과",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.07 Submission of Matters to a Vote of Security Holders On December 18, 2026, Greenwich LifeSciences, Inc. (the “Company”) held its Annual Meeting of Stoc",
-  "url": "https://www.sec.gov/Archives/edgar/data/1799788/000149315226057431/0001493152-26-057431-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "MBOT",
   "form": "8-K",
   "acc": "0001493152-26-057430",
@@ -8721,5 +8704,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1901637/000143774926040567/0001437749-26-040567-index.htm",
   "seen_kst": "2026-12-23 05:08"
+ },
+ {
+  "ticker": "AVX",
+  "form": "4",
+  "acc": "0001493152-26-057859",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T20:25:03+00:00",
+  "accepted_kst": "12/23 05:25",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1826397/000149315226057859/0001493152-26-057859-index.htm",
+  "seen_kst": "2026-12-23 05:27"
  }
 ]
