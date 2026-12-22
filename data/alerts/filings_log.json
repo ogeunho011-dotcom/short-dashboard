@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "TOPS",
-  "form": "424B3",
-  "acc": "0001171843-26-008173",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:32:17+00:00",
-  "accepted_kst": "12/19 06:32",
-  "polarity": "neg",
-  "label": "증자 서류(424B3)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1296484/000117184326008173/0001171843-26-008173-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "LIMN",
   "form": "4",
   "acc": "0001104659-26-139163",
@@ -8725,5 +8706,22 @@
   "headline": "Item 8.01 Other Events . Suspension of offering under Sales Agreement with Maxim Group, LLC On April 8, 2026, SUNation Energy, Inc. (the “Company”) entered into",
   "url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026131904/0001213900-26-131904-index.htm",
   "seen_kst": "2026-12-23 05:43"
+ },
+ {
+  "ticker": "URG",
+  "form": "4",
+  "acc": "0001654954-26-010777",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T20:43:22+00:00",
+  "accepted_kst": "12/23 05:43",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1375205/000165495426010777/0001654954-26-010777-index.htm",
+  "seen_kst": "2026-12-23 05:45"
  }
 ]
