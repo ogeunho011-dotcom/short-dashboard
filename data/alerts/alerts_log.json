@@ -1,49 +1,5 @@
 [
  {
-  "id": "ABTS-1793978565",
-  "ts_kst": "2026-11-07 00:22",
-  "ts_utc": "2026-11-06T15:22:45+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "ABTS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.4% · 거래량 평소의 5.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ABTS 장중 급등 포착",
-  "body": "$0.460 (+16.4%) · 정규장 · 레벨 1 · 점수 18\n공매도 물량 대부분 손해 중, $0.500 넘으면 급등 가능성 ↑ · 시장에 도는 주식 321만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +16.4% · 거래량 평소의 5.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.440 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -4.4%) · 체결 가능성 약 82% · 손익분기 $0.445\n숏 지지구간 $0.300–$0.400 · 손절 $0.230 · 1차목표 $0.500\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.4599,
-  "level": 1,
-  "score": 18.4,
-  "prob": 38.456237077877326,
-  "cp": 44.149537714063726,
-  "rl": 0.5,
-  "stop": 0.22994999587535858,
-  "zone": [
-   0.30000000000000004,
-   0.4
-  ],
-  "bp": 0.4398,
-  "tgt": 0.5,
-  "stp": 0.22994999587535858,
-  "penalties": [
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161115003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161115003",
-  "grade": "miss",
-  "grade_day": 8,
-  "grade_ret": -0.5060000089685615,
-  "graded_bars": 8
- },
- {
   "id": "UEIC-1793978565",
   "ts_kst": "2026-11-07 00:22",
   "ts_utc": "2026-11-06T15:22:45+00:00",
@@ -78084,10 +78040,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230720001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230720001",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.025037312533393703,
+  "graded_bars": 2
  },
  {
   "id": "BBGI-1797607908",
@@ -85834,6 +85790,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220207004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220207004",
+  "grade": "open"
+ },
+ {
+  "id": "AIMD-1797962243",
+  "ts_kst": "2026-12-23 02:57",
+  "ts_utc": "2026-12-22T17:57:23+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "AIMD",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 48%)"
+  ],
+  "title": "🚀 AIMD 상위 확률 신호",
+  "body": "$0.772 (+31.7%) · 정규장 · 레벨 4 · 점수 57\n$0.800 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 757만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.716 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -7.2%) · 체결 가능성 약 63% · 손익분기 $0.725\n숏 지지구간 $0.540–$0.540 · 손절 $0.386 · 1차목표 $0.800\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.7716,
+  "level": 4,
+  "score": 56.7,
+  "prob": 47.808764940239065,
+  "cp": 38.7581871208603,
+  "rl": 0.7999999999999999,
+  "stop": 0.38580000400543213,
+  "zone": [
+   0.540120005607605,
+   0.540120005607605
+  ],
+  "bp": 0.7162,
+  "tgt": 0.7999999999999999,
+  "stp": 0.38580000400543213,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220809005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220809005",
   "grade": "open"
  }
 ]
