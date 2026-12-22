@@ -1,47 +1,5 @@
 [
  {
-  "id": "UEIC-1793978565",
-  "ts_kst": "2026-11-07 00:22",
-  "ts_utc": "2026-11-06T15:22:45+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "UEIC",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.0% · 거래량 평소의 12.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ UEIC 장중 급등 포착",
-  "body": "$5.640 (+16.0%) · 정규장 · 레벨 1 · 점수 24\n공매도 물량 대부분 손해 중, $5.70 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,289만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +16.0% · 거래량 평소의 12.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $5.358 지정가(기준가 $5.640의 −5%) · 체결 가능성 약 40% · 손익분기 $5.423\n숏 지지구간 $4.900–$5.159 · 손절 $4.800 · 1차목표 $5.700\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.64,
-  "level": 1,
-  "score": 24.4,
-  "prob": 52.91666666666666,
-  "cp": 58.29784068483559,
-  "rl": 5.699999999999995,
-  "stop": 4.799999999999998,
-  "zone": [
-   4.899999999999998,
-   5.158999953269957
-  ],
-  "bp": 5.358,
-  "tgt": 5.699999999999995,
-  "stp": 4.799999999999998,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19930212001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19930212001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": -0.000680851063830196,
-  "graded_bars": 2
- },
- {
   "id": "EVC-1793978712",
   "ts_kst": "2026-11-07 00:25",
   "ts_utc": "2026-11-06T15:25:12+00:00",
@@ -85831,6 +85789,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220809005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220809005",
+  "grade": "open"
+ },
+ {
+  "id": "CSAI-1797962377",
+  "ts_kst": "2026-12-23 02:59",
+  "ts_utc": "2026-12-22T17:59:37+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "CSAI",
+  "types": [
+   "cover",
+   "rvol"
+  ],
+  "msgs": [
+   "커버 압력 70/100",
+   "5분 거래량 45k (당일 평균 5.9배)"
+  ],
+  "title": "🚀 CSAI 커버 압력 · 거래량 급증",
+  "body": "$1.720 (+15.4%) · 정규장 · 레벨 3 · 점수 47\n공매도 물량 대부분 손해 중, $2.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 121만 주뿐이라 쉽게 크게 움직임\n• 커버 압력 70/100\n• 5분 거래량 45k (당일 평균 5.9배)\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $1.634 지정가(기준가 $1.720의 −5%) · 체결 가능성 약 67% · 손익분기 $1.654\n숏 지지구간 $1.250–$1.500 · 손절 $1.000 · 1차목표 $2.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.7199,
+  "level": 3,
+  "score": 47.3,
+  "prob": 41.15942028985507,
+  "cp": 70.41159380887468,
+  "rl": 2.0,
+  "stop": 1.0,
+  "zone": [
+   1.25,
+   1.5
+  ],
+  "bp": 1.6339,
+  "tgt": 2.0,
+  "stp": 1.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250130006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250130006",
   "grade": "open"
  }
 ]
