@@ -1,47 +1,5 @@
 [
  {
-  "id": "PSQH-1793989689",
-  "ts_kst": "2026-11-07 03:28",
-  "ts_utc": "2026-11-06T18:28:09+00:00",
-  "date_et": "2026-11-06",
-  "session": "regular",
-  "ticker": "PSQH",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.0% · 거래량 평소의 72.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ PSQH 장중 급등 포착",
-  "body": "$1.980 (+20.0%) · 정규장 · 레벨 4 · 점수 57\n$2.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 337만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +20.0% · 거래량 평소의 72.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.881 지정가(기준가 $1.980의 −5%) · 체결 가능성 약 75% · 손익분기 $1.904\n숏 지지구간 $1.750–$1.980 · 손절 $1.625 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.98,
-  "level": 4,
-  "score": 57.0,
-  "prob": 45.01661129568107,
-  "cp": 41.027142430889306,
-  "rl": 2.5,
-  "stop": 1.625,
-  "zone": [
-   1.75,
-   1.9800000190734863
-  ],
-  "bp": 1.881,
-  "tgt": 2.5,
-  "stp": 1.625,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210707004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210707004",
-  "grade": "miss",
-  "grade_day": 2,
-  "grade_ret": -0.6272121212121212,
-  "graded_bars": 2
- },
- {
   "id": "GOGO-1793989841",
   "ts_kst": "2026-11-07 03:30",
   "ts_utc": "2026-11-06T18:30:41+00:00",
@@ -85770,6 +85728,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221116003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221116003",
+  "grade": "open"
+ },
+ {
+  "id": "XRX-1797969604",
+  "ts_kst": "2026-12-23 05:00",
+  "ts_utc": "2026-12-22T20:00:04+00:00",
+  "date_et": "2026-12-22",
+  "session": "regular",
+  "ticker": "XRX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +19.2% · 거래량 평소의 5.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ XRX 장중 급등 포착",
+  "body": "$1.275 (+19.2%) · 정규장 · 레벨 2 · 점수 32\n공매도 물량 대부분 손해 중, $1.50 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +19.2% · 거래량 평소의 5.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.211 지정가(기준가 $1.275의 −5%) · 체결 가능성 약 65% · 손익분기 $1.226\n숏 지지구간 $1.000–$1.250 · 손절 $0.750 · 1차목표 $1.500\n⚠ 희석 위험 80/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.275,
+  "level": 2,
+  "score": 31.7,
+  "prob": 53.44827586206896,
+  "cp": 48.59034637445239,
+  "rl": 1.5,
+  "stop": 0.75,
+  "zone": [
+   1.0,
+   1.25
+  ],
+  "bp": 1.2112,
+  "tgt": 1.5,
+  "stp": 0.75,
+  "penalties": [
+   "희석 위험 80/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19610711001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19610711001",
   "grade": "open"
  }
 ]
