@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "LIMN",
-  "form": "4",
-  "acc": "0001104659-26-139163",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:32:24+00:00",
-  "accepted_kst": "12/19 06:32",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926139163/0001104659-26-139163-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "SPRO",
   "form": "8-K",
   "acc": "0001193125-26-503326",
@@ -8723,5 +8706,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1375205/000165495426010777/0001654954-26-010777-index.htm",
   "seen_kst": "2026-12-23 05:45"
+ },
+ {
+  "ticker": "OLOX",
+  "form": "10-Q/A",
+  "acc": "0001213900-26-131909",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T20:51:13+00:00",
+  "accepted_kst": "12/23 05:51",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026131909/0001213900-26-131909-index.htm",
+  "seen_kst": "2026-12-23 05:52"
  }
 ]
