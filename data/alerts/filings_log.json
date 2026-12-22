@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "LX",
-  "form": "4",
-  "acc": "0001193125-26-503318",
-  "items": "",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:30:16+00:00",
-  "accepted_kst": "12/19 06:30",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $464,429",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Xiao Wenjie",
-  "url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526503318/0001193125-26-503318-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "PSUS",
   "form": "4",
   "acc": "0000796848-26-000016",
@@ -8725,5 +8706,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/763563/000198252026000010/0001982520-26-000010-index.htm",
   "seen_kst": "2026-12-23 04:40"
+ },
+ {
+  "ticker": "NCDL",
+  "form": "40-17G",
+  "acc": "0001737924-26-000094",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T19:45:07+00:00",
+  "accepted_kst": "12/23 04:45",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1737924/000173792426000094/0001737924-26-000094-index.htm",
+  "seen_kst": "2026-12-23 04:48"
  }
 ]
