@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "LBRX",
-  "form": "8-K",
-  "acc": "0001193125-26-503281",
-  "items": "5.02",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:16:49+00:00",
-  "accepted_kst": "12/19 06:16",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On",
-  "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526503281/0001193125-26-503281-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "MPB",
   "form": "8-K",
   "acc": "0000879635-26-000073",
@@ -8732,5 +8715,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026131511/0001213900-26-131511-index.htm",
   "seen_kst": "2026-12-23 03:37"
+ },
+ {
+  "ticker": "CHMG",
+  "form": "4",
+  "acc": "0001762855-26-000014",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T18:38:15+00:00",
+  "accepted_kst": "12/23 03:38",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/763563/000176285526000014/0001762855-26-000014-index.htm",
+  "seen_kst": "2026-12-23 03:39"
  }
 ]
