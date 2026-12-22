@@ -1,25 +1,5 @@
 [
  {
-  "ticker": "ABOS",
-  "form": "8-K",
-  "acc": "0001628280-26-080412",
-  "items": "3.01,7.01,9.01",
-  "filed": "2026-12-18",
-  "accepted": "2026-12-18T21:18:52+00:00",
-  "accepted_kst": "12/19 06:18",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할",
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 14, 2026, Acumen Pharmaceuticals, Inc",
-  "url": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026080412/0001628280-26-080412-index.htm",
-  "seen_kst": "2026-12-19 06:44"
- },
- {
   "ticker": "DSP",
   "form": "144",
   "acc": "0001958244-26-000818",
@@ -8734,5 +8714,22 @@
   "headline": "Item 1.01. Entry into a Material Definitive Agreement. On December 17, 2026, SenesTech, Inc. (the “Company”) entered into a Professional Services Agreement (the",
   "url": "https://www.sec.gov/Archives/edgar/data/1680378/000162828026080816/0001628280-26-080816-index.htm",
   "seen_kst": "2026-12-23 03:50"
+ },
+ {
+  "ticker": "PROV",
+  "form": "4",
+  "acc": "0000939057-26-000331",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T18:54:23+00:00",
+  "accepted_kst": "12/23 03:54",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1010470/000093905726000331/0000939057-26-000331-index.htm",
+  "seen_kst": "2026-12-23 03:54"
  }
 ]
