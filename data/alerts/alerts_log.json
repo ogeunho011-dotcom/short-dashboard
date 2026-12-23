@@ -1,47 +1,5 @@
 [
  {
-  "id": "SHMD-1794235703",
-  "ts_kst": "2026-11-09 23:48",
-  "ts_utc": "2026-11-09T14:48:23+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "SHMD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.9% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SHMD 장중 급등 포착",
-  "body": "$2.600 (+20.9%) · 정규장 · 레벨 1 · 점수 6\n$2.75 넘으면 공매도 되사기 압박 ↑ · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +20.9% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $2.470 지정가(기준가 $2.600의 −5%) · 체결 가능성 약 64% · 손익분기 $2.500\n숏 지지구간 $2.000–$2.250 · 손절 $1.750 · 1차목표 $2.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.6,
-  "level": 1,
-  "score": 5.9,
-  "prob": 31.25,
-  "cp": 23.559128503056307,
-  "rl": 2.75,
-  "stop": 1.75,
-  "zone": [
-   2.0,
-   2.25
-  ],
-  "bp": 2.47,
-  "tgt": 2.75,
-  "stp": 1.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211213014%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211213014",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": -0.004076915740966797,
-  "graded_bars": 3
- },
- {
   "id": "UG-1794235703",
   "ts_kst": "2026-11-09 23:48",
   "ts_utc": "2026-11-09T14:48:23+00:00",
@@ -85734,6 +85692,48 @@
   "tgt": 1.5,
   "stp": 0.7271000146865845,
   "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "TOPP-1798049436",
+  "ts_kst": "2026-12-24 03:10",
+  "ts_utc": "2026-12-23T18:10:36+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "TOPP",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 60k (당일 평균 47.1배)"
+  ],
+  "title": "🚀 TOPP 거래량 급증",
+  "body": "$0.460 (+29.1%) · 정규장 · 레벨 3 · 점수 41\n$0.500 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 5분 거래량 60k (당일 평균 47.1배)\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.487 지정가(20일선, 기준가 대비 +5.7%) · 체결 가능성 약 85% · 손익분기 $0.492\n숏 지지구간 $0.322–$0.324 · 손절 $0.230 · 1차목표 $0.500\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-23\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4602,
+  "level": 3,
+  "score": 41.3,
+  "prob": 31.25,
+  "cp": 20.810243325097957,
+  "rl": 0.49999999999999994,
+  "stop": 0.23010000586509705,
+  "zone": [
+   0.32214000821113586,
+   0.3235700041055679
+  ],
+  "bp": 0.4865,
+  "tgt": 0.49999999999999994,
+  "stp": 0.23010000586509705,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-11-23"
+  ],
   "sent": true,
   "result": {
    "ntfy": 200
