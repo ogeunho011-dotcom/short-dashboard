@@ -1,92 +1,5 @@
 [
  {
-  "id": "RYDE-1794235526",
-  "ts_kst": "2026-11-09 23:45",
-  "ts_utc": "2026-11-09T14:45:26+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "RYDE",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +24.5% · 거래량 평소의 10.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ RYDE 장중 급등 포착",
-  "body": "$0.920 (+24.5%) · 정규장 · 레벨 1 · 점수 25\n공매도 물량 대부분 손해 중, $0.950 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +24.5% · 거래량 평소의 10.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.874 지정가(기준가 $0.920의 −5%) · 체결 가능성 약 58% · 손익분기 $0.885\n숏 지지구간 $0.850–$0.900 · 손절 $0.800 · 1차목표 $0.950\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.92,
-  "level": 1,
-  "score": 24.8,
-  "prob": 52.91666666666666,
-  "cp": 59.334323292157656,
-  "rl": 0.95,
-  "stop": 0.7999999999999998,
-  "zone": [
-   0.8499999999999999,
-   0.8999999999999999
-  ],
-  "bp": 0.874,
-  "tgt": 0.95,
-  "stp": 0.7999999999999998,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FAMX0240229002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FAMX0240229002",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 0.010304347826086918,
-  "graded_bars": 3
- },
- {
-  "id": "WCT-1794235526",
-  "ts_kst": "2026-11-09 23:45",
-  "ts_utc": "2026-11-09T14:45:26+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "WCT",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 49%)"
-  ],
-  "title": "🚀 WCT 상위 확률 신호",
-  "body": "$2.670 (+1031.4%) · 정규장 · 레벨 3 · 점수 40\n$4.00 넘으면 공매도 되사기 압박 ↑ · 한 달 고점 돌파\n• 검증 모델 상위 신호 (보정확률 49%)\n10일 내 셋업 성공 확률(보정): 49%\n추천 매수가 $2.537 지정가(기준가 $2.670의 −5%) · 체결 가능성 약 49% · 손익분기 $2.567\n숏 지지구간 $1.869–$1.869 · 손절 $1.335 · 1차목표 $4.000\n⚠ 역분할 2026-11-09\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.67,
-  "level": 3,
-  "score": 40.4,
-  "prob": 48.99779417470113,
-  "cp": 39.97035256497824,
-  "rl": 4.0,
-  "stop": 1.3350000381469727,
-  "zone": [
-   1.8690000534057616,
-   1.8690000534057616
-  ],
-  "bp": 2.5365,
-  "tgt": 4.0,
-  "stp": 1.3350000381469727,
-  "penalties": [
-   "역분할 2026-11-09",
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241002009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241002009",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 0.3366966292134832,
-  "graded_bars": 5
- },
- {
   "id": "EDSA-1794235526",
   "ts_kst": "2026-11-09 23:45",
   "ts_utc": "2026-11-09T14:45:26+00:00",
@@ -85755,6 +85668,87 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200529001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200529001",
+  "grade": "open"
+ },
+ {
+  "id": "GRSD-1798048077",
+  "ts_kst": "2026-12-24 02:47",
+  "ts_utc": "2026-12-23T17:47:57+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "GRSD",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +37.3% · 거래량 평소의 46.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ GRSD 장중 급등 포착",
+  "body": "$0.688 (+37.3%) · 정규장 · 레벨 2 · 점수 39\n$0.800 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 24배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +37.3% · 거래량 평소의 46.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.654 지정가(기준가 $0.688의 −5%) · 체결 가능성 약 61% · 손익분기 $0.662\n숏 지지구간 $0.500–$0.600 · 손절 $0.400 · 1차목표 $0.800\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6884,
+  "level": 2,
+  "score": 39.4,
+  "prob": 52.91666666666666,
+  "cp": 37.2118014893035,
+  "rl": 0.8000000000000003,
+  "stop": 0.40000000000000013,
+  "zone": [
+   0.5000000000000001,
+   0.6000000000000001
+  ],
+  "bp": 0.6539,
+  "tgt": 0.8000000000000003,
+  "stp": 0.40000000000000013,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210721004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210721004",
+  "grade": "open"
+ },
+ {
+  "id": "ALOY-1798048077",
+  "ts_kst": "2026-12-24 02:47",
+  "ts_utc": "2026-12-23T17:47:57+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "ALOY",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +28.8% · 거래량 평소의 4.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ALOY 장중 급등 포착",
+  "body": "$5.070 (+28.8%) · 정규장 · 레벨 2 · 점수 26\n$6.00 넘으면 공매도 되사기 압박 ↑ · 갭 상승 후 버티는 중 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +28.8% · 거래량 평소의 4.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.817 지정가(기준가 $5.070의 −5%) · 체결 가능성 약 52% · 손익분기 $4.875\n숏 지지구간 $4.000–$4.500 · 손절 $3.500 · 1차목표 $6.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 12/17)\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 5.07,
+  "level": 2,
+  "score": 26.2,
+  "prob": 53.38245699861513,
+  "cp": 37.20597515310443,
+  "rl": 6.0,
+  "stop": 3.5,
+  "zone": [
+   4.0,
+   4.5
+  ],
+  "bp": 4.8165,
+  "tgt": 6.0,
+  "stp": 3.5,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 12/17)",
+   "희석 위험 85/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211110006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211110006",
   "grade": "open"
  }
 ]
