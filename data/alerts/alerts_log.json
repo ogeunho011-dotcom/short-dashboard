@@ -1,47 +1,5 @@
 [
  {
-  "id": "BESS-1794236303",
-  "ts_kst": "2026-11-09 23:58",
-  "ts_utc": "2026-11-09T14:58:23+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "BESS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.2% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BESS 장중 급등 포착",
-  "body": "$3.520 (+16.2%) · 정규장 · 레벨 1 · 점수 22\n공매도 물량 대부분 손해 중, $4.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 710만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +16.2% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $3.344 지정가(기준가 $3.520의 −5%) · 체결 가능성 약 57% · 손익분기 $3.384\n숏 지지구간 $3.500–$3.520 · 손절 $3.250 · 1차목표 $4.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.52,
-  "level": 1,
-  "score": 22.4,
-  "prob": 47.808764940239065,
-  "cp": 43.72398824993025,
-  "rl": 4.0,
-  "stop": 3.25,
-  "zone": [
-   3.5,
-   3.5199999809265137
-  ],
-  "bp": 3.344,
-  "tgt": 4.0,
-  "stp": 3.25,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FAMX2602020001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FAMX2602020001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.062181818181818234,
-  "graded_bars": 2
- },
- {
   "id": "OMH-1794236303",
   "ts_kst": "2026-11-09 23:58",
   "ts_utc": "2026-11-09T14:58:23+00:00",
@@ -85731,6 +85689,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "GPRO-1798052877",
+  "ts_kst": "2026-12-24 04:07",
+  "ts_utc": "2026-12-23T19:07:57+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "GPRO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +33.6% · 거래량 평소의 10.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ GPRO 장중 급등 포착",
+  "body": "$0.625 (+33.6%) · 정규장 · 레벨 2 · 점수 30\n$0.800 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 9배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +33.6% · 거래량 평소의 10.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.594 지정가(기준가 $0.625의 −5%) · 체결 가능성 약 58% · 손익분기 $0.601\n숏 지지구간 $0.600–$0.625 · 손절 $0.500 · 1차목표 $0.800\n⚠ 최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/21)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6253,
+  "level": 2,
+  "score": 30.1,
+  "prob": 52.91666666666666,
+  "cp": 22.62065829628418,
+  "rl": 0.7999999999999999,
+  "stop": 0.5,
+  "zone": [
+   0.6,
+   0.6252999901771545
+  ],
+  "bp": 0.594,
+  "tgt": 0.7999999999999999,
+  "stp": 0.5,
+  "penalties": [
+   "최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/21)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140626001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140626001",
   "grade": "open"
  }
 ]
