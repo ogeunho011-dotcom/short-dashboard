@@ -1,47 +1,5 @@
 [
  {
-  "id": "TMCI-1794235703",
-  "ts_kst": "2026-11-09 23:48",
-  "ts_utc": "2026-11-09T14:48:23+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "TMCI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +24.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TMCI 장중 급등 포착",
-  "body": "$5.020 (+24.3%) · 정규장 · 레벨 2 · 점수 33\n공매도 물량 대부분 손해 중, $5.10 넘으면 급등 가능성 ↑ · 갭 상승 후 버티는 중\n• 전일 대비 +24.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $4.900–$5.000 · 손절 $4.800 · 1차목표 $5.100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.0201,
-  "level": 2,
-  "score": 33.3,
-  "prob": 47.808764940239065,
-  "cp": 73.39092660630449,
-  "rl": 5.100000000000001,
-  "stop": 4.8000000000000025,
-  "zone": [
-   4.900000000000002,
-   5.000000000000002
-  ],
-  "bp": null,
-  "tgt": 5.100000000000001,
-  "stp": 4.8000000000000025,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210421004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210421004",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.05382769072162918,
-  "graded_bars": 1
- },
- {
   "id": "SHMD-1794235703",
   "ts_kst": "2026-11-09 23:48",
   "ts_utc": "2026-11-09T14:48:23+00:00",
@@ -85741,6 +85699,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220713007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220713007",
+  "grade": "open"
+ },
+ {
+  "id": "UP-1798048386",
+  "ts_kst": "2026-12-24 02:53",
+  "ts_utc": "2026-12-23T17:53:06+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "UP",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +34.6% · 거래량 평소의 8.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ UP 장중 급등 포착",
+  "body": "$1.454 (+34.6%) · 정규장 · 레벨 1 · 점수 22\n$1.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증\n• 전일 대비 +34.6% · 거래량 평소의 8.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 49%\n추천 매수가 $1.381 지정가(기준가 $1.454의 −5%) · 체결 가능성 약 72% · 손익분기 $1.398\n숏 지지구간 $1.018–$1.018 · 손절 $0.727 · 1차목표 $1.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.4542,
+  "level": 1,
+  "score": 21.8,
+  "prob": 48.74341611024228,
+  "cp": 49.066854915348486,
+  "rl": 1.5,
+  "stop": 0.7271000146865845,
+  "zone": [
+   1.0179400205612181,
+   1.0179400205612181
+  ],
+  "bp": 1.3815,
+  "tgt": 1.5,
+  "stp": 0.7271000146865845,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
