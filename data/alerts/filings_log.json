@@ -2,23 +2,6 @@
  {
   "ticker": "ALLO",
   "form": "4",
-  "acc": "0001362155-26-000004",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T19:41:15+00:00",
-  "accepted_kst": "12/22 04:41",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1737287/000136215526000004/0001362155-26-000004-index.htm",
-  "seen_kst": "2026-12-22 04:44"
- },
- {
-  "ticker": "ALLO",
-  "form": "4",
   "acc": "0002057918-26-000009",
   "items": "",
   "filed": "2026-12-21",
@@ -8728,5 +8711,22 @@
   "headline": "HRT FINANCIAL LP",
   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000147559726000268/0001475597-26-000268-index.htm",
   "seen_kst": "2026-12-24 00:49"
+ },
+ {
+  "ticker": "TRUG",
+  "form": "4",
+  "acc": "0002159306-26-000002",
+  "items": "",
+  "filed": "2026-12-22",
+  "accepted": "2026-12-22T21:49:02+00:00",
+  "accepted_kst": "12/23 06:49",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1857086/000215930626000002/0002159306-26-000002-index.htm",
+  "seen_kst": "2026-12-24 01:02"
  }
 ]
