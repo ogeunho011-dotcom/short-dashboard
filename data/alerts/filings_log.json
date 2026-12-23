@@ -2,23 +2,6 @@
  {
   "ticker": "ALLO",
   "form": "4",
-  "acc": "0001700969-26-000004",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T19:45:36+00:00",
-  "accepted_kst": "12/22 04:45",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1737287/000170096926000004/0001700969-26-000004-index.htm",
-  "seen_kst": "2026-12-22 04:48"
- },
- {
-  "ticker": "ALLO",
-  "form": "4",
   "acc": "0001764157-26-000006",
   "items": "",
   "filed": "2026-12-21",
@@ -8728,5 +8711,22 @@
   "headline": "Indicate by check mark if the registrant is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1): Note: Regulation S-T Rule 101(b)(1)",
   "url": "https://www.sec.gov/Archives/edgar/data/1935418/000117184326008256/0001171843-26-008256-index.htm",
   "seen_kst": "2026-12-24 01:17"
+ },
+ {
+  "ticker": "NYAX",
+  "form": "4",
+  "acc": "0001976408-26-001068",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T16:22:37+00:00",
+  "accepted_kst": "12/24 01:22",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1901279/000197640826001068/0001976408-26-001068-index.htm",
+  "seen_kst": "2026-12-24 01:25"
  }
 ]
