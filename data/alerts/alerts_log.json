@@ -1,51 +1,5 @@
 [
  {
-  "id": "FJET-1794243253",
-  "ts_kst": "2026-11-10 01:54",
-  "ts_utc": "2026-11-09T16:54:13+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "FJET",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +31.9% · 거래량 평소의 6.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ FJET 장중 급등 포착",
-  "body": "$1.080 (+31.9%) · 정규장 · 레벨 1 · 점수 19\n$1.25 넘으면 공매도 되사기 압박 ↑ · $1 다시 회복 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +31.9% · 거래량 평소의 6.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.026 지정가(기준가 $1.080의 −5%) · 체결 가능성 약 65% · 손익분기 $1.038\n숏 지지구간 $0.756–$0.756 · 손절 $0.540 · 1차목표 $1.250\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/13)\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.0799,
-  "level": 1,
-  "score": 18.6,
-  "prob": 45.01661129568107,
-  "cp": 26.777652034507643,
-  "rl": 1.25,
-  "stop": 0.5399500131607056,
-  "zone": [
-   0.7559300184249877,
-   0.7559300184249877
-  ],
-  "bp": 1.0259,
-  "tgt": 1.25,
-  "stp": 0.5399500131607056,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/13)",
-   "역분할 관련 8-K (90일 내)",
-   "희석 위험 85/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FAMX0251218002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FAMX0251218002",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.29630467673731864,
-  "graded_bars": 10
- },
- {
   "id": "HOLO-1794243253",
   "ts_kst": "2026-11-10 01:54",
   "ts_utc": "2026-11-09T16:54:13+00:00",
@@ -81021,9 +80975,9 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230331002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230331002",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.08277356656948476,
   "graded_bars": 1
  },
  {
@@ -85684,5 +85638,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "MI-1798059373",
+  "ts_kst": "2026-12-24 05:56",
+  "ts_utc": "2026-12-23T20:56:13+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "MI",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 77k (당일 평균 27.6배)"
+  ],
+  "title": "🚀 MI 거래량 급증",
+  "body": "$0.306 (+21.8%) · 정규장 · 레벨 3 · 점수 46\n시장에 도는 주식 1,432만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 50배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 5분 거래량 77k (당일 평균 27.6배)\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.293 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -4.3%) · 체결 가능성 약 77% · 손익분기 $0.296\n숏 지지구간 $0.214–$0.306 · 손절 $0.153 · 1차목표 $0.402\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.3056,
+  "level": 3,
+  "score": 46.1,
+  "prob": 45.01661129568107,
+  "cp": 19.78916961118305,
+  "rl": 1.0,
+  "stop": 0.15279999375343323,
+  "zone": [
+   0.2139199912548065,
+   0.30559998750686646
+  ],
+  "bp": 0.2925,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "희석 위험 60/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a"
  }
 ]
