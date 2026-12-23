@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "IAUX",
-  "form": "8-K",
-  "acc": "0001193125-26-505231",
-  "items": "8.01,9.01",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T21:02:11+00:00",
-  "accepted_kst": "12/22 06:02",
-  "polarity": "neutral",
-  "label": "기타 중요 사항",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "SEC Technical Report Summary Prefeasibility Study Cove Underground Project Nevada Effective Date: September 26, 2026 Report Date: December 17, 2026 Report Prepa",
-  "url": "https://www.sec.gov/Archives/edgar/data/1853962/000119312526505231/0001193125-26-505231-index.htm",
-  "seen_kst": "2026-12-22 06:34"
- },
- {
   "ticker": "FMAO",
   "form": "4",
   "acc": "0001193125-26-505236",
@@ -8740,5 +8723,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000032/0001045463-26-000032-index.htm",
   "seen_kst": "2026-12-24 05:43"
+ },
+ {
+  "ticker": "CBNK",
+  "form": "425",
+  "acc": "0001193125-26-508521",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T21:00:23+00:00",
+  "accepted_kst": "12/24 06:00",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526508521/0001193125-26-508521-index.htm",
+  "seen_kst": "2026-12-24 06:01"
  }
 ]
