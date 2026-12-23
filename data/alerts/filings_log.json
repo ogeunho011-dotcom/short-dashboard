@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ESQ",
-  "form": "4",
-  "acc": "0001437749-26-040436",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T20:48:41+00:00",
-  "accepted_kst": "12/22 05:48",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1531031/000143774926040436/0001437749-26-040436-index.htm",
-  "seen_kst": "2026-12-22 05:49"
- },
- {
   "ticker": "CAC",
   "form": "4",
   "acc": "0001955392-26-000010",
@@ -8744,5 +8727,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1849396/000117891326005864/0001178913-26-005864-index.htm",
   "seen_kst": "2026-12-24 03:43"
+ },
+ {
+  "ticker": "GIFT",
+  "form": "8-K",
+  "acc": "0001493152-26-058082",
+  "items": "5.07,9.01",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T18:43:45+00:00",
+  "accepted_kst": "12/24 03:43",
+  "polarity": "neutral",
+  "label": "주총 결과",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 5.07 - Submission of Matters to a Vote of Security Holders. Our 2026 annual meeting of stockholders was held virtually on December 18, 2026. At the annual",
+  "url": "https://www.sec.gov/Archives/edgar/data/1760233/000149315226058082/0001493152-26-058082-index.htm",
+  "seen_kst": "2026-12-24 03:45"
  }
 ]
