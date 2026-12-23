@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "PRZO",
-  "form": "6-K",
-  "acc": "0001185185-26-006174",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T21:01:33+00:00",
-  "accepted_kst": "12/22 06:01",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "ParaZero Receives Second DefendAir Order for Net Pods from U.S. Federal Agency The follow-on order for DefendAir Net Pods is intended to support the agency’s ad",
-  "url": "https://www.sec.gov/Archives/edgar/data/1916241/000118518526006174/0001185185-26-006174-index.htm",
-  "seen_kst": "2026-12-22 06:34"
- },
- {
   "ticker": "MWYN",
   "form": "8-K",
   "acc": "0001213900-26-131343",
@@ -8740,5 +8723,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040664/0001437749-26-040664-index.htm",
   "seen_kst": "2026-12-24 05:08"
+ },
+ {
+  "ticker": "AROW",
+  "form": "4",
+  "acc": "0002044126-26-000022",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T20:19:35+00:00",
+  "accepted_kst": "12/24 05:19",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/717538/000204412626000022/0002044126-26-000022-index.htm",
+  "seen_kst": "2026-12-24 05:21"
  }
 ]
