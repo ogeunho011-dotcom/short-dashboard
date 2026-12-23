@@ -1,48 +1,5 @@
 [
  {
-  "id": "WHWK-fil-0001193125-26-452704",
-  "ts_kst": "2026-11-09 22:07",
-  "ts_utc": "2026-11-09T13:07:59+00:00",
-  "date_et": "2026-11-09",
-  "session": "filing",
-  "ticker": "WHWK",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K FDA 특별 지정(혁신·신속·희귀)"
-  ],
-  "title": "📢 WHWK 호재 공시",
-  "body": "8-K · FDA 특별 지정(혁신·신속·희귀) (11/09 22:04 KST)\nEX-99.1 2 whwk-ex99_1.htm EX-99.1 PRESS RELEASE Whitehawk Therapeutics Reports Third Quarter 2026 Financial Results and Recent Highlights On\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210827001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210827001",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001193125-26-452704",
-   "items": "2.02,9.01",
-   "label": "FDA 특별 지정(혁신·신속·희귀)",
-   "cats": [
-    "FDA 특별 지정(혁신·신속·희귀)"
-   ],
-   "strength": 5,
-   "headline": "EX-99.1 2 whwk-ex99_1.htm EX-99.1 PRESS RELEASE Whitehawk Therapeutics Reports Third Quarter 2026 Financial Results and Recent Highlights On track to report ini",
-   "url": "https://www.sec.gov/Archives/edgar/data/1422142/000119312526452704/0001193125-26-452704-index.htm",
-   "accepted_kst": "11/09 22:04",
-   "polarity": "pos"
-  }
- },
- {
   "id": "UNIT-fil-0001628280-26-071900",
   "ts_kst": "2026-11-09 22:07",
   "ts_utc": "2026-11-09T13:07:59+00:00",
@@ -85777,5 +85734,46 @@
    "accepted_kst": "12/24 01:43",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "BODI-1798045084",
+  "ts_kst": "2026-12-24 01:58",
+  "ts_utc": "2026-12-23T16:58:04+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "BODI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +20.4% · 거래량 평소의 9.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ BODI 장중 급등 포착",
+  "body": "$2.106 (+20.4%) · 정규장 · 레벨 1 · 점수 22\n$2.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +20.4% · 거래량 평소의 9.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.047 지정가(20일선, 기준가 대비 -2.8%) · 체결 가능성 약 70% · 손익분기 $2.072\n숏 지지구간 $2.000–$2.106 · 손절 $1.750 · 1차목표 $2.500\n⚠ 424B 증자 설명서 2건 (30일 내, 최근 11/25)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.1063,
+  "level": 1,
+  "score": 22.2,
+  "prob": 53.44827586206896,
+  "cp": 29.324487875345802,
+  "rl": 2.5,
+  "stop": 1.75,
+  "zone": [
+   2.0,
+   2.106300115585327
+  ],
+  "bp": 2.0471,
+  "tgt": 2.5,
+  "stp": 1.75,
+  "penalties": [
+   "424B 증자 설명서 2건 (30일 내, 최근 11/25)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210628008%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210628008",
+  "grade": "open"
  }
 ]
