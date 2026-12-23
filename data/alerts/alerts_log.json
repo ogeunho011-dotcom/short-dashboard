@@ -1,94 +1,5 @@
 [
  {
-  "id": "SMX-1794240243",
-  "ts_kst": "2026-11-10 01:04",
-  "ts_utc": "2026-11-09T16:04:03+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "SMX",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +204.8% · 거래량 평소의 5.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SMX 장중 급등 포착",
-  "body": "$5.365 (+204.8%) · 정규장 · 레벨 3 · 점수 54\n공매도 물량 대부분 손해 중, $7.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 180만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +204.8% · 거래량 평소의 5.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $5.097 지정가(기준가 $5.365의 −5%) · 체결 가능성 약 60% · 손익분기 $5.158\n숏 지지구간 $5.000–$5.365 · 손절 $4.000 · 1차목표 $7.000\n⚠ 역분할 2026-11-09\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.365,
-  "level": 3,
-  "score": 54.5,
-  "prob": 38.456237077877326,
-  "cp": 40.39437026498076,
-  "rl": 7.0,
-  "stop": 4.0,
-  "zone": [
-   5.0,
-   5.364999771118164
-  ],
-  "bp": 5.0967,
-  "tgt": 7.0,
-  "stp": 4.0,
-  "penalties": [
-   "역분할 2026-11-09"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230308004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230308004",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 1.1706076207938643,
-  "graded_bars": 3
- },
- {
-  "id": "SILO-1794240842",
-  "ts_kst": "2026-11-10 01:14",
-  "ts_utc": "2026-11-09T16:14:02+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "SILO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +21.5% · 거래량 평소의 15.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SILO 장중 급등 포착",
-  "body": "$1.616 (+21.5%) · 정규장 · 레벨 1 · 점수 24\n$2.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 159만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +21.5% · 거래량 평소의 15.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.535 지정가(기준가 $1.616의 −5%) · 체결 가능성 약 46% · 손익분기 $1.554\n숏 지지구간 $1.000–$1.500 · 손절 $0.808 · 1차목표 $2.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (11/06)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.6162,
-  "level": 1,
-  "score": 24.5,
-  "prob": 47.808764940239065,
-  "cp": 15.287681230327788,
-  "rl": 2.0,
-  "stop": 0.8080999851226807,
-  "zone": [
-   1.0,
-   1.5
-  ],
-  "bp": 1.5354,
-  "tgt": 2.0,
-  "stp": 0.8080999851226807,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (11/06)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220927006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220927006",
-  "grade": "hit",
-  "grade_day": 8,
-  "grade_ret": 0.16650339124273816,
-  "graded_bars": 10
- },
- {
   "id": "HLLY-1794241011",
   "ts_kst": "2026-11-10 01:16",
   "ts_utc": "2026-11-09T16:16:51+00:00",
@@ -85717,6 +85628,86 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211110006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211110006",
+  "grade": "open"
+ },
+ {
+  "id": "NCPL-1798055586",
+  "ts_kst": "2026-12-24 04:53",
+  "ts_utc": "2026-12-23T19:53:06+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "NCPL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +65.3% · 거래량 평소의 64.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ NCPL 장중 급등 포착",
+  "body": "$0.479 (+65.3%) · 정규장 · 레벨 3 · 점수 54\n시장에 도는 주식 785만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 50배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +65.3% · 거래량 평소의 64.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.455 지정가(기준가 $0.479의 −5%) · 체결 가능성 약 83% · 손익분기 $0.460\n숏 지지구간 $0.335–$0.479 · 손절 $0.239 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4788,
+  "level": 3,
+  "score": 54.5,
+  "prob": 38.456237077877326,
+  "cp": 17.02322233716938,
+  "rl": 0.75,
+  "stop": 0.2393999993801117,
+  "zone": [
+   0.3351599991321563,
+   0.4787999987602234
+  ],
+  "bp": 0.4549,
+  "tgt": 0.75,
+  "stp": 0.2393999993801117,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "VRAX-1798055586",
+  "ts_kst": "2026-12-24 04:53",
+  "ts_utc": "2026-12-23T19:53:06+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "VRAX",
+  "types": [
+   "spike",
+   "rvol"
+  ],
+  "msgs": [
+   "전일 대비 +50.8% · 거래량 평소의 22.2배 (시간 보정) — 추격 매수 주의",
+   "5분 거래량 104k (당일 평균 7.1배)"
+  ],
+  "title": "🚀 VRAX 장중 급등 포착 · 거래량 급증",
+  "body": "$0.557 (+50.8%) · 정규장 · 레벨 4 · 점수 56\n$0.750 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 58만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +50.8% · 거래량 평소의 22.2배 (시간 보정) — 추격 매수 주의\n• 5분 거래량 104k (당일 평균 7.1배)\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.526 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -5.6%) · 체결 가능성 약 77% · 손익분기 $0.532\n숏 지지구간 $0.390–$0.500 · 손절 $0.279 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5571,
+  "level": 4,
+  "score": 55.5,
+  "prob": 38.456237077877326,
+  "cp": 16.142540330475462,
+  "rl": 0.75,
+  "stop": 0.27854999899864197,
+  "zone": [
+   0.3899699985980987,
+   0.5
+  ],
+  "bp": 0.5257,
+  "tgt": 0.75,
+  "stp": 0.27854999899864197,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220713007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220713007",
   "grade": "open"
  }
 ]
