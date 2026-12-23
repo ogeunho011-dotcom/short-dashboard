@@ -1,49 +1,5 @@
 [
  {
-  "id": "INLF-1794242045",
-  "ts_kst": "2026-11-10 01:34",
-  "ts_utc": "2026-11-09T16:34:05+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "INLF",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +28.9% · 거래량 평소의 6.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ INLF 장중 급등 포착",
-  "body": "$0.290 (+28.9%) · 정규장 · 레벨 1 · 점수 25\n공매도 물량 대부분 손해 중 · 시장에 도는 주식 640만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +28.9% · 거래량 평소의 6.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.276 지정가(기준가 $0.290의 −5%) · 체결 가능성 약 80% · 손익분기 $0.279\n숏 지지구간 $0.203–$0.290 · 손절 $0.145 · 1차목표 $0.500\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/20)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2903,
-  "level": 1,
-  "score": 24.7,
-  "prob": 30.68705443830464,
-  "cp": 39.093154121438936,
-  "rl": 0.5,
-  "stop": 0.14515000581741333,
-  "zone": [
-   0.20321000814437865,
-   0.29030001163482666
-  ],
-  "bp": 0.2758,
-  "tgt": 0.5,
-  "stp": 0.14515000581741333,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/20)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250102004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250102004",
-  "grade": "hit",
-  "grade_day": 7,
-  "grade_ret": 0.355178091629349,
-  "graded_bars": 7
- },
- {
   "id": "LKFN-fil-0001210212-26-000004",
   "ts_kst": "2026-11-10 01:39",
   "ts_utc": "2026-11-09T16:39:16+00:00",
@@ -85697,5 +85653,47 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241216001",
   "grade": "n/a"
+ },
+ {
+  "id": "ATYR-1798056650",
+  "ts_kst": "2026-12-24 05:10",
+  "ts_utc": "2026-12-23T20:10:50+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "ATYR",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +25.3% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ATYR 장중 급등 포착",
+  "body": "$5.000 (+25.3%) · 정규장 · 레벨 2 · 점수 32\n$7.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 255만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +25.3% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $4.750 지정가(기준가 $5.000의 −5%) · 체결 가능성 약 66% · 손익분기 $4.807\n숏 지지구간 $4.000–$5.000 · 손절 $3.500 · 1차목표 $7.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-29\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 5.0,
+  "level": 2,
+  "score": 31.8,
+  "prob": 45.01661129568107,
+  "cp": 9.066047797876053,
+  "rl": 7.0,
+  "stop": 3.5,
+  "zone": [
+   4.0,
+   5.0
+  ],
+  "bp": 4.75,
+  "tgt": 7.0,
+  "stp": 3.5,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-10-29"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150515001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150515001",
+  "grade": "open"
  }
 ]
