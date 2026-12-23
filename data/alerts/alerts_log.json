@@ -1,47 +1,5 @@
 [
  {
-  "id": "SHMD-1794242955",
-  "ts_kst": "2026-11-10 01:49",
-  "ts_utc": "2026-11-09T16:49:15+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "SHMD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.1% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SHMD 장중 급등 포착",
-  "body": "$2.625 (+22.1%) · 정규장 · 레벨 1 · 점수 7\n$2.75 넘으면 공매도 되사기 압박 ↑ · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +22.1% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $2.494 지정가(기준가 $2.625의 −5%) · 체결 가능성 약 64% · 손익분기 $2.524\n숏 지지구간 $2.000–$2.250 · 손절 $1.750 · 1차목표 $2.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.625,
-  "level": 1,
-  "score": 6.6,
-  "prob": 24.877973930961254,
-  "cp": 28.578544877031096,
-  "rl": 2.75,
-  "stop": 1.75,
-  "zone": [
-   2.0,
-   2.25
-  ],
-  "bp": 2.4937,
-  "tgt": 2.75,
-  "stp": 1.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211213014%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211213014",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": -0.013619040352957574,
-  "graded_bars": 3
- },
- {
   "id": "WCT-1794243109",
   "ts_kst": "2026-11-10 01:51",
   "ts_utc": "2026-11-09T16:51:49+00:00",
@@ -85687,6 +85645,50 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210115011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210115011",
+  "grade": "open"
+ },
+ {
+  "id": "AOMC-1798058754",
+  "ts_kst": "2026-12-24 05:45",
+  "ts_utc": "2026-12-23T20:45:54+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "AOMC",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +29.8% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 AOMC 장중 급등 포착 · 상위 확률 신호",
+  "body": "$11.550 (+29.8%) · 정규장 · 레벨 3 · 점수 52\n공매도 물량 대부분 손해 중, $13.86 넘으면 급등 가능성 ↑ · 시장에 도는 주식 235만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +29.8% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $10.972 지정가(기준가 $11.550의 −5%) · 체결 가능성 약 73% · 손익분기 $11.105\n숏 지지구간 $8.085–$8.085 · 손절 $5.775 · 1차목표 $13.860\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-29\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 11.5499,
+  "level": 3,
+  "score": 51.8,
+  "prob": 53.44827586206896,
+  "cp": 65.95390467218705,
+  "rl": 13.859999656677246,
+  "stop": 5.77495002746582,
+  "zone": [
+   8.084930038452148,
+   8.084930038452148
+  ],
+  "bp": 10.9724,
+  "tgt": 13.859999656677246,
+  "stp": 5.77495002746582,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-10-29"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
