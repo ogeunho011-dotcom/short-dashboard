@@ -2,23 +2,6 @@
  {
   "ticker": "BHB",
   "form": "4",
-  "acc": "0001579604-26-000014",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T20:28:44+00:00",
-  "accepted_kst": "12/22 05:28",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/743367/000157960426000014/0001579604-26-000014-index.htm",
-  "seen_kst": "2026-12-22 05:31"
- },
- {
-  "ticker": "BHB",
-  "form": "4",
   "acc": "0001609077-26-000012",
   "items": "",
   "filed": "2026-12-21",
@@ -8738,5 +8721,22 @@
   "headline": "REYNOLDS DOUGLAS V",
   "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926140492/0001104659-26-140492-index.htm",
   "seen_kst": "2026-12-24 02:38"
+ },
+ {
+  "ticker": "BRNX",
+  "form": "4",
+  "acc": "0001213900-26-132293",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T17:36:58+00:00",
+  "accepted_kst": "12/24 02:36",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $1,669 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Zimmerman Ofir",
+  "url": "https://www.sec.gov/Archives/edgar/data/1901215/000121390026132293/0001213900-26-132293-index.htm",
+  "seen_kst": "2026-12-24 02:40"
  }
 ]
