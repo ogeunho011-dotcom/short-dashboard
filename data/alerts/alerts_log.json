@@ -1,47 +1,5 @@
 [
  {
-  "id": "WLDS-1794242955",
-  "ts_kst": "2026-11-10 01:49",
-  "ts_utc": "2026-11-09T16:49:15+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "WLDS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +26.3% · 거래량 평소의 10.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ WLDS 장중 급등 포착",
-  "body": "$1.705 (+26.3%) · 정규장 · 레벨 1 · 점수 20\n$2.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 288만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +26.3% · 거래량 평소의 10.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.620 지정가(기준가 $1.705의 −5%) · 체결 가능성 약 47% · 손익분기 $1.639\n숏 지지구간 $1.250–$1.500 · 손절 $1.125 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.705,
-  "level": 1,
-  "score": 19.8,
-  "prob": 47.808764940239065,
-  "cp": 7.504627848351441,
-  "rl": 2.5,
-  "stop": 1.125,
-  "zone": [
-   1.25,
-   1.5
-  ],
-  "bp": 1.6198,
-  "tgt": 2.5,
-  "stp": 1.125,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220913005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220913005",
-  "grade": "miss",
-  "grade_day": 7,
-  "grade_ret": -0.3461759530791789,
-  "graded_bars": 7
- },
- {
   "id": "SHMD-1794242955",
   "ts_kst": "2026-11-10 01:49",
   "ts_utc": "2026-11-09T16:49:15+00:00",
@@ -85690,6 +85648,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "VS-1798058611",
+  "ts_kst": "2026-12-24 05:43",
+  "ts_utc": "2026-12-23T20:43:31+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "VS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.0% · 거래량 평소의 35.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ VS 장중 급등 포착",
+  "body": "$0.652 (+23.0%) · 정규장 · 레벨 1 · 점수 22\n$0.750 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 621만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +23.0% · 거래량 평소의 35.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 47%\n추천 매수가 $0.619 지정가(기준가 $0.652의 −5%) · 체결 가능성 약 53% · 손익분기 $0.627\n숏 지지구간 $0.650–$0.652 · 손절 $0.600 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6521,
+  "level": 1,
+  "score": 22.2,
+  "prob": 47.10527980116613,
+  "cp": 30.41294202859492,
+  "rl": 0.75,
+  "stop": 0.5999999999999999,
+  "zone": [
+   0.6499999999999999,
+   0.6521000266075134
+  ],
+  "bp": 0.6195,
+  "tgt": 0.75,
+  "stp": 0.5999999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210115011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210115011",
   "grade": "open"
  }
 ]
