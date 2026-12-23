@@ -1,49 +1,5 @@
 [
  {
-  "id": "OMH-1794236303",
-  "ts_kst": "2026-11-09 23:58",
-  "ts_utc": "2026-11-09T14:58:23+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "OMH",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 OMH 상위 확률 신호",
-  "body": "$31.370 (+325.7%) · 정규장 · 레벨 4 · 점수 58\n공매도 물량 대부분 손해 중, $40.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 236만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $29.802 지정가(기준가 $31.370의 −5%) · 체결 가능성 약 69% · 손익분기 $30.161\n숏 지지구간 $30.000–$31.370 · 손절 $25.000 · 1차목표 $40.000\n⚠ 역분할 2026-08-31\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 31.37,
-  "level": 4,
-  "score": 58.3,
-  "prob": 53.04215739359611,
-  "cp": 54.62642875005466,
-  "rl": 40.0,
-  "stop": 25.0,
-  "zone": [
-   30.0,
-   31.3700008392334
-  ],
-  "bp": 29.8015,
-  "tgt": 40.0,
-  "stp": 25.0,
-  "penalties": [
-   "역분할 2026-08-31"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230320002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230320002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.20906024864520245,
-  "graded_bars": 1
- },
- {
   "id": "CKX-1794236303",
   "ts_kst": "2026-11-09 23:58",
   "ts_utc": "2026-11-09T14:58:23+00:00",
@@ -85730,6 +85686,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140626001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140626001",
+  "grade": "open"
+ },
+ {
+  "id": "JUNS-1798053337",
+  "ts_kst": "2026-12-24 04:15",
+  "ts_utc": "2026-12-23T19:15:37+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "JUNS",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 14k (당일 평균 5.8배)"
+  ],
+  "title": "🚀 JUNS 거래량 급증",
+  "body": "$2.990 (+5.7%) · 정규장 · 레벨 3 · 점수 42\n$3.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 132만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 5분 거래량 14k (당일 평균 5.8배)\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $2.841 지정가(기준가 $2.990의 −5%) · 체결 가능성 약 80% · 손익분기 $2.875\n숏 지지구간 $2.500–$2.990 · 손절 $2.250 · 1차목표 $3.500\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.99,
+  "level": 3,
+  "score": 41.5,
+  "prob": 25.252525252525253,
+  "cp": 44.84204974069965,
+  "rl": 3.5,
+  "stop": 2.25,
+  "zone": [
+   2.5,
+   2.990000009536743
+  ],
+  "bp": 2.8405,
+  "tgt": 3.5,
+  "stp": 2.25,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241203001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241203001",
   "grade": "open"
  }
 ]
