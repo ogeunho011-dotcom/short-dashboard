@@ -1,47 +1,5 @@
 [
  {
-  "id": "BRLS-1794235862",
-  "ts_kst": "2026-11-09 23:51",
-  "ts_utc": "2026-11-09T14:51:02+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "BRLS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.3% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BRLS 장중 급등 포착",
-  "body": "$1.090 (+20.3%) · 정규장 · 레벨 2 · 점수 37\n$1.30 넘으면 공매도 되사기 압박 ↑ · $1 다시 회복 · 갭 상승 후 밀리는 중\n• 전일 대비 +20.3% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 23%\n추천 매수가 $1.036 지정가(기준가 $1.090의 −5%) · 체결 가능성 약 68% · 손익분기 $1.048\n숏 지지구간 $0.800–$0.902 · 손절 $0.750 · 1차목표 $1.300\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.09,
-  "level": 2,
-  "score": 37.0,
-  "prob": 22.97560080384514,
-  "cp": 34.67478340641112,
-  "rl": 1.2999999999999998,
-  "stop": 0.75,
-  "zone": [
-   0.8,
-   0.9015000116825104
-  ],
-  "bp": 1.0355,
-  "tgt": 1.2999999999999998,
-  "stp": 0.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211006007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211006007",
-  "grade": "miss",
-  "grade_day": 7,
-  "grade_ret": -0.3179266055045872,
-  "graded_bars": 7
- },
- {
   "id": "HOLO-1794236009",
   "ts_kst": "2026-11-09 23:53",
   "ts_utc": "2026-11-09T14:53:29+00:00",
@@ -85733,5 +85691,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250513001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250513001",
   "grade": "open"
+ },
+ {
+  "id": "NCT-1798050470",
+  "ts_kst": "2026-12-24 03:27",
+  "ts_utc": "2026-12-23T18:27:50+00:00",
+  "date_et": "2026-12-23",
+  "session": "regular",
+  "ticker": "NCT",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.4% · 거래량 평소의 4.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ NCT 장중 급등 포착",
+  "body": "$8.710 (+23.4%) · 정규장 · 레벨 2 · 점수 31\n오늘 거래량 평소의 4배 이상, 관심 급증 · 한 달 고점 돌파\n• 전일 대비 +23.4% · 거래량 평소의 4.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $8.275 지정가(기준가 $8.710의 −5%) · 체결 가능성 약 76% · 손익분기 $8.374\n숏 지지구간 $6.097–$8.710 · 손절 $4.355 · 1차목표 $20.000\n⚠ 역분할 2026-11-16\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 8.71,
+  "level": 2,
+  "score": 30.6,
+  "prob": 38.456237077877326,
+  "cp": 39.065835869416524,
+  "rl": 20.0,
+  "stop": 4.355000019073486,
+  "zone": [
+   6.09700002670288,
+   8.710000038146973
+  ],
+  "bp": 8.2745,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 2026-11-16"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250328003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250328003",
+  "grade": "n/a"
  }
 ]
