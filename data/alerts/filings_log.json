@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "SPB",
-  "form": "8-K",
-  "acc": "0000109177-26-000048",
-  "items": "5.02,9.01",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T21:00:18+00:00",
-  "accepted_kst": "12/22 06:00",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory On December 21, 2026, the Board of Di",
-  "url": "https://www.sec.gov/Archives/edgar/data/109177/000010917726000048/0000109177-26-000048-index.htm",
-  "seen_kst": "2026-12-22 06:34"
- },
- {
   "ticker": "GRAN",
   "form": "6-K",
   "acc": "0001213900-26-131338",
@@ -8741,5 +8724,22 @@
   "headline": "Kunz Hans Rudolf",
   "url": "https://www.sec.gov/Archives/edgar/data/2027360/000149315226058094/0001493152-26-058094-index.htm",
   "seen_kst": "2026-12-24 04:31"
+ },
+ {
+  "ticker": "RCT",
+  "form": "4",
+  "acc": "0001493152-26-058093",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T19:30:05+00:00",
+  "accepted_kst": "12/24 04:30",
+  "polarity": "neutral",
+  "label": "내부자 매수 신고 금액 이상 — 제외 (주당 $3.50 시세($0.69~$1.68) 밖)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Senn Nikolaus Beat",
+  "url": "https://www.sec.gov/Archives/edgar/data/2027360/000149315226058093/0001493152-26-058093-index.htm",
+  "seen_kst": "2026-12-24 04:33"
  }
 ]
