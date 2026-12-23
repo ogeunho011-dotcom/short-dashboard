@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "MTLS",
-  "form": "6-K",
-  "acc": "0001104659-26-139597",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T21:01:15+00:00",
-  "accepted_kst": "12/22 06:01",
-  "polarity": "pos",
-  "label": "자사주 매입",
-  "cats": [
-   "자사주 매입"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "MATERIALISE SHARE-BUY BACK PROGRAM Leuven – 21 December 2026 – 22h00 CET Regulated information 1 Materialise reports on the progress of its share buy-back progr",
-  "url": "https://www.sec.gov/Archives/edgar/data/1091223/000110465926139597/0001104659-26-139597-index.htm",
-  "seen_kst": "2026-12-22 06:34"
- },
- {
   "ticker": "LGHL",
   "form": "6-K",
   "acc": "0001213900-26-131342",
@@ -8741,5 +8722,25 @@
   "headline": "Item 1.01. Entry into a Material Definitive Agreement. On December 23, 2026, Anteris Aus Operations Pty Ltd (“AAOPL”), a wholly owned subsidiary of Anteris Tech",
   "url": "https://www.sec.gov/Archives/edgar/data/2011514/000114036126049431/0001140361-26-049431-index.htm",
   "seen_kst": "2026-12-24 04:45"
+ },
+ {
+  "ticker": "DOMH",
+  "form": "8-K",
+  "acc": "0001213900-26-132386",
+  "items": "3.01",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T19:45:24+00:00",
+  "accepted_kst": "12/24 04:45",
+  "polarity": "neg",
+  "label": "역분할",
+  "cats": [],
+  "negs": [
+   "역분할",
+   "상장 유지 기준 미달·상폐 위험"
+  ],
+  "strength": 0,
+  "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 23, 2026, Dominari Holdings Inc. (the",
+  "url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026132386/0001213900-26-132386-index.htm",
+  "seen_kst": "2026-12-24 04:48"
  }
 ]
