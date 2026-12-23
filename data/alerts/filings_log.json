@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "WCCB",
-  "form": "4",
-  "acc": "0002105965-26-000055",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T20:22:51+00:00",
-  "accepted_kst": "12/22 05:22",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2105965/000210596526000055/0002105965-26-000055-index.htm",
-  "seen_kst": "2026-12-22 05:26"
- },
- {
   "ticker": "BRNX",
   "form": "4",
   "acc": "0001213900-26-131304",
@@ -8734,5 +8717,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1806904/000121390026132267/0001213900-26-132267-index.htm",
   "seen_kst": "2026-12-24 02:15"
+ },
+ {
+  "ticker": "PHAR",
+  "form": "6-K",
+  "acc": "0001828316-26-000057",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T17:29:32+00:00",
+  "accepted_kst": "12/24 02:29",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "to this Report on Form 6-K is a press release of Pharming Group N.V., or the Company, dated December 23, 2026. EXHIBIT INDEX Exhibit No. Description 99.1 Pharmi",
+  "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000057/0001828316-26-000057-index.htm",
+  "seen_kst": "2026-12-24 02:30"
  }
 ]
