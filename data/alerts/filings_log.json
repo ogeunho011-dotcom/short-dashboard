@@ -2,23 +2,6 @@
  {
   "ticker": "WCCB",
   "form": "4",
-  "acc": "0002105965-26-000054",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T20:21:37+00:00",
-  "accepted_kst": "12/22 05:21",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2105965/000210596526000054/0002105965-26-000054-index.htm",
-  "seen_kst": "2026-12-22 05:24"
- },
- {
-  "ticker": "WCCB",
-  "form": "4",
   "acc": "0002105965-26-000055",
   "items": "",
   "filed": "2026-12-21",
@@ -8732,5 +8715,24 @@
   "headline": "Carson, LLC",
   "url": "https://www.sec.gov/Archives/edgar/data/1089872/000216208226000010/0002162082-26-000010-index.htm",
   "seen_kst": "2026-12-24 01:45"
+ },
+ {
+  "ticker": "EZGO",
+  "form": "424B5",
+  "acc": "0001213900-26-132267",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T17:14:05+00:00",
+  "accepted_kst": "12/24 02:14",
+  "polarity": "neg",
+  "label": "증자 서류(424B5)",
+  "cats": [],
+  "negs": [
+   "증자 서류"
+  ],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1806904/000121390026132267/0001213900-26-132267-index.htm",
+  "seen_kst": "2026-12-24 02:15"
  }
 ]
