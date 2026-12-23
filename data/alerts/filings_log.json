@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "TURB",
-  "form": "6-K",
-  "acc": "0001213900-26-131339",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T21:00:54+00:00",
-  "accepted_kst": "12/22 06:00",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Entry into a Material Definitive Agreement On December 16, 2026, Turbo Energy, S.A. (the “Company”) entered into a Contribution in Kind and Share Subscription A",
-  "url": "https://www.sec.gov/Archives/edgar/data/1963439/000121390026131339/0001213900-26-131339-index.htm",
-  "seen_kst": "2026-12-22 06:34"
- },
- {
   "ticker": "MTLS",
   "form": "6-K",
   "acc": "0001104659-26-139597",
@@ -8741,5 +8724,22 @@
   "headline": "Item 8.01. Other Events. As previously disclosed, on December 8, 2026, the Company received a letter from The Nasdaq Stock Market LLC (“Nasdaq”) regarding the C",
   "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058101/0001493152-26-058101-index.htm",
   "seen_kst": "2026-12-24 04:43"
+ },
+ {
+  "ticker": "AVR",
+  "form": "8-K",
+  "acc": "0001140361-26-049431",
+  "items": "1.01,9.01",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T19:42:59+00:00",
+  "accepted_kst": "12/24 04:42",
+  "polarity": "neutral",
+  "label": "중요 계약",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 1.01. Entry into a Material Definitive Agreement. On December 23, 2026, Anteris Aus Operations Pty Ltd (“AAOPL”), a wholly owned subsidiary of Anteris Tech",
+  "url": "https://www.sec.gov/Archives/edgar/data/2011514/000114036126049431/0001140361-26-049431-index.htm",
+  "seen_kst": "2026-12-24 04:45"
  }
 ]
