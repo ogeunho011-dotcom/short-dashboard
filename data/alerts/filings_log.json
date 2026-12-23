@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "LGHL",
-  "form": "6-K",
-  "acc": "0001213900-26-131342",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T21:01:24+00:00",
-  "accepted_kst": "12/22 06:01",
-  "polarity": "neg",
-  "label": "파산·청산",
-  "cats": [],
-  "negs": [
-   "파산·청산"
-  ],
-  "strength": 0,
-  "headline": "Departure and Appointment of Director On December 17, 2026, Mr. Tak Wing Lo resigned as an independent director (Class II) of the board of directors (the “Board",
-  "url": "https://www.sec.gov/Archives/edgar/data/1806524/000121390026131342/0001213900-26-131342-index.htm",
-  "seen_kst": "2026-12-22 06:34"
- },
- {
   "ticker": "PRZO",
   "form": "6-K",
   "acc": "0001185185-26-006174",
@@ -8742,5 +8723,22 @@
   "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 23, 2026, Dominari Holdings Inc. (the",
   "url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026132386/0001213900-26-132386-index.htm",
   "seen_kst": "2026-12-24 04:48"
+ },
+ {
+  "ticker": "CLNN",
+  "form": "4",
+  "acc": "0001437749-26-040664",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T20:05:31+00:00",
+  "accepted_kst": "12/24 05:05",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040664/0001437749-26-040664-index.htm",
+  "seen_kst": "2026-12-24 05:08"
  }
 ]
