@@ -1,48 +1,5 @@
 [
  {
-  "id": "ETOR-fil-0001213900-26-117735",
-  "ts_kst": "2026-11-10 21:03",
-  "ts_utc": "2026-11-10T12:03:26+00:00",
-  "date_et": "2026-11-10",
-  "session": "filing",
-  "ticker": "ETOR",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "6-K 자사주 매입"
-  ],
-  "title": "📢 ETOR 호재 공시",
-  "body": "6-K · 자사주 매입 (11/10 21:00 KST)\nETORO REPORTS THIRD QUARTER 2026 RESULTS Funded accounts grew by 18% year-over-year to 4.39 million Announced $250 million share repurchase \n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250514002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250514002",
-  "grade": "n/a",
-  "filing": {
-   "form": "6-K",
-   "acc": "0001213900-26-117735",
-   "items": "",
-   "label": "자사주 매입",
-   "cats": [
-    "자사주 매입"
-   ],
-   "strength": 4,
-   "headline": "ETORO REPORTS THIRD QUARTER 2026 RESULTS Funded accounts grew by 18% year-over-year to 4.39 million Announced $250 million share repurchase program New York – N",
-   "url": "https://www.sec.gov/Archives/edgar/data/1493318/000121390026117735/0001213900-26-117735-index.htm",
-   "accepted_kst": "11/10 21:00",
-   "polarity": "pos"
-  }
- },
- {
   "id": "IRD-fil-0001628280-26-072493",
   "ts_kst": "2026-11-10 21:03",
   "ts_utc": "2026-11-10T12:03:26+00:00",
@@ -85581,6 +85538,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201111002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201111002",
+  "grade": "open"
+ },
+ {
+  "id": "RFL-1798134843",
+  "ts_kst": "2026-12-25 02:54",
+  "ts_utc": "2026-12-24T17:54:03+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "RFL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +37.1% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ RFL 장중 급등 포착",
+  "body": "$0.850 (+37.1%) · 정규장 · 레벨 1 · 점수 19\n$0.900 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +37.1% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 39%\n추천 매수가 $0.807 지정가(기준가 $0.850의 −5%) · 체결 가능성 약 68% · 손익분기 $0.817\n숏 지지구간 $0.500–$0.622 · 손절 $0.425 · 1차목표 $0.900\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.8499,
+  "level": 1,
+  "score": 19.0,
+  "prob": 38.8663967611336,
+  "cp": 26.784709652643414,
+  "rl": 0.8999999999999999,
+  "stop": 0.4249500036239624,
+  "zone": [
+   0.5,
+   0.6224650025367737
+  ],
+  "bp": 0.8074,
+  "tgt": 0.8999999999999999,
+  "stp": 0.4249500036239624,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
