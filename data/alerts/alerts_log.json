@@ -1,49 +1,5 @@
 [
  {
-  "id": "DCTH-1794255479",
-  "ts_kst": "2026-11-10 05:17",
-  "ts_utc": "2026-11-09T20:17:59+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "DCTH",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +32.5% · 거래량 평소의 8.2배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DCTH 장중 급등 포착",
-  "body": "$19.790 (+32.5%) · 정규장 · 레벨 2 · 점수 39\n공매도 물량 대부분 손해 중, $20.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 8배 이상, 관심 급증\n• 전일 대비 +32.5% · 거래량 평소의 8.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $18.801 지정가(기준가 $19.790의 −5%) · 체결 가능성 약 25% · 손익분기 $19.027\n숏 지지구간 $18.000–$18.627 · 손절 $17.750 · 1차목표 $20.000\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 19.79,
-  "level": 2,
-  "score": 39.2,
-  "prob": 53.44827586206896,
-  "cp": 71.78000305175782,
-  "rl": 20.0,
-  "stop": 17.75,
-  "zone": [
-   18.0,
-   18.62650032043457
-  ],
-  "bp": 18.8005,
-  "tgt": 20.0,
-  "stp": 17.75,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200501001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200501001",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 0.006127348604438426,
-  "graded_bars": 5
- },
- {
   "id": "TLS-1794255690",
   "ts_kst": "2026-11-10 05:21",
   "ts_utc": "2026-11-09T20:21:30+00:00",
@@ -85683,6 +85639,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150515001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150515001",
+  "grade": "open"
+ },
+ {
+  "id": "EOSE-1798127180",
+  "ts_kst": "2026-12-25 00:46",
+  "ts_utc": "2026-12-24T15:46:20+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "EOSE",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.3% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ EOSE 장중 급등 포착",
+  "body": "$1.695 (+15.3%) · 정규장 · 레벨 1 · 점수 7\n$2.00 넘으면 공매도 되사기 압박 ↑\n• 전일 대비 +15.3% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 50%\n추천 매수가 $1.610 지정가(기준가 $1.695의 −5%) · 체결 가능성 약 61% · 손익분기 $1.630\n숏 지지구간 $1.500–$1.695 · 손절 $1.250 · 1차목표 $2.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.695,
+  "level": 1,
+  "score": 7.4,
+  "prob": 49.61495097083853,
+  "cp": 39.07983352486585,
+  "rl": 2.0,
+  "stop": 1.25,
+  "zone": [
+   1.5,
+   1.6950000524520874
+  ],
+  "bp": 1.6103,
+  "tgt": 2.0,
+  "stp": 1.25,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201117002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201117002",
   "grade": "open"
  }
 ]
