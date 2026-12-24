@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "OPTU",
-  "form": "SCHEDULE 13G/A",
-  "acc": "0001213900-26-131511",
-  "items": "",
-  "filed": "2026-12-21",
-  "accepted": "2026-12-21T23:58:36+00:00",
-  "accepted_kst": "12/22 08:58",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026131511/0001213900-26-131511-index.htm",
-  "seen_kst": "2026-12-23 03:37"
- },
- {
   "ticker": "CHMG",
   "form": "4",
   "acc": "0001762855-26-000014",
@@ -8768,5 +8751,24 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1782303/000213619226000002/0002136192-26-000002-index.htm",
   "seen_kst": "2026-12-25 00:41"
+ },
+ {
+  "ticker": "WTF",
+  "form": "F-1",
+  "acc": "0001140361-26-049474",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T22:18:08+00:00",
+  "accepted_kst": "12/24 07:18",
+  "polarity": "neg",
+  "label": "증자 서류(F-1)",
+  "cats": [],
+  "negs": [
+   "증자 서류"
+  ],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1987363/000114036126049474/0001140361-26-049474-index.htm",
+  "seen_kst": "2026-12-25 02:21"
  }
 ]
