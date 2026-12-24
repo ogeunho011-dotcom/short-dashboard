@@ -1,49 +1,5 @@
 [
  {
-  "id": "TLS-1794255690",
-  "ts_kst": "2026-11-10 05:21",
-  "ts_utc": "2026-11-09T20:21:30+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "TLS",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +44.0% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 TLS 장중 급등 포착 · 상위 확률 신호",
-  "body": "$6.920 (+44.0%) · 정규장 · 레벨 3 · 점수 41\n공매도 물량 대부분 손해 중, $7.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +44.0% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $6.574 지정가(기준가 $6.920의 −5%) · 체결 가능성 약 48% · 손익분기 $6.653\n숏 지지구간 $6.000–$6.322 · 손절 $5.750 · 1차목표 $7.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 6.92,
-  "level": 3,
-  "score": 41.0,
-  "prob": 53.44827586206896,
-  "cp": 67.13809596470425,
-  "rl": 7.0,
-  "stop": 5.75,
-  "zone": [
-   6.0,
-   6.322000026702881
-  ],
-  "bp": 6.574,
-  "tgt": 7.0,
-  "stp": 5.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201119006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201119006",
-  "grade": "hit",
-  "grade_day": 6,
-  "grade_ret": 0.012063589327597218,
-  "graded_bars": 6
- },
- {
   "id": "UG-1794255690",
   "ts_kst": "2026-11-10 05:21",
   "ts_utc": "2026-11-09T20:21:30+00:00",
@@ -76267,10 +76223,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.08958823704719543,
+  "graded_bars": 2
  },
  {
   "id": "SIF-1797954680",
@@ -85678,6 +85634,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201117002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201117002",
+  "grade": "open"
+ },
+ {
+  "id": "RFL-1798127331",
+  "ts_kst": "2026-12-25 00:48",
+  "ts_utc": "2026-12-24T15:48:51+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "RFL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +26.2% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ RFL 장중 급등 포착",
+  "body": "$0.782 (+26.2%) · 정규장 · 레벨 1 · 점수 8\n$0.900 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 전일 대비 +26.2% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 19%\n추천 매수가 $0.743 지정가(기준가 $0.782의 −5%) · 체결 가능성 약 70% · 손익분기 $0.752\n숏 지지구간 $0.500–$0.600 · 손절 $0.400 · 1차목표 $0.900\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.7825,
+  "level": 1,
+  "score": 7.8,
+  "prob": 18.993839835728956,
+  "cp": 21.643854942483003,
+  "rl": 0.8999999999999999,
+  "stop": 0.4,
+  "zone": [
+   0.5,
+   0.6
+  ],
+  "bp": 0.7433,
+  "tgt": 0.8999999999999999,
+  "stp": 0.4,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
