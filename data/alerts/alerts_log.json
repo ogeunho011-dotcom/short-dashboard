@@ -1,47 +1,5 @@
 [
  {
-  "id": "UG-1794255690",
-  "ts_kst": "2026-11-10 05:21",
-  "ts_utc": "2026-11-09T20:21:30+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "UG",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +26.5% · 거래량 평소의 5.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ UG 장중 급등 포착",
-  "body": "$8.485 (+26.5%) · 정규장 · 레벨 2 · 점수 27\n공매도 물량 대부분 손해 중, $8.60 넘으면 급등 가능성 ↑ · 시장에 도는 주식 459만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +26.5% · 거래량 평소의 5.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $8.061 지정가(기준가 $8.485의 −5%) · 체결 가능성 약 29% · 손익분기 $8.158\n숏 지지구간 $7.600–$7.910 · 손절 $7.500 · 1차목표 $8.600\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 8.485,
-  "level": 2,
-  "score": 26.8,
-  "prob": 53.44827586206896,
-  "cp": 79.14865016077036,
-  "rl": 8.599999999999993,
-  "stop": 7.4999999999999964,
-  "zone": [
-   7.599999999999996,
-   7.909749879837033
-  ],
-  "bp": 8.0607,
-  "tgt": 8.599999999999993,
-  "stp": 7.4999999999999964,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19920317011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19920317011",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.07384679744183209,
-  "graded_bars": 2
- },
- {
   "id": "FJET-1794256297",
   "ts_kst": "2026-11-10 05:31",
   "ts_utc": "2026-11-09T20:31:37+00:00",
@@ -85676,6 +85634,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "OGI-1798128086",
+  "ts_kst": "2026-12-25 01:01",
+  "ts_utc": "2026-12-24T16:01:26+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "OGI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +19.2% · 거래량 평소의 6.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ OGI 장중 급등 포착",
+  "body": "$0.613 (+19.2%) · 정규장 · 레벨 1 · 점수 20\n$0.650 넘으면 공매도 되사기 압박 ↑ · 최근 회사 공시 있음 · $1 미만, 상장폐지 주의\n• 전일 대비 +19.2% · 거래량 평소의 6.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.582 지정가(기준가 $0.613의 −5%) · 체결 가능성 약 49% · 손익분기 $0.589\n숏 지지구간 $0.500–$0.550 · 손절 $0.450 · 1차목표 $0.650\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6125,
+  "level": 1,
+  "score": 19.7,
+  "prob": 48.199730561058104,
+  "cp": 60.238562106847986,
+  "rl": 0.6500000000000001,
+  "stop": 0.45,
+  "zone": [
+   0.5,
+   0.55
+  ],
+  "bp": 0.5819,
+  "tgt": 0.6500000000000001,
+  "stp": 0.45,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190521002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190521002",
   "grade": "open"
  }
 ]
