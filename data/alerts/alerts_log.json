@@ -1,91 +1,5 @@
 [
  {
-  "id": "CIGL-1794314745",
-  "ts_kst": "2026-11-10 21:45",
-  "ts_utc": "2026-11-10T12:45:45+00:00",
-  "date_et": "2026-11-10",
-  "session": "pre",
-  "ticker": "CIGL",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "5분 +13.0% 급변 · 전일 대비 +12.7% — 추격 매수 주의"
-  ],
-  "title": "⚡ CIGL 장중 급등 포착",
-  "body": "$0.218 (+12.7%) · 프리마켓 · 레벨 2 · 점수 31\n$1 미만, 상장폐지 주의\n• 5분 +13.0% 급변 · 전일 대비 +12.7% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 19%\n추천 매수가 $0.211 지정가(20일선, 기준가 대비 -3.0%) · 체결 가능성 약 75% · 손익분기 $0.214\n숏 지지구간 $0.200–$0.218 · 손절 $0.150 · 1차목표 $0.350\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2176,
-  "level": 2,
-  "score": 30.9,
-  "prob": 18.993839835728956,
-  "cp": 2.9703799323349376,
-  "rl": 0.35,
-  "stop": 0.15000000000000002,
-  "zone": [
-   0.2,
-   0.2176
-  ],
-  "bp": 0.211,
-  "tgt": 0.35,
-  "stp": 0.15000000000000002,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250422002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250422002",
-  "grade": "hit",
-  "grade_day": 9,
-  "grade_ret": 0.29822794117647056,
-  "graded_bars": 9
- },
- {
-  "id": "CIIT-1794315044",
-  "ts_kst": "2026-11-10 21:50",
-  "ts_utc": "2026-11-10T12:50:44+00:00",
-  "date_et": "2026-11-10",
-  "session": "pre",
-  "ticker": "CIIT",
-  "types": [
-   "pregap"
-  ],
-  "msgs": [
-   "프리마켓 갭 +22.5%"
-  ],
-  "title": "🚀 CIIT 프리마켓 갭",
-  "body": "$2.787 (+22.5%) · 프리마켓 · 레벨 3 · 점수 43\n공매도 물량 대부분 손해 중, $2.80 넘으면 급등 가능성 ↑ · 시장에 도는 주식 118만 주뿐이라 쉽게 크게 움직임\n• 프리마켓 갭 +22.5%\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $2.647 지정가(기준가 $2.787의 −5%) · 체결 가능성 약 57% · 손익분기 $2.679\n숏 지지구간 $2.750–$2.787 · 손절 $2.500 · 1차목표 $2.800\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.7868,
-  "level": 3,
-  "score": 43.0,
-  "prob": 47.808764940239065,
-  "cp": 58.46184297108296,
-  "rl": 2.8,
-  "stop": 2.5,
-  "zone": [
-   2.75,
-   2.7868
-  ],
-  "bp": 2.6475,
-  "tgt": 3.25,
-  "stp": 2.5,
-  "penalties": [
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250410002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250410002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.18785733766694035,
-  "graded_bars": 1
- },
- {
   "id": "CAN-fil-0001104659-26-124805",
   "ts_kst": "2026-11-10 21:50",
   "ts_utc": "2026-11-10T12:50:45+00:00",
@@ -85560,6 +85474,89 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190521002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190521002",
+  "grade": "open"
+ },
+ {
+  "id": "EVAX-1798137598",
+  "ts_kst": "2026-12-25 03:39",
+  "ts_utc": "2026-12-24T18:39:58+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "EVAX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.5% · 거래량 평소의 4.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ EVAX 장중 급등 포착",
+  "body": "$2.150 (+17.5%) · 정규장 · 레벨 2 · 점수 25\n$2.50 넘으면 공매도 되사기 압박 ↑ · 갭 상승 후 버티는 중 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +17.5% · 거래량 평소의 4.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 42%\n추천 매수가 $2.013 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -6.4%) · 체결 가능성 약 49% · 손익분기 $2.037\n숏 지지구간 $2.000–$2.150 · 손절 $1.875 · 1차목표 $2.500\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.15,
+  "level": 2,
+  "score": 25.1,
+  "prob": 41.509433962264154,
+  "cp": 20.316077701265673,
+  "rl": 2.5,
+  "stop": 1.875,
+  "zone": [
+   2.0,
+   2.15
+  ],
+  "bp": 2.0131,
+  "tgt": 2.5,
+  "stp": 1.875,
+  "penalties": [
+   "희석 위험 65/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210204006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210204006",
+  "grade": "open"
+ },
+ {
+  "id": "GPUS-1798137598",
+  "ts_kst": "2026-12-25 03:39",
+  "ts_utc": "2026-12-24T18:39:58+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "GPUS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.2% · 거래량 평소의 11.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ GPUS 장중 급등 포착",
+  "body": "$0.127 (+15.2%) · 정규장 · 레벨 2 · 점수 28\n$0.140 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 10배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +15.2% · 거래량 평소의 11.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.120 지정가(기준가 $0.127의 −5%) · 체결 가능성 약 73% · 손익분기 $0.122\n숏 지지구간 $0.120–$0.127 · 손절 $0.100 · 1차목표 $0.140\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 12/03)\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.1267,
+  "level": 2,
+  "score": 28.3,
+  "prob": 38.456237077877326,
+  "cp": 17.741119214226522,
+  "rl": 0.14,
+  "stop": 0.1,
+  "zone": [
+   0.12000000000000001,
+   0.1267
+  ],
+  "bp": 0.1204,
+  "tgt": 0.14,
+  "stp": 0.1,
+  "penalties": [
+   "424B 증자 설명서 1건 (30일 내, 최근 12/03)",
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
