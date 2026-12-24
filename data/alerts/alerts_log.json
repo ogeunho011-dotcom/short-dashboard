@@ -1,48 +1,5 @@
 [
  {
-  "id": "MYO-fil-0001193125-26-453593",
-  "ts_kst": "2026-11-10 06:33",
-  "ts_utc": "2026-11-09T21:33:57+00:00",
-  "date_et": "2026-11-09",
-  "session": "filing",
-  "ticker": "MYO",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 실적 호조·가이던스 상향"
-  ],
-  "title": "📢 MYO 호재 공시",
-  "body": "8-K · 실적 호조·가이던스 상향 (11/10 06:10 KST)\nMyomo Reports Third Quarter 2026 Financial and Operating Results Record revenue of $12.3 million, increased 22% year over year Progress on f\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20170609002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20170609002",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001193125-26-453593",
-   "items": "2.02,9.01",
-   "label": "실적 호조·가이던스 상향",
-   "cats": [
-    "실적 호조·가이던스 상향"
-   ],
-   "strength": 4,
-   "headline": "Myomo Reports Third Quarter 2026 Financial and Operating Results Record revenue of $12.3 million, increased 22% year over year Progress on four success pillars,",
-   "url": "https://www.sec.gov/Archives/edgar/data/1369290/000119312526453593/0001193125-26-453593-index.htm",
-   "accepted_kst": "11/10 06:10",
-   "polarity": "pos"
-  }
- },
- {
   "id": "CCAP-fil-0001193125-26-453594",
   "ts_kst": "2026-11-10 06:33",
   "ts_utc": "2026-11-09T21:33:57+00:00",
@@ -85659,6 +85616,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161129001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161129001",
+  "grade": "open"
+ },
+ {
+  "id": "MBIO-1798132118",
+  "ts_kst": "2026-12-25 02:08",
+  "ts_utc": "2026-12-24T17:08:38+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "MBIO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +18.3% · 거래량 평소의 11.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ MBIO 장중 급등 포착",
+  "body": "$0.204 (+18.3%) · 정규장 · 레벨 2 · 점수 35\n$0.240 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 9배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +18.3% · 거래량 평소의 11.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.203 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -0.3%) · 체결 가능성 약 85% · 손익분기 $0.205\n숏 지지구간 $0.180–$0.200 · 손절 $0.160 · 1차목표 $0.240\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.2035,
+  "level": 2,
+  "score": 34.7,
+  "prob": 38.456237077877326,
+  "cp": 22.93297583611202,
+  "rl": 0.23999999999999996,
+  "stop": 0.16,
+  "zone": [
+   0.18,
+   0.19999999999999998
+  ],
+  "bp": 0.203,
+  "tgt": 0.23999999999999996,
+  "stp": 0.16,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230404002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230404002",
   "grade": "open"
  }
 ]
