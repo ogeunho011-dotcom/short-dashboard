@@ -1,91 +1,5 @@
 [
  {
-  "id": "SNT-1794257352",
-  "ts_kst": "2026-11-10 05:49",
-  "ts_utc": "2026-11-09T20:49:12+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "SNT",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 SNT 상위 확률 신호",
-  "body": "$2.380 (+25.3%) · 정규장 · 레벨 3 · 점수 42\n공매도 물량 대부분 손해 중, $2.50 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.261 지정가(기준가 $2.380의 −5%) · 체결 가능성 약 52% · 손익분기 $2.288\n숏 지지구간 $2.200–$2.263 · 손절 $2.150 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.3801,
-  "level": 3,
-  "score": 41.7,
-  "prob": 52.91666666666666,
-  "cp": 58.22052276437711,
-  "rl": 2.500000000000001,
-  "stop": 2.1500000000000012,
-  "zone": [
-   2.200000000000001,
-   2.2630350041389473
-  ],
-  "bp": 2.2611,
-  "tgt": 2.500000000000001,
-  "stp": 2.1500000000000012,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210930012%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210930012",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.019188017310197265,
-  "graded_bars": 2
- },
- {
-  "id": "BDMD-1794257805",
-  "ts_kst": "2026-11-10 05:56",
-  "ts_utc": "2026-11-09T20:56:45+00:00",
-  "date_et": "2026-11-09",
-  "session": "regular",
-  "ticker": "BDMD",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 1,987k (당일 평균 552.8배)"
-  ],
-  "title": "🚀 BDMD 거래량 급증",
-  "body": "$0.112 (+26.2%) · 정규장 · 레벨 3 · 점수 52\n오늘 거래량 평소의 3배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 5분 거래량 1,987k (당일 평균 552.8배)\n10일 내 셋업 성공 확률(보정): 33%\n추천 매수가 $0.107 지정가(기준가 $0.112의 −5%) · 체결 가능성 약 85% · 손익분기 $0.108\n숏 지지구간 $0.079–$0.100 · 손절 $0.056 · 1차목표 $0.200\n⚠ 희석 위험 70/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.1123,
-  "level": 3,
-  "score": 52.4,
-  "prob": 33.1858407079646,
-  "cp": 5.528079573034848,
-  "rl": 0.2,
-  "stop": 0.05615000054240227,
-  "zone": [
-   0.07861000075936317,
-   0.1
-  ],
-  "bp": 0.1067,
-  "tgt": 0.2,
-  "stp": 0.05615000054240227,
-  "penalties": [
-   "희석 위험 70/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211213015%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211213015",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.25444169022245056,
-  "graded_bars": 10
- },
- {
   "id": "CMCO-fil-0001628280-26-072106",
   "ts_kst": "2026-11-10 05:56",
   "ts_utc": "2026-11-09T20:56:47+00:00",
@@ -85666,6 +85580,88 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241023006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241023006",
+  "grade": "open"
+ },
+ {
+  "id": "DFSC-1798129141",
+  "ts_kst": "2026-12-25 01:19",
+  "ts_utc": "2026-12-24T16:19:01+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "DFSC",
+  "types": [
+   "prob",
+   "cover"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "커버 압력 82/100"
+  ],
+  "title": "🚀 DFSC 상위 확률 신호 · 커버 압력",
+  "body": "$10.270 (+5.5%) · 정규장 · 레벨 3 · 점수 40\n공매도 물량 대부분 손해 중 · 시장에 도는 주식 51만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 82/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $9.757 지정가(기준가 $10.270의 −5%) · 체결 가능성 약 69% · 손익분기 $9.874\n숏 지지구간 $6.500–$7.025 · 손절 $6.250\n⚠ 역분할 2026-11-16\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 10.27,
+  "level": 3,
+  "score": 40.5,
+  "prob": 52.91666666666666,
+  "cp": 82.0,
+  "rl": 10.270000457763672,
+  "stop": 6.25,
+  "zone": [
+   6.5,
+   7.025
+  ],
+  "bp": 9.7565,
+  "tgt": 11.810500526428221,
+  "stp": 6.25,
+  "penalties": [
+   "역분할 2026-11-16"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221207001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221207001",
+  "grade": "open"
+ },
+ {
+  "id": "DSC-1798129141",
+  "ts_kst": "2026-12-25 01:19",
+  "ts_utc": "2026-12-24T16:19:01+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "DSC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.2% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ DSC 장중 급등 포착",
+  "body": "$1.840 (+17.2%) · 정규장 · 레벨 1 · 점수 19\n$2.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 916만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +17.2% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.779 지정가(20일선, 기준가 대비 -3.3%) · 체결 가능성 약 77% · 손익분기 $1.800\n숏 지지구간 $1.288–$1.500 · 손절 $0.920 · 1차목표 $2.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.84,
+  "level": 1,
+  "score": 18.9,
+  "prob": 38.456237077877326,
+  "cp": 40.3916526519331,
+  "rl": 2.5,
+  "stop": 0.9200000166893005,
+  "zone": [
+   1.2880000233650206,
+   1.5
+  ],
+  "bp": 1.7785,
+  "tgt": 2.5,
+  "stp": 0.9200000166893005,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2606025005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2606025005",
   "grade": "open"
  }
 ]
