@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "CHMG",
-  "form": "4",
-  "acc": "0001762855-26-000014",
-  "items": "",
-  "filed": "2026-12-22",
-  "accepted": "2026-12-22T18:38:15+00:00",
-  "accepted_kst": "12/23 03:38",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/763563/000176285526000014/0001762855-26-000014-index.htm",
-  "seen_kst": "2026-12-23 03:39"
- },
- {
   "ticker": "SNES",
   "form": "8-K",
   "acc": "0001628280-26-080816",
@@ -8770,5 +8753,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1987363/000114036126049474/0001140361-26-049474-index.htm",
   "seen_kst": "2026-12-25 02:21"
+ },
+ {
+  "ticker": "ILAG",
+  "form": "SCHEDULE 13D/A",
+  "acc": "0001493152-26-058247",
+  "items": "",
+  "filed": "2026-12-23",
+  "accepted": "2026-12-23T23:59:01+00:00",
+  "accepted_kst": "12/24 08:59",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1814963/000149315226058247/0001493152-26-058247-index.htm",
+  "seen_kst": "2026-12-25 02:41"
  }
 ]
