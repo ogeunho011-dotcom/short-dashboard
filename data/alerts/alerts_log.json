@@ -1,48 +1,5 @@
 [
  {
-  "id": "PDYN-fil-0001193125-26-454410",
-  "ts_kst": "2026-11-10 21:08",
-  "ts_utc": "2026-11-10T12:08:29+00:00",
-  "date_et": "2026-11-10",
-  "session": "filing",
-  "ticker": "PDYN",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 실적 호조·가이던스 상향"
-  ],
-  "title": "📢 PDYN 호재 공시",
-  "body": "8-K · 실적 호조·가이던스 상향 (11/10 21:06 KST)\nPalladyne AI Reports Record Third Quarter 2026 Results Revenue increased 895% year-over-year and 48% sequentially to $8.6 million Raises bot\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210927009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210927009",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001193125-26-454410",
-   "items": "2.02,7.01,9.01",
-   "label": "실적 호조·가이던스 상향",
-   "cats": [
-    "실적 호조·가이던스 상향"
-   ],
-   "strength": 4,
-   "headline": "Palladyne AI Reports Record Third Quarter 2026 Results Revenue increased 895% year-over-year and 48% sequentially to $8.6 million Raises bottom end of full-year",
-   "url": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526454410/0001193125-26-454410-index.htm",
-   "accepted_kst": "11/10 21:06",
-   "polarity": "pos"
-  }
- },
- {
   "id": "SMX-1794313399",
   "ts_kst": "2026-11-10 21:23",
   "ts_utc": "2026-11-10T12:23:19+00:00",
@@ -85569,6 +85526,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241023006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241023006",
+  "grade": "open"
+ },
+ {
+  "id": "DFSC-1798136384",
+  "ts_kst": "2026-12-25 03:19",
+  "ts_utc": "2026-12-24T18:19:44+00:00",
+  "date_et": "2026-12-24",
+  "session": "regular",
+  "ticker": "DFSC",
+  "types": [
+   "cover"
+  ],
+  "msgs": [
+   "커버 압력 80/100"
+  ],
+  "title": "🚀 DFSC 커버 압력",
+  "body": "$10.210 (+4.9%) · 정규장 · 레벨 3 · 점수 40\n공매도 물량 대부분 손해 중, $10.32 넘으면 급등 가능성 ↑ · 시장에 도는 주식 51만 주뿐이라 쉽게 크게 움직임\n• 커버 압력 80/100\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $9.700 지정가(기준가 $10.210의 −5%) · 체결 가능성 약 69% · 손익분기 $9.817\n숏 지지구간 $6.500–$7.025 · 손절 $6.250 · 1차목표 $10.320\n⚠ 역분할 2026-11-16\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 10.21,
+  "level": 3,
+  "score": 40.0,
+  "prob": 47.808764940239065,
+  "cp": 80.10387321369221,
+  "rl": 10.319999694824219,
+  "stop": 6.25,
+  "zone": [
+   6.5,
+   7.025
+  ],
+  "bp": 9.6995,
+  "tgt": 10.319999694824219,
+  "stp": 6.25,
+  "penalties": [
+   "역분할 2026-11-16"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221207001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221207001",
   "grade": "open"
  }
 ]
