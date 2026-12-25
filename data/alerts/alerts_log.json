@@ -1,51 +1,5 @@
 [
  {
-  "id": "PXLW-1794321794",
-  "ts_kst": "2026-11-10 23:43",
-  "ts_utc": "2026-11-10T14:43:14+00:00",
-  "date_et": "2026-11-10",
-  "session": "regular",
-  "ticker": "PXLW",
-  "types": [
-   "spike",
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "전일 대비 +34.0% · 거래량 평소의 3901.5배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 77/100"
-  ],
-  "title": "🚀 PXLW 장중 급등 포착 · 상위 확률 신호 · 커버 압력",
-  "body": "$6.900 (+34.0%) · 정규장 · 레벨 3 · 점수 44\n공매도 물량 대부분 손해 중, $7.25 넘으면 급등 가능성 ↑ · 시장에 도는 주식 605만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +34.0% · 거래량 평소의 3901.5배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 77/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $6.555 지정가(기준가 $6.900의 −5%) · 체결 가능성 약 39% · 손익분기 $6.634\n숏 지지구간 $6.250–$6.500 · 손절 $6.125 · 1차목표 $7.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 6.9,
-  "level": 3,
-  "score": 44.3,
-  "prob": 53.44827586206896,
-  "cp": 77.12289964080527,
-  "rl": 7.25,
-  "stop": 6.125,
-  "zone": [
-   6.25,
-   6.5
-  ],
-  "bp": 6.555,
-  "tgt": 7.25,
-  "stp": 6.125,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000519001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000519001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": -0.013246390632961175,
-  "graded_bars": 2
- },
- {
   "id": "ZIP-1794321794",
   "ts_kst": "2026-11-10 23:43",
   "ts_utc": "2026-11-10T14:43:14+00:00",
@@ -85467,6 +85421,45 @@
   "id": "CLRB-1798220547",
   "ts_kst": "2026-12-26 02:42",
   "ts_utc": "2026-12-25T17:42:27+00:00",
+  "date_et": "2026-12-25",
+  "session": "regular",
+  "ticker": "CLRB",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 CLRB 상위 확률 신호",
+  "body": "$1.110 (-0.9%) · 정규장 · 레벨 3 · 점수 51\n$1.30 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,004만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.052 지정가(60일선, 기준가 대비 -5.2%) · 체결 가능성 약 67% · 손익분기 $1.065\n숏 지지구간 $1.000–$1.100 · 손절 $0.950 · 1차목표 $1.300\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.11,
+  "level": 3,
+  "score": 50.7,
+  "prob": 53.18540714969645,
+  "cp": 29.3103340514158,
+  "rl": 1.2999999999999998,
+  "stop": 0.9499999999999998,
+  "zone": [
+   0.9999999999999999,
+   1.0999999999999999
+  ],
+  "bp": 1.0523,
+  "tgt": 1.2999999999999998,
+  "stp": 0.9499999999999998,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140815002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140815002",
+  "grade": "open"
+ },
+ {
+  "id": "CLRB-1798227899",
+  "ts_kst": "2026-12-26 04:44",
+  "ts_utc": "2026-12-25T19:44:59+00:00",
   "date_et": "2026-12-25",
   "session": "regular",
   "ticker": "CLRB",
