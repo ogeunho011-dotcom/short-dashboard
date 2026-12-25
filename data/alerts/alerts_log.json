@@ -1,89 +1,5 @@
 [
  {
-  "id": "ZIP-1794321794",
-  "ts_kst": "2026-11-10 23:43",
-  "ts_utc": "2026-11-10T14:43:14+00:00",
-  "date_et": "2026-11-10",
-  "session": "regular",
-  "ticker": "ZIP",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +28.8% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ZIP 장중 급등 포착",
-  "body": "$5.540 (+28.8%) · 정규장 · 레벨 2 · 점수 30\n공매도 물량 대부분 손해 중 · 한 달 고점 돌파\n• 전일 대비 +28.8% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $5.263 지정가(기준가 $5.540의 −5%) · 체결 가능성 약 47% · 손익분기 $5.327\n숏 지지구간 $5.100–$5.200 · 손절 $5.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.54,
-  "level": 2,
-  "score": 29.6,
-  "prob": 53.390951401837725,
-  "cp": 70.98572754748581,
-  "rl": 5.539999961853027,
-  "stop": 5.000000000000002,
-  "zone": [
-   5.100000000000001,
-   5.200000000000001
-  ],
-  "bp": 5.263,
-  "tgt": 6.370999956130981,
-  "stp": 5.000000000000002,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210525017%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210525017",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 0.07612994324171152,
-  "graded_bars": 3
- },
- {
-  "id": "SENS-1794321938",
-  "ts_kst": "2026-11-10 23:45",
-  "ts_utc": "2026-11-10T14:45:38+00:00",
-  "date_et": "2026-11-10",
-  "session": "regular",
-  "ticker": "SENS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +25.3% · 거래량 평소의 14.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SENS 장중 급등 포착",
-  "body": "$12.287 (+25.3%) · 정규장 · 레벨 2 · 점수 30\n공매도 물량 대부분 손해 중, $13.50 넘으면 급등 가능성 ↑ · 1년 최고가 돌파 · 갭 상승 후 밀리는 중\n• 전일 대비 +25.3% · 거래량 평소의 14.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $12.000–$12.287 · 손절 $11.750 · 1차목표 $13.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 12.2866,
-  "level": 2,
-  "score": 30.3,
-  "prob": 53.44827586206896,
-  "cp": 64.96266759575066,
-  "rl": 13.5,
-  "stop": 11.75,
-  "zone": [
-   12.0,
-   12.286600112915039
-  ],
-  "bp": null,
-  "tgt": 13.5,
-  "stp": 11.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20160316001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20160316001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.17908288318883092,
-  "graded_bars": 1
- },
- {
   "id": "KULR-1794321938",
   "ts_kst": "2026-11-10 23:45",
   "ts_utc": "2026-11-10T14:45:38+00:00",
@@ -85493,6 +85409,86 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140815002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140815002",
+  "grade": "open"
+ },
+ {
+  "id": "TAOP-1798241441",
+  "ts_kst": "2026-12-26 08:30",
+  "ts_utc": "2026-12-25T23:30:41+00:00",
+  "date_et": "2026-12-25",
+  "session": "post",
+  "ticker": "TAOP",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 TAOP 상위 확률 신호",
+  "body": "$0.227 (-17.3%) · 애프터마켓 · 레벨 4 · 점수 62\n공매도 물량 대부분 손해 중, $0.350 넘으면 급등 가능성 ↑ · 시장에 도는 주식 955만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.272 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -6.1%) · 체결 가능성 약 59% · 손익분기 $0.276\n숏 지지구간 $0.200–$0.250 · 손절 $0.150 · 1차목표 $0.350\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.227,
+  "level": 4,
+  "score": 62.4,
+  "prob": 53.44827586206896,
+  "cp": 46.996967927079965,
+  "rl": 0.35,
+  "stop": 0.15000000000000002,
+  "zone": [
+   0.2,
+   0.25
+  ],
+  "bp": 0.2723,
+  "tgt": 0.35,
+  "stp": 0.15000000000000002,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180604003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180604003",
+  "grade": "open"
+ },
+ {
+  "id": "JUNS-1798241441",
+  "ts_kst": "2026-12-26 08:30",
+  "ts_utc": "2026-12-25T23:30:41+00:00",
+  "date_et": "2026-12-25",
+  "session": "post",
+  "ticker": "JUNS",
+  "types": [
+   "prob"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 48%)"
+  ],
+  "title": "🚀 JUNS 상위 확률 신호",
+  "body": "$3.585 (+0.7%) · 애프터마켓 · 레벨 4 · 점수 64\n공매도 물량 대부분 손해 중, $4.50 넘으면 급등 가능성 ↑ · 시장에 도는 주식 132만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $3.715 지정가(기준가 $3.910의 −5%) · 체결 가능성 약 79% · 손익분기 $3.759\n숏 지지구간 $3.500–$3.910 · 손절 $3.000 · 1차목표 $4.500\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.5847,
+  "level": 4,
+  "score": 64.5,
+  "prob": 47.90456297290463,
+  "cp": 64.52980080338189,
+  "rl": 4.5,
+  "stop": 3.0,
+  "zone": [
+   3.5,
+   3.9100000858306885
+  ],
+  "bp": 3.7145,
+  "tgt": 4.5,
+  "stp": 3.0,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241203001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241203001",
   "grade": "open"
  }
 ]
