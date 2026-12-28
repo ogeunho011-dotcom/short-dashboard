@@ -2,23 +2,6 @@
  {
   "ticker": "AVX",
   "form": "4",
-  "acc": "0001493152-26-057861",
-  "items": "",
-  "filed": "2026-12-22",
-  "accepted": "2026-12-22T20:26:38+00:00",
-  "accepted_kst": "12/23 05:26",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1826397/000149315226057861/0001493152-26-057861-index.htm",
-  "seen_kst": "2026-12-23 05:30"
- },
- {
-  "ticker": "AVX",
-  "form": "4",
   "acc": "0001493152-26-057863",
   "items": "",
   "filed": "2026-12-22",
@@ -8793,5 +8776,25 @@
   "headline": "Youlife Group Inc.’s Lanyu Xingtu and Galbot’s AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection",
   "url": "https://www.sec.gov/Archives/edgar/data/2028177/000121390026132824/0001213900-26-132824-index.htm",
   "seen_kst": "2026-12-29 04:57"
+ },
+ {
+  "ticker": "CYCU",
+  "form": "8-K",
+  "acc": "0001493152-26-058392",
+  "items": "4.01,9.01",
+  "filed": "2026-12-28",
+  "accepted": "2026-12-28T20:30:22+00:00",
+  "accepted_kst": "12/29 05:30",
+  "polarity": "neg",
+  "label": "계속기업 불확실성",
+  "cats": [],
+  "negs": [
+   "계속기업 불확실성",
+   "감사인 변경(항목 4.01)"
+  ],
+  "strength": 0,
+  "headline": "Item 4.01. Changes in Registrant’s Certifying Accountant. (a) Dismissal of Former Independent Registered Public Accounting Firm On December 18, 2026, the audit",
+  "url": "https://www.sec.gov/Archives/edgar/data/1868419/000149315226058392/0001493152-26-058392-index.htm",
+  "seen_kst": "2026-12-29 05:32"
  }
 ]
