@@ -1,44 +1,5 @@
 [
  {
-  "id": "HUHU-1794329114",
-  "ts_kst": "2026-11-11 01:45",
-  "ts_utc": "2026-11-10T16:45:14+00:00",
-  "date_et": "2026-11-10",
-  "session": "regular",
-  "ticker": "HUHU",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 69k (당일 평균 19.5배)"
-  ],
-  "title": "🚀 HUHU 거래량 급증",
-  "body": "$0.375 (+13.0%) · 정규장 · 레벨 3 · 점수 48\n공매도 물량 대부분 손해 중 · 오늘 거래량 평소의 27배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 5분 거래량 69k (당일 평균 19.5배)\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.356 지정가(기준가 $0.375의 −5%) · 체결 가능성 약 85% · 손익분기 $0.361\n숏 지지구간 $0.263–$0.375 · 손절 $0.188 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.3752,
-  "level": 3,
-  "score": 47.8,
-  "prob": 31.25,
-  "cp": 51.31349878955768,
-  "rl": 1.0,
-  "stop": 0.18758900463581085,
-  "zone": [
-   0.2626246064901352,
-   0.3751780092716217
-  ],
-  "bp": 0.3564,
-  "tgt": null,
-  "stp": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241022002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241022002",
-  "grade": "n/a"
- },
- {
   "id": "PEPG-1794329251",
   "ts_kst": "2026-11-11 01:47",
   "ts_utc": "2026-11-10T16:47:31+00:00",
@@ -85598,6 +85559,50 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201124001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201124001",
+  "grade": "open"
+ },
+ {
+  "id": "AOMC-1798490962",
+  "ts_kst": "2026-12-29 05:49",
+  "ts_utc": "2026-12-28T20:49:22+00:00",
+  "date_et": "2026-12-28",
+  "session": "regular",
+  "ticker": "AOMC",
+  "types": [
+   "prob",
+   "rvol"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 52%)",
+   "5분 거래량 24k (당일 평균 8.9배)"
+  ],
+  "title": "🚀 AOMC 상위 확률 신호 · 거래량 급증",
+  "body": "$13.210 (+21.8%) · 정규장 · 레벨 3 · 점수 40\n공매도 물량 대부분 손해 중, $13.86 넘으면 급등 가능성 ↑ · 시장에 도는 주식 235만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 52%)\n• 5분 거래량 24k (당일 평균 8.9배)\n10일 내 셋업 성공 확률(보정): 52%\n추천 매수가 $12.550 지정가(기준가 $13.210의 −5%) · 체결 가능성 약 72% · 손익분기 $12.701\n숏 지지구간 $9.247–$9.247 · 손절 $6.605 · 1차목표 $13.860\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-29\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 13.21,
+  "level": 3,
+  "score": 40.0,
+  "prob": 52.29034547051483,
+  "cp": 62.15207008917821,
+  "rl": 13.859999656677246,
+  "stop": 6.605000019073486,
+  "zone": [
+   9.24700002670288,
+   9.24700002670288
+  ],
+  "bp": 12.5495,
+  "tgt": 13.859999656677246,
+  "stp": 6.605000019073486,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-10-29"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]

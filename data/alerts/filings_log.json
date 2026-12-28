@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "EGBN",
-  "form": "8-K",
-  "acc": "0001050441-26-000117",
-  "items": "5.02,9.01",
-  "filed": "2026-12-22",
-  "accepted": "2026-12-22T20:37:59+00:00",
-  "accepted_kst": "12/23 05:37",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers (b)",
-  "url": "https://www.sec.gov/Archives/edgar/data/1050441/000105044126000117/0001050441-26-000117-index.htm",
-  "seen_kst": "2026-12-23 05:40"
- },
- {
   "ticker": "URG",
   "form": "4",
   "acc": "0001654954-26-010773",
@@ -8797,5 +8780,22 @@
   "headline": "ADJOURNMENT OF EXTRAORDINARY GENERAL MEETING Nexus Advanced Technologies Inc. (formerly K Wave Media Ltd.), a Cayman Islands exempted company (the “Company”), p",
   "url": "https://www.sec.gov/Archives/edgar/data/2000756/000182912626013848/0001829126-26-013848-index.htm",
   "seen_kst": "2026-12-29 05:47"
+ },
+ {
+  "ticker": "NAK",
+  "form": "6-K",
+  "acc": "0001654954-26-010836",
+  "items": "",
+  "filed": "2026-12-28",
+  "accepted": "2026-12-28T20:46:31+00:00",
+  "accepted_kst": "12/29 05:46",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Northern Dynasty Announces Director Resignation December 24, 2026 Vancouver – Northern Dynasty Minerals Ltd. (TSX: NDM; NYSE American: NAK) (“ Northern Dynasty",
+  "url": "https://www.sec.gov/Archives/edgar/data/1164771/000165495426010836/0001654954-26-010836-index.htm",
+  "seen_kst": "2026-12-29 05:49"
  }
 ]
