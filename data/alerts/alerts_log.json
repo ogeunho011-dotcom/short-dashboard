@@ -1,47 +1,5 @@
 [
  {
-  "id": "ZIP-1794329114",
-  "ts_kst": "2026-11-11 01:45",
-  "ts_utc": "2026-11-10T16:45:14+00:00",
-  "date_et": "2026-11-10",
-  "session": "regular",
-  "ticker": "ZIP",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +36.9% · 거래량 평소의 7.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ZIP 장중 급등 포착",
-  "body": "$5.885 (+36.9%) · 정규장 · 레벨 2 · 점수 38\n공매도 물량 대부분 손해 중, $5.90 넘으면 급등 가능성 ↑ · 1년 최고가 돌파\n• 전일 대비 +36.9% · 거래량 평소의 7.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $5.591 지정가(기준가 $5.885의 −5%) · 체결 가능성 약 47% · 손익분기 $5.658\n숏 지지구간 $5.000–$5.250 · 손절 $4.750 · 1차목표 $5.900\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.885,
-  "level": 2,
-  "score": 37.9,
-  "prob": 53.44827586206896,
-  "cp": 70.89050998595324,
-  "rl": 5.900000095367432,
-  "stop": 4.75,
-  "zone": [
-   5.0,
-   5.25
-  ],
-  "bp": 5.5908,
-  "tgt": 6.785000109672546,
-  "stp": 4.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210525017%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210525017",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": 0.010142739009938234,
-  "graded_bars": 10
- },
- {
   "id": "HUHU-1794329114",
   "ts_kst": "2026-11-11 01:45",
   "ts_utc": "2026-11-10T16:45:14+00:00",
@@ -85599,6 +85557,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20170119001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20170119001",
+  "grade": "open"
+ },
+ {
+  "id": "NMAD-1798489617",
+  "ts_kst": "2026-12-29 05:26",
+  "ts_utc": "2026-12-28T20:26:57+00:00",
+  "date_et": "2026-12-28",
+  "session": "regular",
+  "ticker": "NMAD",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +20.3% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ NMAD 장중 급등 포착",
+  "body": "$3.743 (+20.3%) · 정규장 · 레벨 2 · 점수 28\n공매도 물량 대부분 손해 중, $4.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,842만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +20.3% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.503 지정가(60일선, 기준가 대비 -6.4%) · 체결 가능성 약 48% · 손익분기 $3.545\n숏 지지구간 $3.250–$3.500 · 손절 $3.000 · 1차목표 $4.000\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.7426,
+  "level": 2,
+  "score": 27.5,
+  "prob": 53.32780403751987,
+  "cp": 79.4988802350091,
+  "rl": 4.0,
+  "stop": 3.0,
+  "zone": [
+   3.25,
+   3.5
+  ],
+  "bp": 3.5025,
+  "tgt": 4.0,
+  "stp": 3.0,
+  "penalties": [
+   "희석 위험 65/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201124001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201124001",
   "grade": "open"
  }
 ]
