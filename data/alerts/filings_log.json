@@ -2,23 +2,6 @@
  {
   "ticker": "AVX",
   "form": "4",
-  "acc": "0001493152-26-057859",
-  "items": "",
-  "filed": "2026-12-22",
-  "accepted": "2026-12-22T20:25:03+00:00",
-  "accepted_kst": "12/23 05:25",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1826397/000149315226057859/0001493152-26-057859-index.htm",
-  "seen_kst": "2026-12-23 05:27"
- },
- {
-  "ticker": "AVX",
-  "form": "4",
   "acc": "0001493152-26-057861",
   "items": "",
   "filed": "2026-12-22",
@@ -8793,5 +8776,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/936528/000120083626000007/0001200836-26-000007-index.htm",
   "seen_kst": "2026-12-29 04:36"
+ },
+ {
+  "ticker": "YOUL",
+  "form": "6-K",
+  "acc": "0001213900-26-132824",
+  "items": "",
+  "filed": "2026-12-28",
+  "accepted": "2026-12-28T13:30:05+00:00",
+  "accepted_kst": "12/28 22:30",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Youlife Group Inc.’s Lanyu Xingtu and Galbot’s AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection",
+  "url": "https://www.sec.gov/Archives/edgar/data/2028177/000121390026132824/0001213900-26-132824-index.htm",
+  "seen_kst": "2026-12-29 04:57"
  }
 ]
