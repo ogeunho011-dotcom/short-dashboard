@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "BMM",
-  "form": "6-K",
-  "acc": "0001554855-26-002527",
-  "items": "",
-  "filed": "2026-12-22",
-  "accepted": "2026-12-22T20:37:15+00:00",
-  "accepted_kst": "12/23 05:37",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "Date: News Release: Ticker Symbols: December 22, 2026 26-47 TSXV: MOON; NASDAQ: BMM NOT FOR DISTRIBUTION TO U.S. NEWSWIRE SERVICES OR FOR DISSEMINATION IN THE U",
-  "url": "https://www.sec.gov/Archives/edgar/data/1732379/000155485526002527/0001554855-26-002527-index.htm",
-  "seen_kst": "2026-12-23 05:38"
- },
- {
   "ticker": "EGBN",
   "form": "8-K",
   "acc": "0001050441-26-000117",
@@ -8799,5 +8780,22 @@
   "headline": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. (e",
   "url": "https://www.sec.gov/Archives/edgar/data/1335105/000149315226058352/0001493152-26-058352-index.htm",
   "seen_kst": "2026-12-29 05:36"
+ },
+ {
+  "ticker": "NXAT",
+  "form": "6-K",
+  "acc": "0001829126-26-013848",
+  "items": "",
+  "filed": "2026-12-28",
+  "accepted": "2026-12-28T20:45:41+00:00",
+  "accepted_kst": "12/29 05:45",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "ADJOURNMENT OF EXTRAORDINARY GENERAL MEETING Nexus Advanced Technologies Inc. (formerly K Wave Media Ltd.), a Cayman Islands exempted company (the “Company”), p",
+  "url": "https://www.sec.gov/Archives/edgar/data/2000756/000182912626013848/0001829126-26-013848-index.htm",
+  "seen_kst": "2026-12-29 05:47"
  }
 ]
