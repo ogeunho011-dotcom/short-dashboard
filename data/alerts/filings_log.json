@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "GABC",
-  "form": "4",
-  "acc": "0002055298-26-000009",
-  "items": "",
-  "filed": "2026-12-22",
-  "accepted": "2026-12-22T19:55:49+00:00",
-  "accepted_kst": "12/23 04:55",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/714395/000205529826000009/0002055298-26-000009-index.htm",
-  "seen_kst": "2026-12-23 04:58"
- },
- {
   "ticker": "USCB",
   "form": "4",
   "acc": "0001437749-26-040565",
@@ -8793,5 +8776,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026132970/0001213900-26-132970-index.htm",
   "seen_kst": "2026-12-29 03:57"
+ },
+ {
+  "ticker": "SPPL",
+  "form": "6-K",
+  "acc": "0001493152-26-058293",
+  "items": "",
+  "filed": "2026-12-28",
+  "accepted": "2026-12-28T11:35:05+00:00",
+  "accepted_kst": "12/28 20:35",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc. SINGAPORE, 28 December 2026",
+  "url": "https://www.sec.gov/Archives/edgar/data/1948697/000149315226058293/0001493152-26-058293-index.htm",
+  "seen_kst": "2026-12-29 04:17"
  }
 ]
