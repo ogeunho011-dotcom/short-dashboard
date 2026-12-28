@@ -2,23 +2,6 @@
  {
   "ticker": "AVX",
   "form": "4",
-  "acc": "0001493152-26-057863",
-  "items": "",
-  "filed": "2026-12-22",
-  "accepted": "2026-12-22T20:28:07+00:00",
-  "accepted_kst": "12/23 05:28",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1826397/000149315226057863/0001493152-26-057863-index.htm",
-  "seen_kst": "2026-12-23 05:30"
- },
- {
-  "ticker": "AVX",
-  "form": "4",
   "acc": "0001493152-26-057866",
   "items": "",
   "filed": "2026-12-22",
@@ -8796,5 +8779,22 @@
   "headline": "Item 4.01. Changes in Registrant’s Certifying Accountant. (a) Dismissal of Former Independent Registered Public Accounting Firm On December 18, 2026, the audit",
   "url": "https://www.sec.gov/Archives/edgar/data/1868419/000149315226058392/0001493152-26-058392-index.htm",
   "seen_kst": "2026-12-29 05:32"
+ },
+ {
+  "ticker": "IPX",
+  "form": "4",
+  "acc": "0001628280-26-081251",
+  "items": "",
+  "filed": "2026-12-28",
+  "accepted": "2026-12-28T20:31:50+00:00",
+  "accepted_kst": "12/29 05:31",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1898601/000162828026081251/0001628280-26-081251-index.htm",
+  "seen_kst": "2026-12-29 05:34"
  }
 ]
