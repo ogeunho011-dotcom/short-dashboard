@@ -1,47 +1,5 @@
 [
  {
-  "id": "APT-1794387848",
-  "ts_kst": "2026-11-11 18:04",
-  "ts_utc": "2026-11-11T09:04:08+00:00",
-  "date_et": "2026-11-11",
-  "session": "pre",
-  "ticker": "APT",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 APT 상위 확률 신호",
-  "body": "$6.250 (+1.5%) · 프리마켓 · 레벨 3 · 점수 42\n공매도 물량 대부분 손해 중, $6.30 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,026만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $6.100–$6.200 · 손절 $6.000 · 1차목표 $6.300\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 6.25,
-  "level": 3,
-  "score": 42.0,
-  "prob": 53.40016653781663,
-  "cp": 60.639312491197956,
-  "rl": 6.299999999999995,
-  "stop": 5.9999999999999964,
-  "zone": [
-   6.099999999999996,
-   6.199999999999996
-  ],
-  "bp": null,
-  "tgt": 6.299999999999995,
-  "stp": 5.9999999999999964,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20000404002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20000404002",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.0035999908447265135,
-  "graded_bars": 2
- },
- {
   "id": "LILA-fil-0000937797-26-000039",
   "ts_kst": "2026-11-11 18:04",
   "ts_utc": "2026-11-11T09:04:09+00:00",
@@ -85601,6 +85559,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241205002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241205002",
+  "grade": "open"
+ },
+ {
+  "id": "DFSC-1798574540",
+  "ts_kst": "2026-12-30 05:02",
+  "ts_utc": "2026-12-29T20:02:20+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "DFSC",
+  "types": [
+   "prob",
+   "cover"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "커버 압력 81/100"
+  ],
+  "title": "🚀 DFSC 상위 확률 신호 · 커버 압력",
+  "body": "$12.360 (+22.5%) · 정규장 · 레벨 3 · 점수 44\n공매도 물량 대부분 손해 중, $12.50 넘으면 급등 가능성 ↑ · 시장에 도는 주식 51만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 81/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $11.742 지정가(기준가 $12.360의 −5%) · 체결 가능성 약 68% · 손익분기 $11.884\n숏 지지구간 $8.652–$8.652 · 손절 $6.250 · 1차목표 $12.500\n⚠ 역분할 2026-11-16\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 12.36,
+  "level": 3,
+  "score": 43.8,
+  "prob": 52.91666666666666,
+  "cp": 80.94768538486683,
+  "rl": 12.5,
+  "stop": 6.25,
+  "zone": [
+   8.651999759674071,
+   8.651999759674071
+  ],
+  "bp": 11.742,
+  "tgt": 12.5,
+  "stp": 6.25,
+  "penalties": [
+   "역분할 2026-11-16"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221207001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221207001",
   "grade": "open"
  }
 ]
