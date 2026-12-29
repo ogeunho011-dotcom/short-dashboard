@@ -1,47 +1,5 @@
 [
  {
-  "id": "TPST-1794407079",
-  "ts_kst": "2026-11-11 23:24",
-  "ts_utc": "2026-11-11T14:24:39+00:00",
-  "date_et": "2026-11-11",
-  "session": "pre",
-  "ticker": "TPST",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "5분 +14.8% 급변 · 전일 대비 +21.0% — 추격 매수 주의"
-  ],
-  "title": "⚡ TPST 장중 급등 포착",
-  "body": "$0.450 (+21.0%) · 프리마켓 · 레벨 1 · 점수 14\n시장에 도는 주식 1,598만 주뿐이라 쉽게 크게 움직임 · 최근 회사 공시 있음 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +14.8% 급변 · 전일 대비 +21.0% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 19%\n추천 매수가 $0.427 지정가(기준가 $0.450의 −5%) · 체결 가능성 약 61% · 손익분기 $0.432\n숏 지지구간 $0.337–$0.387 · 손절 $0.287 · 1차목표 $0.900\n⚠ 희석 위험 100/100\n⚠ 최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (11/10)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.4498,
-  "level": 1,
-  "score": 14.3,
-  "prob": 18.993839835728956,
-  "cp": 4.113748589887326,
-  "rl": 0.8999999999999999,
-  "stop": 0.2866999924182892,
-  "zone": [
-   0.3366999924182892,
-   0.3866999924182892
-  ],
-  "bp": 0.4273,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "희석 위험 100/100",
-   "최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (11/10)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210628006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210628006",
-  "grade": "n/a"
- },
- {
   "id": "NXXT-1794407391",
   "ts_kst": "2026-11-11 23:29",
   "ts_utc": "2026-11-11T14:29:51+00:00",
@@ -73804,7 +73762,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 3
  },
  {
   "id": "ATCX-1798049585",
@@ -74944,7 +74905,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 3
  },
  {
   "id": "VS-1798058611",
@@ -85573,5 +85537,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "DAIC-1798577995",
+  "ts_kst": "2026-12-30 05:59",
+  "ts_utc": "2026-12-29T20:59:55+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "DAIC",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 165k (당일 평균 25.4배)"
+  ],
+  "title": "🚀 DAIC 거래량 급증",
+  "body": "$0.170 (+5.7%) · 정규장 · 레벨 4 · 점수 59\n시장에 도는 주식 539만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 19배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 5분 거래량 165k (당일 평균 25.4배)\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.162 지정가(기준가 $0.170의 −5%) · 체결 가능성 약 85% · 손익분기 $0.164\n숏 지지구간 $0.119–$0.170 · 손절 $0.085 · 1차목표 $0.255\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.1701,
+  "level": 4,
+  "score": 58.7,
+  "prob": 31.25,
+  "cp": 22.0,
+  "rl": 1.0,
+  "stop": 0.08505000174045563,
+  "zone": [
+   0.11907000243663787,
+   0.17010000348091125
+  ],
+  "bp": 0.1616,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220110016%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220110016",
+  "grade": "n/a"
  }
 ]
