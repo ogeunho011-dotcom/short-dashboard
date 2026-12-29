@@ -1,48 +1,5 @@
 [
  {
-  "id": "MGX-fil-0001193125-26-455436",
-  "ts_kst": "2026-11-11 06:08",
-  "ts_utc": "2026-11-10T21:08:35+00:00",
-  "date_et": "2026-11-10",
-  "session": "filing",
-  "ticker": "MGX",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K FDA 승인·허가"
-  ],
-  "title": "📢 MGX 호재 공시",
-  "body": "8-K · FDA 승인·허가 (11/11 06:07 KST)\nMetagenomi Therapeutics Announces FDA Clearance of Investigational New Drug Application for MGX-001 and Reports Third Quarter 2026 Financial\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240209004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240209004",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001193125-26-455436",
-   "items": "2.02,9.01",
-   "label": "FDA 승인·허가",
-   "cats": [
-    "FDA 승인·허가"
-   ],
-   "strength": 5,
-   "headline": "Metagenomi Therapeutics Announces FDA Clearance of Investigational New Drug Application for MGX-001 and Reports Third Quarter 2026 Financial Results FDA clearan",
-   "url": "https://www.sec.gov/Archives/edgar/data/1785279/000119312526455436/0001193125-26-455436-index.htm",
-   "accepted_kst": "11/11 06:07",
-   "polarity": "pos"
-  }
- },
- {
   "id": "PRPO-fil-0001104659-26-125196",
   "ts_kst": "2026-11-11 06:51",
   "ts_utc": "2026-11-10T21:51:21+00:00",
@@ -85634,6 +85591,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221207001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221207001",
+  "grade": "open"
+ },
+ {
+  "id": "JWEL-1798568227",
+  "ts_kst": "2026-12-30 03:17",
+  "ts_utc": "2026-12-29T18:17:07+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "JWEL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +22.2% · 거래량 평소의 9.8배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ JWEL 장중 급등 포착",
+  "body": "$1.540 (+22.2%) · 정규장 · 레벨 1 · 점수 22\n$1.60 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 238만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +22.2% · 거래량 평소의 9.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 51%\n추천 매수가 $1.463 지정가(기준가 $1.540의 −5%) · 체결 가능성 약 48% · 손익분기 $1.481\n숏 지지구간 $1.300–$1.400 · 손절 $1.250 · 1차목표 $1.600\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.54,
+  "level": 1,
+  "score": 22.2,
+  "prob": 50.8618905720138,
+  "cp": 33.52517326574292,
+  "rl": 1.6000000000000005,
+  "stop": 1.2500000000000002,
+  "zone": [
+   1.3000000000000003,
+   1.4000000000000004
+  ],
+  "bp": 1.463,
+  "tgt": 1.6000000000000005,
+  "stp": 1.2500000000000002,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210310004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210310004",
   "grade": "open"
  }
 ]
