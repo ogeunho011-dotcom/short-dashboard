@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "PHAR",
-  "form": "6-K",
-  "acc": "0001828316-26-000057",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T17:29:32+00:00",
-  "accepted_kst": "12/24 02:29",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "to this Report on Form 6-K is a press release of Pharming Group N.V., or the Company, dated December 23, 2026. EXHIBIT INDEX Exhibit No. Description 99.1 Pharmi",
-  "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000057/0001828316-26-000057-index.htm",
-  "seen_kst": "2026-12-24 02:30"
- },
- {
-  "ticker": "ESOA",
-  "form": "4",
-  "acc": "0001104659-26-140490",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T17:35:25+00:00",
-  "accepted_kst": "12/24 02:35",
-  "polarity": "pos",
-  "label": "내부자 장내 매수 $865,000",
-  "cats": [
-   "내부자 장내 매수"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "REYNOLDS MARSHALL T",
-  "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926140490/0001104659-26-140490-index.htm",
-  "seen_kst": "2026-12-24 02:38"
- },
- {
   "ticker": "BRNX",
   "form": "4",
   "acc": "0001213900-26-132289",
@@ -8819,5 +8783,41 @@
   "headline": "WidePoint Appoints Zeesuon Grace Park as Chief Financial Officer Seasoned Finance Executive Brings More Than Two Decades of Financial Leadership, Technology Ind",
   "url": "https://www.sec.gov/Archives/edgar/data/1034760/000165495426010868/0001654954-26-010868-index.htm",
   "seen_kst": "2026-12-30 02:07"
+ },
+ {
+  "ticker": "IMCC",
+  "form": "6-K",
+  "acc": "0001178913-26-005917",
+  "items": "",
+  "filed": "2026-12-29",
+  "accepted": "2026-12-29T18:05:23+00:00",
+  "accepted_kst": "12/30 03:05",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "CONTENTS On December 29, 2026, IM Cannabis Corp. (the “ Company ”) entered into an inducement offer letter agreement (the “ Inducement Letter ”) with L.I.A Pure",
+  "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005917/0001178913-26-005917-index.htm",
+  "seen_kst": "2026-12-30 03:07"
+ },
+ {
+  "ticker": "QNME",
+  "form": "8-K",
+  "acc": "0001213900-26-133423",
+  "items": "7.01,9.01",
+  "filed": "2026-12-29",
+  "accepted": "2026-12-29T18:05:43+00:00",
+  "accepted_kst": "12/30 03:05",
+  "polarity": "neutral",
+  "label": "IR 자료",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Quanome Advances Plans for Scalable Multi-Site Data Center Access in Florida and Massachusetts to Support Over $300 Million in Contracted and Proposed AI Comput",
+  "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026133423/0001213900-26-133423-index.htm",
+  "seen_kst": "2026-12-30 03:07"
  }
 ]
