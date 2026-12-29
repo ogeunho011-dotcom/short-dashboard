@@ -1,50 +1,5 @@
 [
  {
-  "id": "LGVN-1794354350",
-  "ts_kst": "2026-11-11 08:45",
-  "ts_utc": "2026-11-10T23:45:50+00:00",
-  "date_et": "2026-11-10",
-  "session": "post",
-  "ticker": "LGVN",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 LGVN 상위 확률 신호",
-  "body": "$3.210 (+52.1%) · 애프터마켓 · 레벨 3 · 점수 43\n$3.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 236만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.049 지정가(기준가 $3.210의 −5%) · 체결 가능성 약 46% · 손익분기 $3.086\n숏 지지구간 $2.000–$2.500 · 손절 $1.605 · 1차목표 $3.500\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-08-27\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.21,
-  "level": 3,
-  "score": 42.8,
-  "prob": 53.44827586206896,
-  "cp": 33.539321304190096,
-  "rl": 3.5,
-  "stop": 1.605,
-  "zone": [
-   2.0,
-   2.5
-  ],
-  "bp": 3.0495,
-  "tgt": 3.5,
-  "stp": 1.605,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-08-27"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210211003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210211003",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.4296760050336891,
-  "graded_bars": 10
- },
- {
   "id": "WW-fil-0001193125-26-455833",
   "ts_kst": "2026-11-11 08:45",
   "ts_utc": "2026-11-10T23:45:52+00:00",
@@ -76701,7 +76656,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250110001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250110001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.36464545920985114,
+  "graded_bars": 2
  },
  {
   "id": "WNW-1798126887",
@@ -78693,7 +78651,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250110001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250110001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.36497435897435904,
+  "graded_bars": 2
  },
  {
   "id": "NUCL-1798134116",
@@ -79819,7 +79780,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250110001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250110001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.3481052631578947,
+  "graded_bars": 2
  },
  {
   "id": "FBLG-1798141362",
@@ -85604,5 +85568,49 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "WHLR-1798571212",
+  "ts_kst": "2026-12-30 04:06",
+  "ts_utc": "2026-12-29T19:06:52+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "WHLR",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +22.8% · 거래량 평소의 7.8배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ WHLR 장중 급등 포착",
+  "body": "$0.266 (+22.8%) · 정규장 · 레벨 3 · 점수 43\n시장에 도는 주식 179만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 11배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +22.8% · 거래량 평소의 7.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.247 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -7.3%) · 체결 가능성 약 69% · 손익분기 $0.250\n숏 지지구간 $0.187–$0.266 · 손절 $0.133 · 1차목표 $0.400\n⚠ 424B 증자 설명서 15건 (30일 내, 최근 12/23)\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-30\n⚠ 희석 위험 80/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.2665,
+  "level": 3,
+  "score": 43.0,
+  "prob": 28.643216080402006,
+  "cp": 22.0,
+  "rl": 25.0,
+  "stop": 0.13324999809265137,
+  "zone": [
+   0.1865499973297119,
+   0.26649999618530273
+  ],
+  "bp": 0.2471,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 15건 (30일 내, 최근 12/23)",
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-11-30",
+   "희석 위험 80/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20121119001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20121119001",
+  "grade": "n/a"
  }
 ]
