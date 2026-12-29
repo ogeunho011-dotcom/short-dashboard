@@ -1,91 +1,5 @@
 [
  {
-  "id": "LICN-1794403759",
-  "ts_kst": "2026-11-11 22:29",
-  "ts_utc": "2026-11-11T13:29:19+00:00",
-  "date_et": "2026-11-11",
-  "session": "pre",
-  "ticker": "LICN",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "5분 +17.4% 급변 · 전일 대비 +14.3% — 추격 매수 주의"
-  ],
-  "title": "⚡ LICN 장중 급등 포착",
-  "body": "$0.048 (+14.3%) · 프리마켓 · 레벨 1 · 점수 14\n최근 회사 공시 있음 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +17.4% 급변 · 전일 대비 +14.3% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 13%\n추천 매수가 $0.046 지정가(기준가 $0.048의 −5%) · 체결 가능성 약 85% · 손익분기 $0.046\n숏 지지구간 $0.034–$0.048 · 손절 $0.024 · 1차목표 $0.072\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/10)\n⚠ 최근 악재 공시: 424B5 증자 서류(424B5) (11/10)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.048,
-  "level": 1,
-  "score": 14.0,
-  "prob": 12.916666666666668,
-  "cp": 6.559999999999999,
-  "rl": 0.2,
-  "stop": 0.024,
-  "zone": [
-   0.0336,
-   0.048
-  ],
-  "bp": 0.0456,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 11/10)",
-   "최근 악재 공시: 424B5 증자 서류(424B5) (11/10)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230202007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230202007",
-  "grade": "n/a"
- },
- {
-  "id": "TANH-1794405146",
-  "ts_kst": "2026-11-11 22:52",
-  "ts_utc": "2026-11-11T13:52:26+00:00",
-  "date_et": "2026-11-11",
-  "session": "pre",
-  "ticker": "TANH",
-  "types": [
-   "cover"
-  ],
-  "msgs": [
-   "커버 압력 72/100"
-  ],
-  "title": "🚀 TANH 커버 압력",
-  "body": "$34.470 (+17.0%) · 프리마켓 · 레벨 3 · 점수 44\n공매도 물량 대부분 손해 중, $39.90 넘으면 급등 가능성 ↑ · 시장에 도는 주식 621만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 커버 압력 72/100\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $32.746 지정가(기준가 $34.470의 −5%) · 체결 가능성 약 74% · 손익분기 $33.142\n숏 지지구간 $24.129–$24.129 · 손절 $17.235 · 1차목표 $39.898\n⚠ 역분할 2026-09-04\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 34.47,
-  "level": 3,
-  "score": 44.4,
-  "prob": 28.643216080402006,
-  "cp": 72.48066123201119,
-  "rl": 39.89799880981445,
-  "stop": 17.235,
-  "zone": [
-   24.128999999999998,
-   24.128999999999998
-  ],
-  "bp": 32.7465,
-  "tgt": 39.89799880981445,
-  "stp": 17.235,
-  "penalties": [
-   "역분할 2026-09-04"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150324005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150324005",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.15991236367929773,
-  "graded_bars": 10
- },
- {
   "id": "BURU-1794405741",
   "ts_kst": "2026-11-11 23:02",
   "ts_utc": "2026-11-11T14:02:21+00:00",
@@ -85587,6 +85501,84 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190131002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190131002",
+  "grade": "open"
+ },
+ {
+  "id": "BODI-1798576492",
+  "ts_kst": "2026-12-30 05:34",
+  "ts_utc": "2026-12-29T20:34:52+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "BODI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.9% · 거래량 평소의 5.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ BODI 장중 급등 포착",
+  "body": "$3.360 (+15.9%) · 정규장 · 레벨 2 · 점수 33\n공매도 물량 대부분 손해 중, $3.75 넘으면 급등 가능성 ↑ · 시장에 도는 주식 343만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +15.9% · 거래량 평소의 5.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.192 지정가(기준가 $3.360의 −5%) · 체결 가능성 약 54% · 손익분기 $3.231\n숏 지지구간 $3.000–$3.250 · 손절 $2.750 · 1차목표 $3.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.36,
+  "level": 2,
+  "score": 33.3,
+  "prob": 53.10196747632933,
+  "cp": 51.821083611252845,
+  "rl": 3.75,
+  "stop": 2.75,
+  "zone": [
+   3.0,
+   3.25
+  ],
+  "bp": 3.192,
+  "tgt": 3.75,
+  "stp": 2.75,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210628008%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210628008",
+  "grade": "open"
+ },
+ {
+  "id": "OWLS-1798576492",
+  "ts_kst": "2026-12-30 05:34",
+  "ts_utc": "2026-12-29T20:34:52+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "OWLS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +46.4% · 거래량 평소의 25.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ OWLS 장중 급등 포착",
+  "body": "$0.586 (+46.4%) · 정규장 · 레벨 2 · 점수 36\n$0.750 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,439만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +46.4% · 거래량 평소의 25.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.556 지정가(기준가 $0.586의 −5%) · 체결 가능성 약 82% · 손익분기 $0.563\n숏 지지구간 $0.410–$0.500 · 손절 $0.293 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5855,
+  "level": 2,
+  "score": 36.2,
+  "prob": 45.01661129568107,
+  "cp": 25.777474728517355,
+  "rl": 0.75,
+  "stop": 0.2927500009536743,
+  "zone": [
+   0.40985000133514404,
+   0.5
+  ],
+  "bp": 0.5562,
+  "tgt": 0.75,
+  "stp": 0.2927500009536743,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251016007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251016007",
   "grade": "open"
  }
 ]
