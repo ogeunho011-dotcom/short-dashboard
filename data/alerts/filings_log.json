@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BRNX",
-  "form": "4",
-  "acc": "0001213900-26-132291",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T17:36:40+00:00",
-  "accepted_kst": "12/24 02:36",
-  "polarity": "neutral",
-  "label": "소액 내부자 매수 $1,520 (기준 $100,000 미만)",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Brenmiller Nir",
-  "url": "https://www.sec.gov/Archives/edgar/data/1901215/000121390026132291/0001213900-26-132291-index.htm",
-  "seen_kst": "2026-12-24 02:38"
- },
- {
   "ticker": "ESOA",
   "form": "4",
   "acc": "0001104659-26-140492",
@@ -8821,5 +8804,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926040810/0001437749-26-040810-index.htm",
   "seen_kst": "2026-12-30 04:01"
+ },
+ {
+  "ticker": "RFL",
+  "form": "SCHEDULE 13D/A",
+  "acc": "0001213900-26-133481",
+  "items": "",
+  "filed": "2026-12-29",
+  "accepted": "2026-12-29T19:19:50+00:00",
+  "accepted_kst": "12/30 04:19",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026133481/0001213900-26-133481-index.htm",
+  "seen_kst": "2026-12-30 04:21"
  }
 ]
