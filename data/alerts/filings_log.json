@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "EZGO",
-  "form": "424B5",
-  "acc": "0001213900-26-132267",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T17:14:05+00:00",
-  "accepted_kst": "12/24 02:14",
-  "polarity": "neg",
-  "label": "증자 서류(424B5)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1806904/000121390026132267/0001213900-26-132267-index.htm",
-  "seen_kst": "2026-12-24 02:15"
- },
- {
   "ticker": "PHAR",
   "form": "6-K",
   "acc": "0001828316-26-000057",
@@ -8821,5 +8802,22 @@
   "headline": "Ng Chen Lok",
   "url": "https://www.sec.gov/Archives/edgar/data/2029138/000121390026133349/0001213900-26-133349-index.htm",
   "seen_kst": "2026-12-30 01:49"
+ },
+ {
+  "ticker": "WYY",
+  "form": "8-K",
+  "acc": "0001654954-26-010868",
+  "items": "5.02,9.01",
+  "filed": "2026-12-29",
+  "accepted": "2026-12-29T17:04:33+00:00",
+  "accepted_kst": "12/30 02:04",
+  "polarity": "neutral",
+  "label": "임원 변경",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "WidePoint Appoints Zeesuon Grace Park as Chief Financial Officer Seasoned Finance Executive Brings More Than Two Decades of Financial Leadership, Technology Ind",
+  "url": "https://www.sec.gov/Archives/edgar/data/1034760/000165495426010868/0001654954-26-010868-index.htm",
+  "seen_kst": "2026-12-30 02:07"
  }
 ]
