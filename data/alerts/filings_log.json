@@ -1,39 +1,5 @@
 [
  {
-  "ticker": "ZD",
-  "form": "4",
-  "acc": "0001214659-26-015738",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T18:15:59+00:00",
-  "accepted_kst": "12/24 03:15",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1084048/000121465926015738/0001214659-26-015738-index.htm",
-  "seen_kst": "2026-12-24 03:18"
- },
- {
-  "ticker": "RFL",
-  "form": "4",
-  "acc": "0001193125-26-508034",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T18:17:12+00:00",
-  "accepted_kst": "12/24 03:17",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1713863/000119312526508034/0001193125-26-508034-index.htm",
-  "seen_kst": "2026-12-24 03:18"
- },
- {
   "ticker": "CLNN",
   "form": "424B5",
   "acc": "0001437749-26-040622",
@@ -8819,5 +8785,41 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/95953/000009595326000119/0000095953-26-000119-index.htm",
   "seen_kst": "2026-12-30 05:55"
+ },
+ {
+  "ticker": "ACNT",
+  "form": "4",
+  "acc": "0000095953-26-000121",
+  "items": "",
+  "filed": "2026-12-29",
+  "accepted": "2026-12-29T20:55:18+00:00",
+  "accepted_kst": "12/30 05:55",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/95953/000009595326000121/0000095953-26-000121-index.htm",
+  "seen_kst": "2026-12-30 05:57"
+ },
+ {
+  "ticker": "MEDS",
+  "form": "8-K",
+  "acc": "0001493152-26-058589",
+  "items": "1.01,9.01",
+  "filed": "2026-12-29",
+  "accepted": "2026-12-29T20:55:26+00:00",
+  "accepted_kst": "12/30 05:55",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "Item 1.01 Entry into a Material Definitive Agreement. On December 29, 2026, DataMeds AI, Inc. (the “Company”) entered into a securities purchase agreement (the",
+  "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226058589/0001493152-26-058589-index.htm",
+  "seen_kst": "2026-12-30 05:57"
  }
 ]
