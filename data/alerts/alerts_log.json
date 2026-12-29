@@ -1,47 +1,5 @@
 [
  {
-  "id": "TTEC-1794387848",
-  "ts_kst": "2026-11-11 18:04",
-  "ts_utc": "2026-11-11T09:04:08+00:00",
-  "date_et": "2026-11-11",
-  "session": "pre",
-  "ticker": "TTEC",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 TTEC 상위 확률 신호",
-  "body": "$2.477 (+3.6%) · 프리마켓 · 레벨 3 · 점수 47\n공매도 물량 대부분 손해 중, $2.70 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.280 지정가(기준가 $2.400의 −5%) · 체결 가능성 약 47% · 손익분기 $2.308\n숏 지지구간 $2.300–$2.400 · 손절 $2.200 · 1차목표 $2.700\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.4769,
-  "level": 3,
-  "score": 47.2,
-  "prob": 53.44827586206896,
-  "cp": 63.4687814256728,
-  "rl": 2.7000000000000015,
-  "stop": 2.200000000000001,
-  "zone": [
-   2.300000000000001,
-   2.4000000000000012
-  ],
-  "bp": 2.28,
-  "tgt": 2.7000000000000015,
-  "stp": 2.200000000000001,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19960801001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19960801001",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.1274732855288927,
-  "graded_bars": 10
- },
- {
   "id": "PXLW-1794387848",
   "ts_kst": "2026-11-11 18:04",
   "ts_utc": "2026-11-11T09:04:08+00:00",
@@ -85604,6 +85562,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250828006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250828006",
+  "grade": "open"
+ },
+ {
+  "id": "AOMC-1798573021",
+  "ts_kst": "2026-12-30 04:37",
+  "ts_utc": "2026-12-29T19:37:01+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "AOMC",
+  "types": [
+   "cover"
+  ],
+  "msgs": [
+   "커버 압력 81/100"
+  ],
+  "title": "🚀 AOMC 커버 압력",
+  "body": "$13.275 (-1.4%) · 정규장 · 레벨 3 · 점수 40\n공매도 물량 대부분 손해 중, $13.86 넘으면 급등 가능성 ↑ · 시장에 도는 주식 235만 주뿐이라 쉽게 크게 움직임\n• 커버 압력 81/100\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $12.611 지정가(기준가 $13.275의 −5%) · 체결 가능성 약 73% · 손익분기 $12.763\n숏 지지구간 $9.292–$9.292 · 손절 $6.637 · 1차목표 $13.860\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-29\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 13.275,
+  "level": 3,
+  "score": 40.0,
+  "prob": 45.01661129568107,
+  "cp": 80.8074001517746,
+  "rl": 13.859999656677246,
+  "stop": 6.637499809265137,
+  "zone": [
+   9.29249973297119,
+   9.29249973297119
+  ],
+  "bp": 12.6112,
+  "tgt": 13.859999656677246,
+  "stp": 6.637499809265137,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-10-29"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
