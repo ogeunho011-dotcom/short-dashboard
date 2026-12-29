@@ -1,47 +1,5 @@
 [
  {
-  "id": "XCUR-1794344255",
-  "ts_kst": "2026-11-11 05:57",
-  "ts_utc": "2026-11-10T20:57:35+00:00",
-  "date_et": "2026-11-10",
-  "session": "regular",
-  "ticker": "XCUR",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +29.4% · 거래량 평소의 8.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ XCUR 장중 급등 포착",
-  "body": "$1.115 (+29.4%) · 정규장 · 레벨 2 · 점수 37\n$1.20 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 655만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +29.4% · 거래량 평소의 8.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.032 지정가(20일선, 기준가 대비 -7.5%) · 체결 가능성 약 52% · 손익분기 $1.044\n숏 지지구간 $0.900–$1.000 · 손절 $0.850 · 1차목표 $1.200\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.115,
-  "level": 2,
-  "score": 36.7,
-  "prob": 45.01661129568107,
-  "cp": 31.100168126302957,
-  "rl": 1.2,
-  "stop": 0.85,
-  "zone": [
-   0.9,
-   1.0
-  ],
-  "bp": 1.0315,
-  "tgt": 1.2,
-  "stp": 0.85,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190731009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190731009",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.1633991262324722,
-  "graded_bars": 10
- },
- {
   "id": "NCMI-fil-0001193125-26-455387",
   "ts_kst": "2026-11-11 06:08",
   "ts_utc": "2026-11-10T21:08:35+00:00",
@@ -85620,5 +85578,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "n/a"
+ },
+ {
+  "id": "JUNS-1798562813",
+  "ts_kst": "2026-12-30 01:46",
+  "ts_utc": "2026-12-29T16:46:53+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "JUNS",
+  "types": [
+   "cover"
+  ],
+  "msgs": [
+   "커버 압력 71/100"
+  ],
+  "title": "🚀 JUNS 커버 압력",
+  "body": "$4.587 (+22.3%) · 정규장 · 레벨 3 · 점수 53\n공매도 물량 대부분 손해 중, $5.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 132만 주뿐이라 쉽게 크게 움직임\n• 커버 압력 71/100\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $4.357 지정가(기준가 $4.587의 −5%) · 체결 가능성 약 78% · 손익분기 $4.410\n숏 지지구간 $4.000–$4.500 · 손절 $3.500 · 1차목표 $5.000\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 4.5868,
+  "level": 3,
+  "score": 52.6,
+  "prob": 44.88721098213993,
+  "cp": 70.94021707329823,
+  "rl": 5.0,
+  "stop": 3.5,
+  "zone": [
+   4.0,
+   4.5
+  ],
+  "bp": 4.3575,
+  "tgt": 5.0,
+  "stp": 3.5,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241203001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241203001",
+  "grade": "open"
  }
 ]
