@@ -1,47 +1,5 @@
 [
  {
-  "id": "HUHU-1794394110",
-  "ts_kst": "2026-11-11 19:48",
-  "ts_utc": "2026-11-11T10:48:30+00:00",
-  "date_et": "2026-11-11",
-  "session": "pre",
-  "ticker": "HUHU",
-  "types": [
-   "pregap"
-  ],
-  "msgs": [
-   "프리마켓 갭 +59.4%"
-  ],
-  "title": "🚀 HUHU 프리마켓 갭",
-  "body": "$0.608 (+59.4%) · 프리마켓 · 레벨 3 · 점수 43\n갭 상승 후 버티는 중 · $1 미만, 상장폐지 주의\n• 프리마켓 갭 +59.4%\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.577 지정가(기준가 $0.608의 −5%) · 체결 가능성 약 84% · 손익분기 $0.584\n숏 지지구간 $0.425–$0.500 · 손절 $0.304 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.6075,
-  "level": 3,
-  "score": 43.4,
-  "prob": 31.25,
-  "cp": 41.32286079843336,
-  "rl": 1.0,
-  "stop": 0.30375,
-  "zone": [
-   0.42525,
-   0.5
-  ],
-  "bp": 0.5771,
-  "tgt": 1.0,
-  "stp": 0.30375,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241022002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241022002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.506,
-  "graded_bars": 1
- },
- {
   "id": "INLF-1794395024",
   "ts_kst": "2026-11-11 20:03",
   "ts_utc": "2026-11-11T11:03:44+00:00",
@@ -85599,6 +85557,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250307006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250307006",
+  "grade": "open"
+ },
+ {
+  "id": "SNTI-1798575592",
+  "ts_kst": "2026-12-30 05:19",
+  "ts_utc": "2026-12-29T20:19:52+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "SNTI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +56.0% · 거래량 평소의 1245.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SNTI 장중 급등 포착",
+  "body": "$1.841 (+56.0%) · 정규장 · 레벨 2 · 점수 32\n공매도 물량 대부분 손해 중, $2.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +56.0% · 거래량 평소의 1245.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 50%\n추천 매수가 $1.749 지정가(기준가 $1.841의 −5%) · 체결 가능성 약 76% · 손익분기 $1.770\n숏 지지구간 $1.289–$1.841 · 손절 $0.921 · 1차목표 $2.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-19\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.8411,
+  "level": 2,
+  "score": 31.8,
+  "prob": 49.80204908559177,
+  "cp": 70.38131911505648,
+  "rl": 2.0,
+  "stop": 0.9205499887466431,
+  "zone": [
+   1.2887699842453002,
+   1.8410999774932861
+  ],
+  "bp": 1.749,
+  "tgt": 2.0,
+  "stp": 0.9205499887466431,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-11-19",
+   "희석 위험 75/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210526002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210526002",
   "grade": "open"
  }
 ]
