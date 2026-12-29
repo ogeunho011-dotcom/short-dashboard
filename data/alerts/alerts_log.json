@@ -1,91 +1,5 @@
 [
  {
-  "id": "SNWV-fil-0001628280-26-072832",
-  "ts_kst": "2026-11-11 07:52",
-  "ts_utc": "2026-11-10T22:52:39+00:00",
-  "date_et": "2026-11-10",
-  "session": "filing",
-  "ticker": "SNWV",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K FDA 승인·허가"
-  ],
-  "title": "📢 SNWV 호재 공시",
-  "body": "8-K · FDA 승인·허가 (11/11 07:09 KST)\nSanuwave Announces Q3 FY2026 Financial Results Q3 2026 revenues were $8.6 million, down 24% from $11.3 million in Q3 2025. Q3 2026 gross mar\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250307007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250307007",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001628280-26-072832",
-   "items": "2.02,9.01",
-   "label": "FDA 승인·허가",
-   "cats": [
-    "FDA 승인·허가"
-   ],
-   "strength": 5,
-   "headline": "Sanuwave Announces Q3 FY2026 Financial Results Q3 2026 revenues were $8.6 million, down 24% from $11.3 million in Q3 2025. Q3 2026 gross margin was 77.3%, versu",
-   "url": "https://www.sec.gov/Archives/edgar/data/1417663/000162828026072832/0001628280-26-072832-index.htm",
-   "accepted_kst": "11/11 07:09",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "FUN-fil-0001999001-26-000113",
-  "ts_kst": "2026-11-11 07:52",
-  "ts_utc": "2026-11-10T22:52:39+00:00",
-  "date_et": "2026-11-10",
-  "session": "filing",
-  "ticker": "FUN",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "4 내부자 장내 매수 $14,929,000"
-  ],
-  "title": "📢 FUN 호재 공시",
-  "body": "4 · 내부자 장내 매수 $14,929,000 (11/11 07:43 KST)\nJAFFER REHAN\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNYS0240702001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNYS0240702001",
-  "grade": "n/a",
-  "filing": {
-   "form": "4",
-   "acc": "0001999001-26-000113",
-   "items": "",
-   "label": "내부자 장내 매수 $14,929,000",
-   "cats": [
-    "내부자 장내 매수"
-   ],
-   "strength": 4,
-   "headline": "JAFFER REHAN",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000113/0001999001-26-000113-index.htm",
-   "accepted_kst": "11/11 07:43",
-   "polarity": "pos"
-  }
- },
- {
   "id": "LGVN-1794354350",
   "ts_kst": "2026-11-11 08:45",
   "ts_utc": "2026-11-10T23:45:50+00:00",
@@ -85592,6 +85506,88 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251016007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251016007",
+  "grade": "open"
+ },
+ {
+  "id": "YDDL-1798569409",
+  "ts_kst": "2026-12-30 03:36",
+  "ts_utc": "2026-12-29T18:36:49+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "YDDL",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +71.9% · 거래량 평소의 4380.9배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 YDDL 장중 급등 포착 · 상위 확률 신호",
+  "body": "$1.375 (+71.9%) · 정규장 · 레벨 3 · 점수 46\n공매도 물량 대부분 손해 중, $1.40 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,026만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +71.9% · 거래량 평소의 4380.9배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.306 지정가(기준가 $1.375의 −5%) · 체결 가능성 약 48% · 손익분기 $1.322\n숏 지지구간 $1.100–$1.200 · 손절 $1.000 · 1차목표 $1.400\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.375,
+  "level": 3,
+  "score": 45.9,
+  "prob": 53.04955871673375,
+  "cp": 53.17370881728802,
+  "rl": 1.4,
+  "stop": 1.0,
+  "zone": [
+   1.1,
+   1.2000000000000002
+  ],
+  "bp": 1.3062,
+  "tgt": 1.4,
+  "stp": 1.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251009003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251009003",
+  "grade": "open"
+ },
+ {
+  "id": "SLND-1798569409",
+  "ts_kst": "2026-12-30 03:36",
+  "ts_utc": "2026-12-29T18:36:49+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "SLND",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +22.1% · 거래량 평소의 134.8배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SLND 장중 급등 포착",
+  "body": "$0.521 (+22.1%) · 정규장 · 레벨 3 · 점수 44\n$0.550 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +22.1% · 거래량 평소의 134.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 40%\n추천 매수가 $0.495 지정가(기준가 $0.521의 −5%) · 체결 가능성 약 69% · 손익분기 $0.501\n숏 지지구간 $0.450–$0.500 · 손절 $0.425 · 1차목표 $0.550\n⚠ 최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/28)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5215,
+  "level": 3,
+  "score": 44.0,
+  "prob": 40.1920838822614,
+  "cp": 29.504147386604945,
+  "rl": 0.55,
+  "stop": 0.425,
+  "zone": [
+   0.45,
+   0.5
+  ],
+  "bp": 0.4954,
+  "tgt": 0.55,
+  "stp": 0.425,
+  "penalties": [
+   "최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/28)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
