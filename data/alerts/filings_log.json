@@ -1,23 +1,6 @@
 [
  {
   "ticker": "ZD",
-  "form": "144",
-  "acc": "0001959173-26-008972",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T14:48:43+00:00",
-  "accepted_kst": "12/23 23:48",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1084048/000195917326008972/0001959173-26-008972-index.htm",
-  "seen_kst": "2026-12-24 03:18"
- },
- {
-  "ticker": "ZD",
   "form": "4",
   "acc": "0001214659-26-015738",
   "items": "",
@@ -8819,5 +8802,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1315399/000143774926040824/0001437749-26-040824-index.htm",
   "seen_kst": "2026-12-30 05:52"
+ },
+ {
+  "ticker": "ACNT",
+  "form": "4",
+  "acc": "0000095953-26-000119",
+  "items": "",
+  "filed": "2026-12-29",
+  "accepted": "2026-12-29T20:53:45+00:00",
+  "accepted_kst": "12/30 05:53",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/95953/000009595326000119/0000095953-26-000119-index.htm",
+  "seen_kst": "2026-12-30 05:55"
  }
 ]
