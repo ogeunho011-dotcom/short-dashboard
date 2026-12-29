@@ -1,49 +1,5 @@
 [
  {
-  "id": "INLF-1794395024",
-  "ts_kst": "2026-11-11 20:03",
-  "ts_utc": "2026-11-11T11:03:44+00:00",
-  "date_et": "2026-11-11",
-  "session": "pre",
-  "ticker": "INLF",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "5분 +18.1% 급변 · 전일 대비 +16.3% — 추격 매수 주의"
-  ],
-  "title": "⚡ INLF 장중 급등 포착",
-  "body": "$0.633 (+16.3%) · 프리마켓 · 레벨 1 · 점수 21\n공매도 물량 대부분 손해 중 · 시장에 도는 주식 640만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 +18.1% 급변 · 전일 대비 +16.3% — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.602 지정가(기준가 $0.633의 −5%) · 체결 가능성 약 73% · 손익분기 $0.609\n숏 지지구간 $0.443–$0.500 · 손절 $0.317 · 1차목표 $1.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/20)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.6334,
-  "level": 1,
-  "score": 20.6,
-  "prob": 38.456237077877326,
-  "cp": 54.100441058977516,
-  "rl": 1.0,
-  "stop": 0.3167,
-  "zone": [
-   0.44337999999999994,
-   0.5
-  ],
-  "bp": 0.6017,
-  "tgt": 1.0,
-  "stp": 0.3167,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/20)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250102004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250102004",
-  "grade": "miss",
-  "grade_day": 5,
-  "grade_ret": -0.506,
-  "graded_bars": 5
- },
- {
   "id": "APT-1794395150",
   "ts_kst": "2026-11-11 20:05",
   "ts_utc": "2026-11-11T11:05:50+00:00",
@@ -85600,6 +85556,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210526002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210526002",
+  "grade": "open"
+ },
+ {
+  "id": "VAI-1798576045",
+  "ts_kst": "2026-12-30 05:27",
+  "ts_utc": "2026-12-29T20:27:25+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "VAI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +32.7% · 거래량 평소의 32.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ VAI 장중 급등 포착",
+  "body": "$3.650 (+32.7%) · 정규장 · 레벨 1 · 점수 23\n공매도 물량 대부분 손해 중, $4.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +32.7% · 거래량 평소의 32.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $3.468 지정가(기준가 $3.650의 −5%) · 체결 가능성 약 56% · 손익분기 $3.509\n숏 지지구간 $3.500–$3.650 · 손절 $3.250 · 1차목표 $4.000\n⚠ 희석 위험 70/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.65,
+  "level": 1,
+  "score": 23.3,
+  "prob": 47.808764940239065,
+  "cp": 52.3705013942325,
+  "rl": 4.0,
+  "stop": 3.25,
+  "zone": [
+   3.5,
+   3.6500000953674316
+  ],
+  "bp": 3.4675,
+  "tgt": 4.0,
+  "stp": 3.25,
+  "penalties": [
+   "희석 위험 70/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180316005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180316005",
   "grade": "open"
  }
 ]
