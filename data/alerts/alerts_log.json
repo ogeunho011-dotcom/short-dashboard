@@ -1,92 +1,5 @@
 [
  {
-  "id": "NTHI-1794342745",
-  "ts_kst": "2026-11-11 05:32",
-  "ts_utc": "2026-11-10T20:32:25+00:00",
-  "date_et": "2026-11-10",
-  "session": "regular",
-  "ticker": "NTHI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.3% · 거래량 평소의 4.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ NTHI 장중 급등 포착",
-  "body": "$4.360 (+16.3%) · 정규장 · 레벨 2 · 점수 29\n공매도 물량 대부분 손해 중, $4.50 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증\n• 전일 대비 +16.3% · 거래량 평소의 4.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $4.142 지정가(기준가 $4.360의 −5%) · 체결 가능성 약 55% · 손익분기 $4.192\n숏 지지구간 $4.000–$4.250 · 손절 $3.750 · 1차목표 $4.500\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.36,
-  "level": 2,
-  "score": 29.4,
-  "prob": 53.44827586206896,
-  "cp": 56.70861549098366,
-  "rl": 4.5,
-  "stop": 3.75,
-  "zone": [
-   4.0,
-   4.25
-  ],
-  "bp": 4.142,
-  "tgt": 4.5,
-  "stp": 3.75,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250326009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250326009",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.010055045871559592,
-  "graded_bars": 2
- },
- {
-  "id": "FLYE-1794343052",
-  "ts_kst": "2026-11-11 05:37",
-  "ts_utc": "2026-11-10T20:37:32+00:00",
-  "date_et": "2026-11-10",
-  "session": "regular",
-  "ticker": "FLYE",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 15k (당일 평균 6.6배)"
-  ],
-  "title": "🚀 FLYE 거래량 급증",
-  "body": "$2.480 (+14.3%) · 정규장 · 레벨 3 · 점수 40\n$2.75 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 163만 주뿐이라 쉽게 크게 움직임\n• 5분 거래량 15k (당일 평균 6.6배)\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $2.373 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -4.3%) · 체결 가능성 약 65% · 손익분기 $2.401\n숏 지지구간 $2.000–$2.250 · 손절 $1.750 · 1차목표 $2.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.48,
-  "level": 3,
-  "score": 40.3,
-  "prob": 38.456237077877326,
-  "cp": 47.213956456070804,
-  "rl": 2.75,
-  "stop": 1.75,
-  "zone": [
-   2.0,
-   2.25
-  ],
-  "bp": 2.3727,
-  "tgt": 2.75,
-  "stp": 1.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240606001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240606001",
-  "grade": "miss",
-  "grade_day": 7,
-  "grade_ret": -0.3003548387096774,
-  "graded_bars": 7
- },
- {
   "id": "MBIO-1794343941",
   "ts_kst": "2026-11-11 05:52",
   "ts_utc": "2026-11-10T20:52:21+00:00",
@@ -85626,5 +85539,90 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251016007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251016007",
   "grade": "open"
+ },
+ {
+  "id": "SLND-1798562063",
+  "ts_kst": "2026-12-30 01:34",
+  "ts_utc": "2026-12-29T16:34:23+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "SLND",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +16.2% · 거래량 평소의 248.2배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 49%)"
+  ],
+  "title": "🚀 SLND 장중 급등 포착 · 상위 확률 신호",
+  "body": "$0.496 (+16.2%) · 정규장 · 레벨 3 · 점수 46\n$0.550 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +16.2% · 거래량 평소의 248.2배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 49%)\n10일 내 셋업 성공 확률(보정): 49%\n추천 매수가 $0.471 지정가(기준가 $0.496의 −5%) · 체결 가능성 약 69% · 손익분기 $0.477\n숏 지지구간 $0.450–$0.496 · 손절 $0.425 · 1차목표 $0.550\n⚠ 최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/28)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.4962,
+  "level": 3,
+  "score": 45.9,
+  "prob": 48.955701018193444,
+  "cp": 32.37704349827935,
+  "rl": 0.55,
+  "stop": 0.425,
+  "zone": [
+   0.45,
+   0.49619999527931213
+  ],
+  "bp": 0.4714,
+  "tgt": 0.55,
+  "stp": 0.425,
+  "penalties": [
+   "최근 악재 공시: 8-K 상장 유지 기준 미달·상폐 위험 (12/28)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "ENLV-1798562063",
+  "ts_kst": "2026-12-30 01:34",
+  "ts_utc": "2026-12-29T16:34:23+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "ENLV",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +16.2% · 거래량 평소의 7.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ENLV 장중 급등 포착",
+  "body": "$1.545 (+16.2%) · 정규장 · 레벨 2 · 점수 27\n오늘 거래량 평소의 3배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +16.2% · 거래량 평소의 7.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $1.522 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -1.5%) · 체결 가능성 약 85% · 손익분기 $1.541\n숏 지지구간 $1.081–$1.545 · 손절 $0.772 · 1차목표 $2.317\n⚠ 역분할 2026-12-28\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.545,
+  "level": 2,
+  "score": 26.8,
+  "prob": 28.643216080402006,
+  "cp": 22.0,
+  "rl": 10.0,
+  "stop": 0.7724999785423279,
+  "zone": [
+   1.081499969959259,
+   1.5449999570846558
+  ],
+  "bp": 1.5224,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 2026-12-28",
+   "희석 위험 85/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190326002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190326002",
+  "grade": "n/a"
  }
 ]
