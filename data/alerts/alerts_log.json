@@ -1,91 +1,5 @@
 [
  {
-  "id": "LVO-fil-0001213900-26-118088",
-  "ts_kst": "2026-11-11 07:52",
-  "ts_utc": "2026-11-10T22:52:39+00:00",
-  "date_et": "2026-11-10",
-  "session": "filing",
-  "ticker": "LVO",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 실적 호조·가이던스 상향"
-  ],
-  "title": "📢 LVO 호재 공시",
-  "body": "8-K · 실적 호조·가이던스 상향 (11/11 07:00 KST)\nLiveOne (Nasdaq: LVO) Releases Preliminary H1 Fiscal 2027 Results: $37.3 Million in Revenue and Record Audio Adjusted EBITDA* of $7.8 Millio\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211006004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211006004",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001213900-26-118088",
-   "items": "2.02,7.01,9.01",
-   "label": "실적 호조·가이던스 상향",
-   "cats": [
-    "실적 호조·가이던스 상향"
-   ],
-   "strength": 4,
-   "headline": "LiveOne (Nasdaq: LVO) Releases Preliminary H1 Fiscal 2027 Results: $37.3 Million in Revenue and Record Audio Adjusted EBITDA* of $7.8 Million, Up 619% Year-Over",
-   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026118088/0001213900-26-118088-index.htm",
-   "accepted_kst": "11/11 07:00",
-   "polarity": "pos"
-  }
- },
- {
-  "id": "DTI-fil-0001193125-26-455713",
-  "ts_kst": "2026-11-11 07:52",
-  "ts_utc": "2026-11-10T22:52:39+00:00",
-  "date_et": "2026-11-10",
-  "session": "filing",
-  "ticker": "DTI",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "4 내부자 장내 매수 $164,300"
-  ],
-  "title": "📢 DTI 호재 공시",
-  "body": "4 · 내부자 장내 매수 $164,300 (11/11 07:06 KST)\nPrejean Robert Wayne\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211229006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211229006",
-  "grade": "n/a",
-  "filing": {
-   "form": "4",
-   "acc": "0001193125-26-455713",
-   "items": "",
-   "label": "내부자 장내 매수 $164,300",
-   "cats": [
-    "내부자 장내 매수"
-   ],
-   "strength": 4,
-   "headline": "Prejean Robert Wayne",
-   "url": "https://www.sec.gov/Archives/edgar/data/1884516/000119312526455713/0001193125-26-455713-index.htm",
-   "accepted_kst": "11/11 07:06",
-   "polarity": "pos"
-  }
- },
- {
   "id": "SNWV-fil-0001628280-26-072832",
   "ts_kst": "2026-11-11 07:52",
   "ts_utc": "2026-11-10T22:52:39+00:00",
@@ -85600,6 +85514,84 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240910009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240910009",
+  "grade": "open"
+ },
+ {
+  "id": "BODI-1798569261",
+  "ts_kst": "2026-12-30 03:34",
+  "ts_utc": "2026-12-29T18:34:21+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "BODI",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +18.3% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ BODI 장중 급등 포착",
+  "body": "$3.430 (+18.3%) · 정규장 · 레벨 2 · 점수 33\n공매도 물량 대부분 손해 중, $3.75 넘으면 급등 가능성 ↑ · 시장에 도는 주식 343만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +18.3% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.307 지정가(60일선, 기준가 대비 -3.6%) · 체결 가능성 약 65% · 손익분기 $3.347\n숏 지지구간 $3.000–$3.250 · 손절 $2.750 · 1차목표 $3.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.43,
+  "level": 2,
+  "score": 33.1,
+  "prob": 53.10247437959145,
+  "cp": 58.75441498551703,
+  "rl": 3.75,
+  "stop": 2.75,
+  "zone": [
+   3.0,
+   3.25
+  ],
+  "bp": 3.307,
+  "tgt": 3.75,
+  "stp": 2.75,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210628008%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210628008",
+  "grade": "open"
+ },
+ {
+  "id": "OWLS-1798569261",
+  "ts_kst": "2026-12-30 03:34",
+  "ts_utc": "2026-12-29T18:34:21+00:00",
+  "date_et": "2026-12-29",
+  "session": "regular",
+  "ticker": "OWLS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +26.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ OWLS 장중 급등 포착",
+  "body": "$0.505 (+26.3%) · 정규장 · 레벨 2 · 점수 36\n$0.750 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,439만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +26.3% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.485 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -4.0%) · 체결 가능성 약 84% · 손익분기 $0.491\n숏 지지구간 $0.354–$0.500 · 손절 $0.253 · 1차목표 $0.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.5053,
+  "level": 2,
+  "score": 36.4,
+  "prob": 45.01661129568107,
+  "cp": 17.393251787681436,
+  "rl": 0.75,
+  "stop": 0.2526499927043915,
+  "zone": [
+   0.35370998978614804,
+   0.5
+  ],
+  "bp": 0.485,
+  "tgt": 0.75,
+  "stp": 0.2526499927043915,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251016007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251016007",
   "grade": "open"
  }
 ]
