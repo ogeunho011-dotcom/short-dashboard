@@ -1,47 +1,5 @@
 [
  {
-  "id": "OPTX-1794410575",
-  "ts_kst": "2026-11-12 00:22",
-  "ts_utc": "2026-11-11T15:22:55+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "OPTX",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.4% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ OPTX 장중 급등 포착",
-  "body": "$6.256 (+15.4%) · 정규장 · 레벨 1 · 점수 20\n$7.00 넘으면 공매도 되사기 압박 ↑ · 갭 상승 후 버티는 중\n• 전일 대비 +15.4% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $6.123 지정가(20일선, 기준가 대비 -2.1%) · 체결 가능성 약 82% · 손익분기 $6.196\n숏 지지구간 $6.000–$6.256 · 손절 $5.500 · 1차목표 $7.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 6.2563,
-  "level": 1,
-  "score": 20.5,
-  "prob": 45.01661129568107,
-  "cp": 40.560432806944846,
-  "rl": 7.0,
-  "stop": 5.5,
-  "zone": [
-   6.0,
-   6.25629997253418
-  ],
-  "bp": 6.1226,
-  "tgt": 7.0,
-  "stp": 5.5,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220124007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220124007",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 0.02655918644358047,
-  "graded_bars": 3
- },
- {
   "id": "DJT-1794410711",
   "ts_kst": "2026-11-12 00:25",
   "ts_utc": "2026-11-11T15:25:11+00:00",
@@ -85696,6 +85654,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a"
+ },
+ {
+  "id": "SMX-1798648214",
+  "ts_kst": "2026-12-31 01:30",
+  "ts_utc": "2026-12-30T16:30:14+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "SMX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +33.9% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SMX 장중 급등 포착",
+  "body": "$11.070 (+33.9%) · 정규장 · 레벨 2 · 점수 29\n시장에 도는 주식 180만 주뿐이라 쉽게 크게 움직임 · $10 다시 회복 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +33.9% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $10.516 지정가(기준가 $11.070의 −5%) · 체결 가능성 약 75% · 손익분기 $10.643\n숏 지지구간 $7.749–$10.000 · 손절 $5.535 · 1차목표 $30.000\n⚠ 역분할 2026-12-28\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 11.07,
+  "level": 2,
+  "score": 29.0,
+  "prob": 21.428571428571427,
+  "cp": 23.452350716784203,
+  "rl": 30.0,
+  "stop": 5.534999847412109,
+  "zone": [
+   7.748999786376952,
+   10.0
+  ],
+  "bp": 10.5165,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 2026-12-28"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230308004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230308004",
   "grade": "n/a"
  }
 ]
