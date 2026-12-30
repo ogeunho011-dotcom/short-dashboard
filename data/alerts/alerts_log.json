@@ -1,49 +1,5 @@
 [
  {
-  "id": "NWTG-1794411952",
-  "ts_kst": "2026-11-12 00:45",
-  "ts_utc": "2026-11-11T15:45:52+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "NWTG",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.5% · 거래량 평소의 29.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ NWTG 장중 급등 포착",
-  "body": "$0.856 (+22.5%) · 정규장 · 레벨 3 · 점수 41\n$0.900 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 542만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +22.5% · 거래량 평소의 29.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.813 지정가(기준가 $0.856의 −5%) · 체결 가능성 약 75% · 손익분기 $0.823\n숏 지지구간 $0.750–$0.800 · 손절 $0.700 · 1차목표 $0.900\n⚠ 최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (11/10)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.8563,
-  "level": 3,
-  "score": 41.3,
-  "prob": 38.456237077877326,
-  "cp": 52.79802285586474,
-  "rl": 0.9000000000000004,
-  "stop": 0.7000000000000002,
-  "zone": [
-   0.7500000000000002,
-   0.8000000000000003
-  ],
-  "bp": 0.8135,
-  "tgt": 0.9000000000000004,
-  "stp": 0.7000000000000002,
-  "penalties": [
-   "최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (11/10)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230815006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230815006",
-  "grade": "hit",
-  "grade_day": 3,
-  "grade_ret": 0.10126378713828532,
-  "graded_bars": 3
- },
- {
   "id": "OBAI-1794411952",
   "ts_kst": "2026-11-12 00:45",
   "ts_utc": "2026-11-11T15:45:52+00:00",
@@ -85681,6 +85637,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230928001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230928001",
+  "grade": "open"
+ },
+ {
+  "id": "MWG-1798651801",
+  "ts_kst": "2026-12-31 02:30",
+  "ts_utc": "2026-12-30T17:30:01+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "MWG",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.1% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ MWG 장중 급등 포착",
+  "body": "$2.940 (+17.1%) · 정규장 · 레벨 1 · 점수 22\n공매도 물량 대부분 손해 중, $3.00 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +17.1% · 거래량 평소의 3.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.793 지정가(기준가 $2.940의 −5%) · 체결 가능성 약 51% · 손익분기 $2.827\n숏 지지구간 $2.500–$2.654 · 손절 $2.400 · 1차목표 $3.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.9399,
+  "level": 1,
+  "score": 21.7,
+  "prob": 52.91666666666666,
+  "cp": 59.08293382600173,
+  "rl": 2.9999999999999996,
+  "stop": 2.3999999999999995,
+  "zone": [
+   2.4999999999999996,
+   2.6539649724960324
+  ],
+  "bp": 2.7929,
+  "tgt": 2.9999999999999996,
+  "stp": 2.3999999999999995,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
