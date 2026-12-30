@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "CRE",
-  "form": "6-K",
-  "acc": "0001213900-26-132487",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:15:31+00:00",
-  "accepted_kst": "12/24 06:15",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Change in Registrant’s Certifying Accountant On December 22, 2026, the Audit Committee of the Board of Directors (the “Audit Committee”) of Cre8 Enterprise Limi",
-  "url": "https://www.sec.gov/Archives/edgar/data/2003977/000121390026132487/0001213900-26-132487-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "NKTR",
   "form": "8-K",
   "acc": "0001213900-26-132483",
@@ -8832,5 +8815,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1075736/000107573626000156/0001075736-26-000156-index.htm",
   "seen_kst": "2026-12-31 04:17"
+ },
+ {
+  "ticker": "CXDO",
+  "form": "4",
+  "acc": "0002003979-26-000006",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T19:16:55+00:00",
+  "accepted_kst": "12/31 04:16",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1075736/000200397926000006/0002003979-26-000006-index.htm",
+  "seen_kst": "2026-12-31 04:19"
  }
 ]
