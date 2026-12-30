@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BOLD",
-  "form": "3",
-  "acc": "0001193125-26-508593",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:17:21+00:00",
-  "accepted_kst": "12/24 06:17",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526508593/0001193125-26-508593-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "SATL",
   "form": "8-K",
   "acc": "0001874315-26-000062",
@@ -8828,5 +8811,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1075736/000107573626000166/0001075736-26-000166-index.htm",
   "seen_kst": "2026-12-31 04:57"
+ },
+ {
+  "ticker": "GRX",
+  "form": "4",
+  "acc": "0001185533-26-000022",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T19:58:04+00:00",
+  "accepted_kst": "12/31 04:58",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1391437/000118553326000022/0001185533-26-000022-index.htm",
+  "seen_kst": "2026-12-31 04:59"
  }
 ]
