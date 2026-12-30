@@ -1,47 +1,5 @@
 [
  {
-  "id": "BAER-1794410575",
-  "ts_kst": "2026-11-12 00:22",
-  "ts_utc": "2026-11-11T15:22:55+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "BAER",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.2% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BAER 장중 급등 포착",
-  "body": "$0.230 (+16.2%) · 정규장 · 레벨 1 · 점수 9\n$0.300 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 전일 대비 +16.2% · 거래량 평소의 3.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 19%\n추천 매수가 $0.213 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -7.5%) · 체결 가능성 약 75% · 손익분기 $0.215\n숏 지지구간 $0.161–$0.200 · 손절 $0.115 · 1차목표 $0.300\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2299,
-  "level": 1,
-  "score": 8.6,
-  "prob": 18.993839835728956,
-  "cp": 10.356274492931606,
-  "rl": 0.30000000000000004,
-  "stop": 0.11495000123977661,
-  "zone": [
-   0.16093000173568725,
-   0.2
-  ],
-  "bp": 0.2127,
-  "tgt": 0.30000000000000004,
-  "stp": 0.11495000123977661,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230125003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230125003",
-  "grade": "hit",
-  "grade_day": 7,
-  "grade_ret": 0.1464575902566334,
-  "graded_bars": 7
- },
- {
   "id": "OPTX-1794410575",
   "ts_kst": "2026-11-12 00:22",
   "ts_utc": "2026-11-11T15:22:55+00:00",
@@ -78539,10 +78497,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201001010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201001010",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.023531568228105766,
+  "graded_bars": 2
  },
  {
   "id": "TDTH-1798484235",
@@ -79392,7 +79350,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230913005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230913005",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.10174468085106336,
+  "graded_bars": 2
  },
  {
   "id": "CSAI-1798484373",
@@ -79992,10 +79953,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201001010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201001010",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.026786885245901566,
+  "graded_bars": 2
  },
  {
   "id": "TCRX-1798491571",
@@ -85695,5 +85656,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180911001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180911001",
   "grade": "open"
+ },
+ {
+  "id": "OMSW-1798647905",
+  "ts_kst": "2026-12-31 01:25",
+  "ts_utc": "2026-12-30T16:25:05+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "OMSW",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.1% · 거래량 평소의 22.0배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ OMSW 장중 급등 포착",
+  "body": "$0.038 (+15.1%) · 정규장 · 레벨 2 · 점수 30\n시장에 도는 주식 236만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 13배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +15.1% · 거래량 평소의 22.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.036 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -5.5%) · 체결 가능성 약 85% · 손익분기 $0.036\n숏 지지구간 $0.027–$0.038 · 손절 $0.019 · 1차목표 $0.057\n⚠ 424B 증자 설명서 2건 (30일 내, 최근 12/22)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.0381,
+  "level": 2,
+  "score": 29.6,
+  "prob": 28.643216080402006,
+  "cp": 2.0,
+  "rl": 15.0,
+  "stop": 0.019050000235438347,
+  "zone": [
+   0.026670000329613683,
+   0.038100000470876694
+  ],
+  "bp": 0.036,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 2건 (30일 내, 최근 12/22)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a"
  }
 ]
