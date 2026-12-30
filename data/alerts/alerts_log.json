@@ -1,50 +1,5 @@
 [
  {
-  "id": "RCT-1794421111",
-  "ts_kst": "2026-11-12 03:18",
-  "ts_utc": "2026-11-11T18:18:31+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "RCT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +19.5% · 거래량 평소의 7.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ RCT 장중 급등 포착",
-  "body": "$0.037 (+19.5%) · 정규장 · 레벨 2 · 점수 38\n오늘 거래량 평소의 9배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +19.5% · 거래량 평소의 7.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.035 지정가(기준가 $0.037의 −5%) · 체결 가능성 약 85% · 손익분기 $0.035\n숏 지지구간 $0.026–$0.037 · 손절 $0.018 · 1차목표 $0.060\n⚠ 424B 증자 설명서 3건 (30일 내, 최근 10/19)\n⚠ 희석 위험 85/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.0368,
-  "level": 2,
-  "score": 38.5,
-  "prob": 38.456237077877326,
-  "cp": 15.143071999977902,
-  "rl": 0.06,
-  "stop": 0.018400000408291817,
-  "zone": [
-   0.025760000571608543,
-   0.03680000081658363
-  ],
-  "bp": 0.035,
-  "tgt": 0.06,
-  "stp": 0.018400000408291817,
-  "penalties": [
-   "424B 증자 설명서 3건 (30일 내, 최근 10/19)",
-   "희석 위험 85/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250321007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250321007",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 9.340467657338666,
-  "graded_bars": 2
- },
- {
   "id": "WHLR-1794421566",
   "ts_kst": "2026-11-12 03:26",
   "ts_utc": "2026-11-11T18:26:06+00:00",
@@ -62820,10 +62775,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220713007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220713007",
-  "grade": "open_hit",
+  "grade": "open",
   "grade_day": null,
   "grade_ret": null,
-  "graded_bars": 1
+  "graded_bars": 5
  },
  {
   "id": "CARS-1797883297",
@@ -70235,10 +70190,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220713007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220713007",
-  "grade": "open_hit",
+  "grade": "open",
   "grade_day": null,
   "grade_ret": null,
-  "graded_bars": 1
+  "graded_bars": 3
  },
  {
   "id": "UP-1798048386",
@@ -85640,6 +85595,50 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250205004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250205004",
+  "grade": "open"
+ },
+ {
+  "id": "DFLI-1798664115",
+  "ts_kst": "2026-12-31 05:55",
+  "ts_utc": "2026-12-30T20:55:15+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "DFLI",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +171.9% · 거래량 평소의 4219.2배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 53%)"
+  ],
+  "title": "🚀 DFLI 장중 급등 포착 · 상위 확률 신호",
+  "body": "$3.970 (+171.9%) · 정규장 · 레벨 3 · 점수 41\n$4.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 195만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +171.9% · 거래량 평소의 4219.2배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.772 지정가(기준가 $3.970의 −5%) · 체결 가능성 약 65% · 손익분기 $3.817\n숏 지지구간 $3.000–$3.500 · 손절 $2.500 · 1차목표 $4.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-12\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.97,
+  "level": 3,
+  "score": 41.4,
+  "prob": 53.44827586206896,
+  "cp": 69.4310811095625,
+  "rl": 4.0,
+  "stop": 2.5,
+  "zone": [
+   3.0,
+   3.5
+  ],
+  "bp": 3.7715,
+  "tgt": 4.0,
+  "stp": 2.5,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-10-12"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20221010001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20221010001",
   "grade": "open"
  }
 ]

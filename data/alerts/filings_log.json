@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "FTH",
-  "form": "8-K",
-  "acc": "0001193125-26-508627",
-  "items": "5.02",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:24:52+00:00",
-  "accepted_kst": "12/24 06:24",
-  "polarity": "neutral",
-  "label": "임원 변경",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On",
-  "url": "https://www.sec.gov/Archives/edgar/data/1829802/000119312526508627/0001193125-26-508627-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "MI",
   "form": "6-K",
   "acc": "0001213900-26-132509",
@@ -8824,5 +8807,22 @@
   "headline": "ENERGYS GROUP LIMITED AMENDED NOTICE OF EXTRAORDINARY GENERAL MEETING OF MEMBERS TO BE HELD ON DECEMBER 29, 2026 AT 8:00 AM (HONG KONG TIME) The Notice and Prox",
   "url": "https://www.sec.gov/Archives/edgar/data/1971828/000149315226058829/0001493152-26-058829-index.htm",
   "seen_kst": "2026-12-31 05:43"
+ },
+ {
+  "ticker": "INLX",
+  "form": "4",
+  "acc": "0001493152-26-058837",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T20:53:12+00:00",
+  "accepted_kst": "12/31 05:53",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $30,000 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "SEID PAUL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1081745/000149315226058837/0001493152-26-058837-index.htm",
+  "seen_kst": "2026-12-31 05:55"
  }
 ]
