@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ANGX",
-  "form": "4",
-  "acc": "0001865200-26-000127",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:14:52+00:00",
-  "accepted_kst": "12/24 06:14",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000127/0001865200-26-000127-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "SXTC",
   "form": "6-K",
   "acc": "0001213900-26-132482",
@@ -8835,5 +8818,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1649739/000213632726000007/0002136327-26-000007-index.htm",
   "seen_kst": "2026-12-31 03:01"
+ },
+ {
+  "ticker": "PHOS",
+  "form": "6-K",
+  "acc": "0001753926-26-002544",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T18:06:14+00:00",
+  "accepted_kst": "12/31 03:06",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "First Phosphate Common Shares Graduate to the Senior Tier of the Canadian Securities Exchange Saguenay, Quebec – December 29, 2026 – First Phosphate Corp. (“ Fi",
+  "url": "https://www.sec.gov/Archives/edgar/data/1490078/000175392626002544/0001753926-26-002544-index.htm",
+  "seen_kst": "2026-12-31 03:09"
  }
 ]
