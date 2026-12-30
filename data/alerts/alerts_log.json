@@ -1,47 +1,5 @@
 [
  {
-  "id": "CARL-1794411222",
-  "ts_kst": "2026-11-12 00:33",
-  "ts_utc": "2026-11-11T15:33:42+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "CARL",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.1% · 거래량 평소의 7.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CARL 장중 급등 포착",
-  "body": "$17.655 (+20.1%) · 정규장 · 레벨 1 · 점수 17\n공매도 물량 대부분 손해 중, $17.79 넘으면 급등 가능성 ↑ · 1년 최고가 돌파\n• 전일 대비 +20.1% · 거래량 평소의 7.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $16.772 지정가(기준가 $17.655의 −5%) · 체결 가능성 약 47% · 손익분기 $16.975\n숏 지지구간 $16.500–$17.000 · 손절 $16.000 · 1차목표 $17.790\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 17.655,
-  "level": 1,
-  "score": 17.4,
-  "prob": 53.389621898306984,
-  "cp": 98.82413443381722,
-  "rl": 17.790000915527344,
-  "stop": 16.0,
-  "zone": [
-   16.5,
-   17.0
-  ],
-  "bp": 16.7723,
-  "tgt": 17.790000915527344,
-  "stp": 16.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250723002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250723002",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.021470990842410227,
-  "graded_bars": 2
- },
- {
   "id": "KRMD-1794411222",
   "ts_kst": "2026-11-12 00:33",
   "ts_utc": "2026-11-11T15:33:42+00:00",
@@ -85684,6 +85642,49 @@
    "headline": "SCULLY WILLIAM P",
    "url": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000033/0001045463-26-000033-index.htm",
    "accepted_kst": "12/31 02:00",
+   "polarity": "pos"
+  }
+ },
+ {
+  "id": "NUR-fil-0001493152-26-058791",
+  "ts_kst": "2026-12-31 02:09",
+  "ts_utc": "2026-12-30T17:09:50+00:00",
+  "date_et": "2026-12-30",
+  "session": "filing",
+  "ticker": "NUR",
+  "types": [
+   "filing"
+  ],
+  "msgs": [
+   "6-K 자사주 매입"
+  ],
+  "title": "📢 NUR 호재 공시",
+  "body": "6-K · 자사주 매입 (12/31 02:09 KST)\nFor immediate release NURAN WIRELESS AUTHORIZES SHARE BUYBACK PROGRAM AND ENGAGES E.F. HUTTON AS FINANCIAL ADVISOR ● Board authorizes the re\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
+  "price": null,
+  "level": null,
+  "score": null,
+  "prob": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2608017004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2608017004",
+  "grade": "n/a",
+  "filing": {
+   "form": "6-K",
+   "acc": "0001493152-26-058791",
+   "items": "",
+   "label": "자사주 매입",
+   "cats": [
+    "자사주 매입"
+   ],
+   "strength": 4,
+   "headline": "For immediate release NURAN WIRELESS AUTHORIZES SHARE BUYBACK PROGRAM AND ENGAGES E.F. HUTTON AS FINANCIAL ADVISOR ● Board authorizes the repurchase for cancell",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680637/000149315226058791/0001493152-26-058791-index.htm",
+   "accepted_kst": "12/31 02:09",
    "polarity": "pos"
   }
  }
