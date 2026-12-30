@@ -1,49 +1,5 @@
 [
  {
-  "id": "UCL-1794417359",
-  "ts_kst": "2026-11-12 02:15",
-  "ts_utc": "2026-11-11T17:15:59+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "UCL",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +21.2% · 거래량 평소의 419.1배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 UCL 장중 급등 포착 · 상위 확률 신호",
-  "body": "$0.229 (+21.2%) · 정규장 · 레벨 3 · 점수 45\n공매도 물량 대부분 손해 중, $0.250 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +21.2% · 거래량 평소의 419.1배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.211 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -7.8%) · 체결 가능성 약 47% · 손익분기 $0.214\n숏 지지구간 $0.150–$0.200 · 손절 $0.115 · 1차목표 $0.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.229,
-  "level": 3,
-  "score": 45.4,
-  "prob": 53.18221511373588,
-  "cp": 41.48285884391107,
-  "rl": 0.25,
-  "stop": 0.1145000010728836,
-  "zone": [
-   0.15000000000000002,
-   0.2
-  ],
-  "bp": 0.2111,
-  "tgt": 0.25,
-  "stp": 0.1145000010728836,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200609002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200609002",
-  "grade": "hit",
-  "grade_day": 8,
-  "grade_ret": 0.00928385060322851,
-  "graded_bars": 8
- },
- {
   "id": "BDMD-1794417359",
   "ts_kst": "2026-11-12 02:15",
   "ts_utc": "2026-11-11T17:15:59+00:00",
@@ -74948,7 +74904,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20221028001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20221028001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 3,
+  "grade_ret": -0.4810656167979003,
+  "graded_bars": 3
  },
  {
   "id": "RGP-1798134116",
@@ -76127,7 +76086,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20221028001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20221028001",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 3,
+  "grade_ret": -0.4587894060029002,
+  "graded_bars": 3
  },
  {
   "id": "RGP-1798141362",
@@ -81093,9 +81055,9 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250828006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250828006",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.18184475912190012,
   "graded_bars": 1
  },
  {
@@ -82109,9 +82071,9 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250828006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250828006",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.20745190562613436,
   "graded_bars": 1
  },
  {
@@ -85659,6 +85621,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201009002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201009002",
+  "grade": "open"
+ },
+ {
+  "id": "UZX-1798659743",
+  "ts_kst": "2026-12-31 04:42",
+  "ts_utc": "2026-12-30T19:42:23+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "UZX",
+  "types": [
+   "cover",
+   "rvol"
+  ],
+  "msgs": [
+   "커버 압력 72/100",
+   "5분 거래량 74k (당일 평균 23.1배)"
+  ],
+  "title": "🚀 UZX 커버 압력 · 거래량 급증",
+  "body": "$3.030 (+47.1%) · 정규장 · 레벨 3 · 점수 45\n공매도 물량 대부분 손해 중, $3.52 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 커버 압력 72/100\n• 5분 거래량 74k (당일 평균 23.1배)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $2.878 지정가(기준가 $3.030의 −5%) · 체결 가능성 약 74% · 손익분기 $2.913\n숏 지지구간 $2.500–$2.750 · 손절 $2.250 · 1차목표 $3.520\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.03,
+  "level": 3,
+  "score": 44.9,
+  "prob": 47.759183095702674,
+  "cp": 71.95952048685169,
+  "rl": 3.5199999809265137,
+  "stop": 2.25,
+  "zone": [
+   2.5,
+   2.75
+  ],
+  "bp": 2.8785,
+  "tgt": 3.5199999809265137,
+  "stp": 2.25,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0231219001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0231219001",
   "grade": "open"
  }
 ]
