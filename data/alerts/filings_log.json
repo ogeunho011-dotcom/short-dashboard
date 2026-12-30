@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "BTDR",
-  "form": "6-K",
-  "acc": "0001213900-26-132446",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:02:09+00:00",
-  "accepted_kst": "12/24 06:02",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "P7Y http://bitdeertechnologiesgroup.com/20251231#IndefiniteMember 5 5 http://fasb.org/us-gaap/2026#TaxJurisdictionOfDomicileExtensibleEnumeration P3Y On April 1",
-  "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/0001213900-26-132446-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "PRLD",
   "form": "4",
   "acc": "0001193125-26-508533",
@@ -8839,5 +8822,22 @@
   "headline": "Carson, LLC",
   "url": "https://www.sec.gov/Archives/edgar/data/1089872/000216208226000012/0002162082-26-000012-index.htm",
   "seen_kst": "2026-12-31 01:35"
+ },
+ {
+  "ticker": "CRML",
+  "form": "6-K",
+  "acc": "0001213900-26-133912",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T16:35:00+00:00",
+  "accepted_kst": "12/31 01:35",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Adjournment of Annual Meeting The Annual General Meeting of Critical Metals Corp. (the “Company”), held virtually on December 30, 2026, was adjourned to 9:00 a.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026133912/0001213900-26-133912-index.htm",
+  "seen_kst": "2026-12-31 01:37"
  }
 ]
