@@ -1,48 +1,5 @@
 [
  {
-  "id": "OBAI-1794411952",
-  "ts_kst": "2026-11-12 00:45",
-  "ts_utc": "2026-11-11T15:45:52+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "OBAI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.9% · 거래량 평소의 26.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ OBAI 장중 급등 포착",
-  "body": "$1.890 (+18.9%) · 정규장 · 레벨 2 · 점수 26\n시장에 도는 주식 150만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 8배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +18.9% · 거래량 평소의 26.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.851 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -2.1%) · 체결 가능성 약 83% · 손익분기 $1.873\n숏 지지구간 $1.323–$1.890 · 손절 $0.945 · 1차목표 $5.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-19\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.89,
-  "level": 2,
-  "score": 25.5,
-  "prob": 38.456237077877326,
-  "cp": 22.825449884379758,
-  "rl": 5.0,
-  "stop": 0.9449999928474426,
-  "zone": [
-   1.3229999899864195,
-   1.8899999856948853
-  ],
-  "bp": 1.8506,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-10-19",
-   "희석 위험 75/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2602004001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2602004001",
-  "grade": "n/a"
- },
- {
   "id": "LSTA-1794412265",
   "ts_kst": "2026-11-12 00:51",
   "ts_utc": "2026-11-11T15:51:05+00:00",
@@ -85676,6 +85633,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "BTMD-1798652143",
+  "ts_kst": "2026-12-31 02:35",
+  "ts_utc": "2026-12-30T17:35:43+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "BTMD",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.7% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ BTMD 장중 급등 포착",
+  "body": "$0.846 (+17.7%) · 정규장 · 레벨 1 · 점수 12\n$1.00 넘으면 공매도 되사기 압박 ↑ · $1 미만, 상장폐지 주의\n• 전일 대비 +17.7% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.769 지정가(20일선, 기준가 대비 -9.1%) · 체결 가능성 약 49% · 손익분기 $0.779\n숏 지지구간 $0.800–$0.846 · 손절 $0.750 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.8463,
+  "level": 1,
+  "score": 11.6,
+  "prob": 38.456237077877326,
+  "cp": 40.23339302190512,
+  "rl": 1.0000000000000004,
+  "stop": 0.7500000000000002,
+  "zone": [
+   0.8000000000000003,
+   0.8463000059127808
+  ],
+  "bp": 0.7694,
+  "tgt": 1.0000000000000004,
+  "stp": 0.7500000000000002,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220829002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220829002",
   "grade": "open"
  }
 ]
