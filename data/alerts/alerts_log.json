@@ -1,47 +1,5 @@
 [
  {
-  "id": "AUUD-1794416159",
-  "ts_kst": "2026-11-12 01:55",
-  "ts_utc": "2026-11-11T16:55:59+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "AUUD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +21.7% · 거래량 평소의 1316.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ AUUD 장중 급등 포착",
-  "body": "$0.292 (+21.7%) · 정규장 · 레벨 3 · 점수 51\n$0.400 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 580만 주뿐이라 쉽게 크게 움직임 · 갭 상승 후 밀리는 중\n• 전일 대비 +21.7% · 거래량 평소의 1316.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.278 지정가(기준가 $0.292의 −5%) · 체결 가능성 약 82% · 손익분기 $0.281\n숏 지지구간 $0.200–$0.292 · 손절 $0.146 · 1차목표 $0.400\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2922,
-  "level": 3,
-  "score": 50.6,
-  "prob": 45.01661129568107,
-  "cp": 45.84823168833791,
-  "rl": 0.4000000000000001,
-  "stop": 0.1460999995470047,
-  "zone": [
-   0.2,
-   0.2921999990940094
-  ],
-  "bp": 0.2776,
-  "tgt": 0.4000000000000001,
-  "stp": 0.1460999995470047,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210217004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210217004",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 9.849170980371243,
-  "graded_bars": 10
- },
- {
   "id": "SGRX-1794416311",
   "ts_kst": "2026-11-12 01:58",
   "ts_utc": "2026-11-11T16:58:31+00:00",
@@ -85647,5 +85605,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230329001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230329001",
   "grade": "n/a"
+ },
+ {
+  "id": "SNSC-1798658235",
+  "ts_kst": "2026-12-31 04:17",
+  "ts_utc": "2026-12-30T19:17:15+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "SNSC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +19.2% · 거래량 평소의 1382.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SNSC 장중 급등 포착",
+  "body": "$0.227 (+19.2%) · 정규장 · 레벨 3 · 점수 41\n오늘 거래량 평소의 50배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +19.2% · 거래량 평소의 1382.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.205 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -9.5%) · 체결 가능성 약 72% · 손익분기 $0.208\n숏 지지구간 $0.159–$0.200 · 손절 $0.113 · 1차목표 $0.400\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.2265,
+  "level": 3,
+  "score": 41.4,
+  "prob": 28.643216080402006,
+  "cp": 7.963458987434134,
+  "rl": 0.4,
+  "stop": 0.1132500022649765,
+  "zone": [
+   0.1585500031709671,
+   0.2
+  ],
+  "bp": 0.205,
+  "tgt": 0.4,
+  "stp": 0.1132500022649765,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
  }
 ]
