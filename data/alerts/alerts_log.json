@@ -1,47 +1,5 @@
 [
  {
-  "id": "SMTK-1794416015",
-  "ts_kst": "2026-11-12 01:53",
-  "ts_utc": "2026-11-11T16:53:35+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "SMTK",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +87.7% · 거래량 평소의 15.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SMTK 장중 급등 포착",
-  "body": "$0.482 (+87.7%) · 정규장 · 레벨 2 · 점수 31\n오늘 거래량 평소의 11배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +87.7% · 거래량 평소의 15.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.458 지정가(기준가 $0.482의 −5%) · 체결 가능성 약 76% · 손익분기 $0.464\n숏 지지구간 $0.338–$0.482 · 손절 $0.241 · 1차목표 $0.664\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-08-21\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.4823,
-  "level": 2,
-  "score": 31.4,
-  "prob": 20.50473186119874,
-  "cp": 26.038672149007635,
-  "rl": 1.5,
-  "stop": 0.24115000665187836,
-  "zone": [
-   0.3376100093126297,
-   0.4823000133037567
-  ],
-  "bp": 0.4582,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-08-21"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240531004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240531004",
-  "grade": "n/a"
- },
- {
   "id": "WBUY-1794416015",
   "ts_kst": "2026-11-12 01:53",
   "ts_utc": "2026-11-11T16:53:35+00:00",
@@ -85634,5 +85592,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230309002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230309002",
   "grade": "open"
+ },
+ {
+  "id": "NWGL-1798655959",
+  "ts_kst": "2026-12-31 03:39",
+  "ts_utc": "2026-12-30T18:39:19+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "NWGL",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +105.8% · 거래량 평소의 16.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ NWGL 장중 급등 포착",
+  "body": "$3.540 (+105.8%) · 정규장 · 레벨 2 · 점수 31\n오늘 거래량 평소의 21배 이상, 관심 급증 · $2 다시 회복\n• 전일 대비 +105.8% · 거래량 평소의 16.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $3.363 지정가(기준가 $3.540의 −5%) · 체결 가능성 약 83% · 손익분기 $3.404\n숏 지지구간 $2.478–$3.540 · 손절 $1.770 · 1차목표 $9.700\n⚠ 역분할 2026-11-06\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.54,
+  "level": 2,
+  "score": 30.7,
+  "prob": 24.587706146926536,
+  "cp": 22.0,
+  "rl": 20.0,
+  "stop": 1.7699999809265137,
+  "zone": [
+   2.477999973297119,
+   3.5399999618530273
+  ],
+  "bp": 3.363,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 2026-11-06"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230912005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230912005",
+  "grade": "n/a"
  }
 ]

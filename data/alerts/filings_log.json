@@ -1,39 +1,5 @@
 [
  {
-  "ticker": "ABTS",
-  "form": "6-K",
-  "acc": "0001493152-26-058149",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:15:06+00:00",
-  "accepted_kst": "12/24 06:15",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Explanatory Note: As previously reported, on December 15, 2026, Abits Group Inc (the “Company”) convened its annual general meeting of shareholders (the “AGM”),",
-  "url": "https://www.sec.gov/Archives/edgar/data/1864055/000149315226058149/0001493152-26-058149-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
-  "ticker": "CNSP",
-  "form": "3",
-  "acc": "0001683168-26-009767",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:15:18+00:00",
-  "accepted_kst": "12/24 06:15",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1729427/000168316826009767/0001683168-26-009767-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "SCAT",
   "form": "SCHEDULE 13D",
   "acc": "0001929980-26-000669",
@@ -8833,5 +8799,41 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/763563/000118376826000018/0001183768-26-000018-index.htm",
   "seen_kst": "2026-12-31 03:16"
+ },
+ {
+  "ticker": "HXHX",
+  "form": "6-K",
+  "acc": "0001213900-26-133641",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-29T22:56:33+00:00",
+  "accepted_kst": "12/30 07:56",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "HAOXIN HOLDINGS LIMITED INDEX TO THE UNAUDITED INTERIM CONDENSED CONSOLIDATED FINANCIAL STATEMENTS AS OF AND FOR THE SIX MONTHS ENDED JUNE 30, 2026 TABLE OF CON",
+  "url": "https://www.sec.gov/Archives/edgar/data/1936817/000121390026133641/0001213900-26-133641-index.htm",
+  "seen_kst": "2026-12-31 03:39"
+ },
+ {
+  "ticker": "HXHX",
+  "form": "6-K",
+  "acc": "0001213900-26-133948",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T18:38:09+00:00",
+  "accepted_kst": "12/31 03:38",
+  "polarity": "neg",
+  "label": "역분할",
+  "cats": [],
+  "negs": [
+   "역분할"
+  ],
+  "strength": 0,
+  "headline": "Haoxin Holdings Limited Regains Compliance with Nasdaq’s Minimum Bid Price Requirement",
+  "url": "https://www.sec.gov/Archives/edgar/data/1936817/000121390026133948/0001213900-26-133948-index.htm",
+  "seen_kst": "2026-12-31 03:39"
  }
 ]
