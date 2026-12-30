@@ -1,27 +1,5 @@
 [
  {
-  "ticker": "RACC",
-  "form": "8-K",
-  "acc": "0001193125-26-508575",
-  "items": "1.01,2.01,3.02,3.03,4.01,5.01,5.02,5.03,5.05,5.06,7.01,8.01,9.01",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:13:42+00:00",
-  "accepted_kst": "12/24 06:13",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)",
-   "미등록 주식 발행(사모)(항목 3.02)",
-   "주주 권리 변경(역분할 등)(항목 3.03)",
-   "감사인 변경(항목 4.01)"
-  ],
-  "strength": 0,
-  "headline": "OHB Pediatrics Ltd. Contents Condensed Interim Financial Statements Condensed Balance Sheets as of September 30, 2026 (Unaudited) and December 31, 2025 2 Conden",
-  "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/0001193125-26-508575-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "ANGX",
   "form": "4",
   "acc": "0001865200-26-000127",
@@ -8840,5 +8818,22 @@
   "headline": "NEWS RELEASE Gunnison Copper Publishes Year-End Letter to Shareholders December 30, 2026 Phoenix, Arizona — Gunnison Copper Corp. (NYSE-A: GUNN) (TSX: GCU) (OTC",
   "url": "https://www.sec.gov/Archives/edgar/data/1514860/000149315226058799/0001493152-26-058799-index.htm",
   "seen_kst": "2026-12-31 02:40"
+ },
+ {
+  "ticker": "BAFN",
+  "form": "4",
+  "acc": "0002136327-26-000007",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T17:57:57+00:00",
+  "accepted_kst": "12/31 02:57",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1649739/000213632726000007/0002136327-26-000007-index.htm",
+  "seen_kst": "2026-12-31 03:01"
  }
 ]
