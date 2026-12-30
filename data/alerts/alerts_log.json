@@ -1,49 +1,5 @@
 [
  {
-  "id": "CRVO-1794411222",
-  "ts_kst": "2026-11-12 00:33",
-  "ts_utc": "2026-11-11T15:33:42+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "CRVO",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +26.6% · 거래량 평소의 98.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CRVO 장중 급등 포착",
-  "body": "$1.735 (+26.6%) · 정규장 · 레벨 2 · 점수 33\n$2.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,513만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +26.6% · 거래량 평소의 98.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $1.648 지정가(기준가 $1.735의 −5%) · 체결 가능성 약 68% · 손익분기 $1.668\n숏 지지구간 $1.250–$1.500 · 손절 $1.000 · 1차목표 $2.000\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.735,
-  "level": 2,
-  "score": 33.2,
-  "prob": 47.808764940239065,
-  "cp": 34.06261417964881,
-  "rl": 2.0,
-  "stop": 1.0,
-  "zone": [
-   1.25,
-   1.5
-  ],
-  "bp": 1.6483,
-  "tgt": 2.0,
-  "stp": 1.0,
-  "penalties": [
-   "희석 위험 75/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20161109017%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20161109017",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.07036887608069164,
-  "graded_bars": 2
- },
- {
   "id": "CLLS-1794411222",
   "ts_kst": "2026-11-12 00:33",
   "ts_utc": "2026-11-11T15:33:42+00:00",
@@ -72464,10 +72420,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220713007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220713007",
-  "grade": "open_hit",
+  "grade": "open",
   "grade_day": null,
   "grade_ret": null,
-  "graded_bars": 1
+  "graded_bars": 3
  },
  {
   "id": "UP-1798048386",
@@ -85690,5 +85646,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230912005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230912005",
   "grade": "n/a"
+ },
+ {
+  "id": "GCTS-1798648956",
+  "ts_kst": "2026-12-31 01:42",
+  "ts_utc": "2026-12-30T16:42:36+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "GCTS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.0% · 거래량 평소의 8.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ GCTS 장중 급등 포착",
+  "body": "$1.495 (+15.0%) · 정규장 · 레벨 1 · 점수 25\n$1.60 넘으면 공매도 되사기 압박 ↑\n• 전일 대비 +15.0% · 거래량 평소의 8.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.387 지정가(60일선, 기준가 대비 -7.2%) · 체결 가능성 약 33% · 손익분기 $1.404\n숏 지지구간 $1.400–$1.495 · 손절 $1.300 · 1차목표 $1.600\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.495,
+  "level": 1,
+  "score": 24.9,
+  "prob": 53.44827586206896,
+  "cp": 53.073165103194945,
+  "rl": 1.5999999999999999,
+  "stop": 1.2999999999999998,
+  "zone": [
+   1.4,
+   1.4950000047683716
+  ],
+  "bp": 1.3869,
+  "tgt": 1.5999999999999999,
+  "stp": 1.2999999999999998,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
  }
 ]
