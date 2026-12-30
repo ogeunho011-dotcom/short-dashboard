@@ -1,25 +1,5 @@
 [
  {
-  "ticker": "CVRX",
-  "form": "8-K",
-  "acc": "0001104659-26-140611",
-  "items": "3.01",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:15:26+00:00",
-  "accepted_kst": "12/24 06:15",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할",
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 21, 2026, CVRx, Inc. (the “Company”)",
-  "url": "https://www.sec.gov/Archives/edgar/data/1235912/000110465926140611/0001104659-26-140611-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "SCAT",
   "form": "SCHEDULE 13D/A",
   "acc": "0001929980-26-000670",
@@ -8835,5 +8815,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1075736/000107573626000153/0001075736-26-000153-index.htm",
   "seen_kst": "2026-12-31 03:59"
+ },
+ {
+  "ticker": "CXDO",
+  "form": "4",
+  "acc": "0001456777-26-000007",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T18:59:57+00:00",
+  "accepted_kst": "12/31 03:59",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1075736/000145677726000007/0001456777-26-000007-index.htm",
+  "seen_kst": "2026-12-31 04:02"
  }
 ]
