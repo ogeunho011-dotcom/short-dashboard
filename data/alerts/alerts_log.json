@@ -1,49 +1,5 @@
 [
  {
-  "id": "BDMD-1794417359",
-  "ts_kst": "2026-11-12 02:15",
-  "ts_utc": "2026-11-11T17:15:59+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "BDMD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.1% · 거래량 평소의 5.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ BDMD 장중 급등 포착",
-  "body": "$0.116 (+20.1%) · 정규장 · 레벨 4 · 점수 65\n오늘 거래량 평소의 5배 이상, 관심 급증 · 갭 상승 후 버티는 중 · $1 미만, 상장폐지 주의\n• 전일 대비 +20.1% · 거래량 평소의 5.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.110 지정가(기준가 $0.116의 −5%) · 체결 가능성 약 85% · 손익분기 $0.112\n숏 지지구간 $0.081–$0.100 · 손절 $0.058 · 1차목표 $0.200\n⚠ 희석 위험 70/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.116,
-  "level": 4,
-  "score": 64.7,
-  "prob": 31.25,
-  "cp": 3.1606972830544517,
-  "rl": 0.2,
-  "stop": 0.057999998331069946,
-  "zone": [
-   0.08119999766349792,
-   0.1
-  ],
-  "bp": 0.1102,
-  "tgt": 0.2,
-  "stp": 0.057999998331069946,
-  "penalties": [
-   "희석 위험 70/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211213015%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211213015",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.023241378796511773,
-  "graded_bars": 10
- },
- {
   "id": "ZDGE-1794417667",
   "ts_kst": "2026-11-12 02:21",
   "ts_utc": "2026-11-11T17:21:07+00:00",
@@ -85663,5 +85619,47 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0231219001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0231219001",
   "grade": "open"
+ },
+ {
+  "id": "VIVK-1798660026",
+  "ts_kst": "2026-12-31 04:47",
+  "ts_utc": "2026-12-30T19:47:06+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "VIVK",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 55k (당일 평균 13.0배)"
+  ],
+  "title": "🚀 VIVK 거래량 급증",
+  "body": "$0.622 (+21.7%) · 정규장 · 레벨 3 · 점수 40\n시장에 도는 주식 1,003만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 5분 거래량 55k (당일 평균 13.0배)\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.620 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -0.3%) · 체결 가능성 약 85% · 손익분기 $0.628\n숏 지지구간 $0.435–$0.622 · 손절 $0.311 · 1차목표 $1.750\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-12-01\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6216,
+  "level": 3,
+  "score": 40.2,
+  "prob": 28.65697664915364,
+  "cp": 22.0,
+  "rl": 25.0,
+  "stop": 0.3107999861240387,
+  "zone": [
+   0.43511998057365414,
+   0.6215999722480774
+  ],
+  "bp": 0.62,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-12-01"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220214007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220214007",
+  "grade": "n/a"
  }
 ]
