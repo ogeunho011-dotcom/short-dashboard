@@ -1,44 +1,5 @@
 [
  {
-  "ticker": "IGC",
-  "form": "8-K",
-  "acc": "0001185185-26-006222",
-  "items": "1.01,2.03,3.02,9.01",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:01:26+00:00",
-  "accepted_kst": "12/24 06:01",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)",
-   "미등록 주식 발행(사모)(항목 3.02)"
-  ],
-  "strength": 0,
-  "headline": "Item 1.01 Entry into a Material Definitive Agreement. On December 15, 2026, IGC Pharma, Inc. (“IGC” or the “Company”) executed a Securities Purchase Agreement (",
-  "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006222/0001185185-26-006222-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
-  "ticker": "GRRR",
-  "form": "6-K",
-  "acc": "0001213900-26-132447",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:01:26+00:00",
-  "accepted_kst": "12/24 06:01",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "of the Company’s Report of Foreign Private Issuer on Form 6-K on October 30, 2026. Capitalized terms used and not defined herein shall have the meaning set fort",
-  "url": "https://www.sec.gov/Archives/edgar/data/1903145/000121390026132447/0001213900-26-132447-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "ICCM",
   "form": "6-K",
   "acc": "0001213900-26-132448",
@@ -8842,5 +8803,41 @@
   "headline": "Equels Thomas K",
   "url": "https://www.sec.gov/Archives/edgar/data/946644/000149315226058753/0001493152-26-058753-index.htm",
   "seen_kst": "2026-12-31 01:02"
+ },
+ {
+  "ticker": "TOPS",
+  "form": "424B3",
+  "acc": "0001171843-26-008292",
+  "items": "",
+  "filed": "2026-12-29",
+  "accepted": "2026-12-29T21:15:18+00:00",
+  "accepted_kst": "12/30 06:15",
+  "polarity": "neg",
+  "label": "증자 서류(424B3)",
+  "cats": [],
+  "negs": [
+   "증자 서류"
+  ],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1296484/000117184326008292/0001171843-26-008292-index.htm",
+  "seen_kst": "2026-12-31 01:08"
+ },
+ {
+  "ticker": "TOPS",
+  "form": "6-K",
+  "acc": "0001171843-26-008311",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T16:05:44+00:00",
+  "accepted_kst": "12/31 01:05",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "504 Gateway Time-out",
+  "url": "https://www.sec.gov/Archives/edgar/data/1296484/000117184326008311/0001171843-26-008311-index.htm",
+  "seen_kst": "2026-12-31 01:08"
  }
 ]
