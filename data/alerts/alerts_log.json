@@ -1,47 +1,5 @@
 [
  {
-  "id": "RSKD-1794414825",
-  "ts_kst": "2026-11-12 01:33",
-  "ts_utc": "2026-11-11T16:33:45+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "RSKD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.6% · 거래량 평소의 9.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ RSKD 장중 급등 포착",
-  "body": "$10.420 (+22.6%) · 정규장 · 레벨 2 · 점수 29\n공매도 물량 대부분 손해 중, $11.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +22.6% · 거래량 평소의 9.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $10.250–$10.420 · 손절 $10.125 · 1차목표 $11.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 10.42,
-  "level": 2,
-  "score": 29.1,
-  "prob": 53.44827586206896,
-  "cp": 51.57753093805042,
-  "rl": 11.0,
-  "stop": 10.125,
-  "zone": [
-   10.25,
-   10.420000076293945
-  ],
-  "bp": null,
-  "tgt": 11.0,
-  "stp": 10.125,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210728014%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210728014",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.03431094049904026,
-  "graded_bars": 1
- },
- {
   "id": "INLF-1794414825",
   "ts_kst": "2026-11-12 01:33",
   "ts_utc": "2026-11-11T16:33:45+00:00",
@@ -85648,5 +85606,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220926001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220926001",
   "grade": "n/a"
+ },
+ {
+  "id": "AUC-1798654003",
+  "ts_kst": "2026-12-31 03:06",
+  "ts_utc": "2026-12-30T18:06:43+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "AUC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +24.9% · 거래량 평소의 9.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ AUC 장중 급등 포착",
+  "body": "$3.060 (+24.9%) · 정규장 · 레벨 2 · 점수 39\n$4.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,931만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +24.9% · 거래량 평소의 9.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $2.907 지정가(기준가 $3.060의 −5%) · 체결 가능성 약 83% · 손익분기 $2.942\n숏 지지구간 $2.500–$3.000 · 손절 $2.000 · 1차목표 $4.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.06,
+  "level": 2,
+  "score": 39.0,
+  "prob": 38.456237077877326,
+  "cp": 48.039163321146845,
+  "rl": 4.0,
+  "stop": 2.0,
+  "zone": [
+   2.5,
+   3.0
+  ],
+  "bp": 2.907,
+  "tgt": 4.0,
+  "stp": 2.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190503010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190503010",
+  "grade": "open"
  }
 ]
