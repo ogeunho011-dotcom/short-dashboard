@@ -1,49 +1,5 @@
 [
  {
-  "id": "DJT-1794410711",
-  "ts_kst": "2026-11-12 00:25",
-  "ts_utc": "2026-11-11T15:25:11+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "DJT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +17.9% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ DJT 장중 급등 포착",
-  "body": "$5.050 (+17.9%) · 정규장 · 레벨 1 · 점수 15\n$6.50 넘으면 공매도 되사기 압박 ↑ · 최근 회사 공시 있음 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +17.9% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $4.798 지정가(기준가 $5.050의 −5%) · 체결 가능성 약 61% · 손익분기 $4.855\n숏 지지구간 $5.000–$5.050 · 손절 $4.500 · 1차목표 $6.500\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 11/06)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 5.05,
-  "level": 1,
-  "score": 15.2,
-  "prob": 41.15942028985507,
-  "cp": 24.68639275530067,
-  "rl": 6.5,
-  "stop": 4.5,
-  "zone": [
-   5.0,
-   5.050000190734863
-  ],
-  "bp": 4.7975,
-  "tgt": 6.5,
-  "stp": 4.5,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 11/06)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210930006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210930006",
-  "grade": "miss",
-  "grade_day": 3,
-  "grade_ret": -0.14461388027077848,
-  "graded_bars": 3
- },
- {
   "id": "ELOG-1794411222",
   "ts_kst": "2026-11-12 00:33",
   "ts_utc": "2026-11-11T15:33:42+00:00",
@@ -85696,5 +85652,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230308004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230308004",
   "grade": "n/a"
+ },
+ {
+  "id": "CHWM-1798648369",
+  "ts_kst": "2026-12-31 01:32",
+  "ts_utc": "2026-12-30T16:32:49+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "CHWM",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.8% · 거래량 평소의 3.8배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CHWM 장중 급등 포착",
+  "body": "$2.562 (+23.8%) · 정규장 · 레벨 2 · 점수 29\n$2.75 넘으면 공매도 되사기 압박 ↑ · 갭 상승 후 버티는 중\n• 전일 대비 +23.8% · 거래량 평소의 3.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $2.540 지정가(20일선, 기준가 대비 -0.9%) · 체결 가능성 약 85% · 손익분기 $2.570\n숏 지지구간 $1.750–$2.034 · 손절 $1.625 · 1차목표 $2.750\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.5618,
+  "level": 2,
+  "score": 29.4,
+  "prob": 31.25,
+  "cp": 41.63218637026441,
+  "rl": 2.75,
+  "stop": 1.625,
+  "zone": [
+   1.75,
+   2.034130001068115
+  ],
+  "bp": 2.5396,
+  "tgt": 2.75,
+  "stp": 1.625,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2610001002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2610001002",
+  "grade": "open"
  }
 ]
