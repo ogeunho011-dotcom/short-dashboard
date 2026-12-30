@@ -1,47 +1,5 @@
 [
  {
-  "id": "TTEC-1794415416",
-  "ts_kst": "2026-11-12 01:43",
-  "ts_utc": "2026-11-11T16:43:36+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "TTEC",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.4% · 거래량 평소의 7.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TTEC 장중 급등 포착",
-  "body": "$2.770 (+15.4%) · 정규장 · 레벨 2 · 점수 31\n공매도 물량 대부분 손해 중, $3.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 5배 이상, 관심 급증\n• 전일 대비 +15.4% · 거래량 평소의 7.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.631 지정가(기준가 $2.770의 −5%) · 체결 가능성 약 50% · 손익분기 $2.663\n숏 지지구간 $2.400–$2.529 · 손절 $2.300 · 1차목표 $3.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.77,
-  "level": 2,
-  "score": 30.7,
-  "prob": 52.91666666666666,
-  "cp": 72.77930963211483,
-  "rl": 3.0000000000000018,
-  "stop": 2.300000000000001,
-  "zone": [
-   2.4000000000000012,
-   2.5294999933242805
-  ],
-  "bp": 2.6315,
-  "tgt": 3.0000000000000018,
-  "stp": 2.300000000000001,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19960801001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19960801001",
-  "grade": "hit",
-  "grade_day": 7,
-  "grade_ret": 0.03551624548736499,
-  "graded_bars": 7
- },
- {
   "id": "MI-1794415416",
   "ts_kst": "2026-11-12 01:43",
   "ts_utc": "2026-11-11T16:43:36+00:00",
@@ -66490,7 +66448,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250410003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250410003",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 5
  },
  {
   "id": "SOC-1797957120",
@@ -85638,6 +85599,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "SVRN-1798654883",
+  "ts_kst": "2026-12-31 03:21",
+  "ts_utc": "2026-12-30T18:21:23+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "SVRN",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +23.8% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SVRN 장중 급등 포착",
+  "body": "$19.250 (+23.8%) · 정규장 · 레벨 3 · 점수 40\n$20.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 58만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.8% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 33%\n추천 매수가 $18.287 지정가(기준가 $19.250의 −5%) · 체결 가능성 약 67% · 손익분기 $18.508\n숏 지지구간 $13.475–$13.475 · 손절 $9.625 · 1차목표 $20.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 19.2499,
+  "level": 3,
+  "score": 40.1,
+  "prob": 33.1858407079646,
+  "cp": 25.697853706337025,
+  "rl": 20.0,
+  "stop": 9.624950408935547,
+  "zone": [
+   13.474930572509765,
+   13.474930572509765
+  ],
+  "bp": 18.2874,
+  "tgt": 20.0,
+  "stp": 9.624950408935547,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211130008%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211130008",
   "grade": "open"
  }
 ]
