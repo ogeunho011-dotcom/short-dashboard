@@ -1,94 +1,5 @@
 [
  {
-  "id": "KRMD-1794419172",
-  "ts_kst": "2026-11-12 02:46",
-  "ts_utc": "2026-11-11T17:46:12+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "KRMD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.8% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ KRMD 장중 급등 포착",
-  "body": "$3.880 (+22.8%) · 정규장 · 레벨 1 · 점수 24\n공매도 물량 대부분 손해 중, $3.90 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +22.8% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.686 지정가(기준가 $3.880의 −5%) · 체결 가능성 약 36% · 손익분기 $3.730\n숏 지지구간 $3.700–$3.800 · 손절 $3.600 · 1차목표 $3.900\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.88,
-  "level": 1,
-  "score": 23.8,
-  "prob": 53.44827586206896,
-  "cp": 68.79263621769132,
-  "rl": 3.9000000000000012,
-  "stop": 3.600000000000001,
-  "zone": [
-   3.700000000000001,
-   3.800000000000001
-  ],
-  "bp": 3.686,
-  "tgt": 3.9000000000000012,
-  "stp": 3.600000000000001,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20191024003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20191024003",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": -0.031773184815632675,
-  "graded_bars": 2
- },
- {
-  "id": "CENN-1794419318",
-  "ts_kst": "2026-11-12 02:48",
-  "ts_utc": "2026-11-11T17:48:38+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "CENN",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +49.8% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CENN 장중 급등 포착",
-  "body": "$0.180 (+49.8%) · 정규장 · 레벨 2 · 점수 39\n공매도 물량 대부분 손해 중, $0.250 넘으면 급등 가능성 ↑ · 시장에 도는 주식 246만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +49.8% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 47%\n추천 매수가 $0.150 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -16.5%) · 체결 가능성 약 85% · 손익분기 $0.152\n숏 지지구간 $0.126–$0.180 · 손절 $0.090 · 1차목표 $0.250\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/13)\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.1798,
-  "level": 2,
-  "score": 39.1,
-  "prob": 47.17218645145482,
-  "cp": 29.91704388653791,
-  "rl": 0.25,
-  "stop": 0.08990000188350677,
-  "zone": [
-   0.12586000263690947,
-   0.17980000376701355
-  ],
-  "bp": 0.1501,
-  "tgt": 0.25,
-  "stp": 0.08990000188350677,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/13)",
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20151218001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20151218001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.5059999895244339,
-  "graded_bars": 10
- },
- {
   "id": "BSEM-1794420377",
   "ts_kst": "2026-11-12 03:06",
   "ts_utc": "2026-11-11T18:06:17+00:00",
@@ -85648,6 +85559,91 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201217012%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201217012",
+  "grade": "open"
+ },
+ {
+  "id": "CYCU-1798662013",
+  "ts_kst": "2026-12-31 05:20",
+  "ts_utc": "2026-12-30T20:20:13+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "CYCU",
+  "types": [
+   "prob",
+   "cover",
+   "rvol"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "커버 압력 73/100",
+   "5분 거래량 2,582k (당일 평균 5.9배)"
+  ],
+  "title": "🚀 CYCU 상위 확률 신호 · 커버 압력 · 거래량 급증",
+  "body": "$2.410 (+166.3%) · 정규장 · 레벨 3 · 점수 52\n공매도 물량 대부분 손해 중, $2.50 넘으면 급등 가능성 ↑ · 시장에 도는 주식 380만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 73/100\n• 5분 거래량 2,582k (당일 평균 5.9배)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.290 지정가(기준가 $2.410의 −5%) · 체결 가능성 약 63% · 손익분기 $2.317\n숏 지지구간 $2.000–$2.250 · 손절 $1.750 · 1차목표 $2.500\n⚠ 희석 위험 75/100\n⚠ 최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (12/29)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 2.4101,
+  "level": 3,
+  "score": 51.6,
+  "prob": 53.44827586206896,
+  "cp": 73.3111726551473,
+  "rl": 2.5,
+  "stop": 1.75,
+  "zone": [
+   2.0,
+   2.25
+  ],
+  "bp": 2.2896,
+  "tgt": 2.5,
+  "stp": 1.75,
+  "penalties": [
+   "희석 위험 75/100",
+   "최근 악재 공시: 8-K 증자·희석(공모·사모·워런트) (12/29)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220411006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220411006",
+  "grade": "open"
+ },
+ {
+  "id": "GIBO-1798662013",
+  "ts_kst": "2026-12-31 05:20",
+  "ts_utc": "2026-12-30T20:20:13+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "GIBO",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.4% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ GIBO 장중 급등 포착",
+  "body": "$75.020 (+15.4%) · 정규장 · 레벨 2 · 점수 29\n공매도 물량 대부분 손해 중, $80.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 376만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +15.4% · 거래량 평소의 4.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $68.317 지정가(20일선, 기준가 대비 -8.9%) · 체결 가능성 약 50% · 손익분기 $69.142\n숏 지지구간 $60.000–$70.000 · 손절 $50.000 · 1차목표 $80.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 75.02,
+  "level": 2,
+  "score": 29.3,
+  "prob": 47.808764940239065,
+  "cp": 65.9402413720589,
+  "rl": 80.0,
+  "stop": 50.0,
+  "zone": [
+   60.0,
+   70.0
+  ],
+  "bp": 68.317,
+  "tgt": 80.0,
+  "stp": 50.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230821001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230821001",
   "grade": "open"
  }
 ]
