@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "SXTC",
-  "form": "6-K",
-  "acc": "0001213900-26-132482",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:15:04+00:00",
-  "accepted_kst": "12/24 06:15",
-  "polarity": "neg",
-  "label": "증자·희석(공모·사모·워런트)",
-  "cats": [],
-  "negs": [
-   "증자·희석(공모·사모·워런트)"
-  ],
-  "strength": 0,
-  "headline": "Entry into Material Definitive Agreement On December 22, 2026, China SXT Pharmaceuticals, Inc. (the “Company”) entered into a Securities Purchase Agreement (the",
-  "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026132482/0001213900-26-132482-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "ABTS",
   "form": "6-K",
   "acc": "0001493152-26-058149",
@@ -8835,5 +8816,22 @@
   "headline": "First Phosphate Common Shares Graduate to the Senior Tier of the Canadian Securities Exchange Saguenay, Quebec – December 29, 2026 – First Phosphate Corp. (“ Fi",
   "url": "https://www.sec.gov/Archives/edgar/data/1490078/000175392626002544/0001753926-26-002544-index.htm",
   "seen_kst": "2026-12-31 03:09"
+ },
+ {
+  "ticker": "CHMG",
+  "form": "4",
+  "acc": "0001183768-26-000018",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T18:13:58+00:00",
+  "accepted_kst": "12/31 03:13",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/763563/000118376826000018/0001183768-26-000018-index.htm",
+  "seen_kst": "2026-12-31 03:16"
  }
 ]

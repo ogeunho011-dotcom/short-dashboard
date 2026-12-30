@@ -1,49 +1,5 @@
 [
  {
-  "id": "INLF-1794414825",
-  "ts_kst": "2026-11-12 01:33",
-  "ts_utc": "2026-11-11T16:33:45+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "INLF",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +20.6% · 거래량 평소의 9.4배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ INLF 장중 급등 포착",
-  "body": "$0.657 (+20.6%) · 정규장 · 레벨 2 · 점수 35\n시장에 도는 주식 640만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 6배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +20.6% · 거래량 평소의 9.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.624 지정가(기준가 $0.657의 −5%) · 체결 가능성 약 76% · 손익분기 $0.632\n숏 지지구간 $0.460–$0.500 · 손절 $0.328 · 1차목표 $1.000\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/20)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.6569,
-  "level": 2,
-  "score": 35.3,
-  "prob": 45.01661129568107,
-  "cp": 43.34334688052594,
-  "rl": 1.0,
-  "stop": 0.3284499943256378,
-  "zone": [
-   0.4598299920558929,
-   0.5
-  ],
-  "bp": 0.6241,
-  "tgt": 1.0,
-  "stp": 0.3284499943256378,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/20)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250102004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250102004",
-  "grade": "miss",
-  "grade_day": 4,
-  "grade_ret": -0.5060000086380914,
-  "graded_bars": 4
- },
- {
   "id": "CANG-1794414952",
   "ts_kst": "2026-11-12 01:35",
   "ts_utc": "2026-11-11T16:35:52+00:00",
@@ -85644,6 +85600,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190503010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190503010",
+  "grade": "open"
+ },
+ {
+  "id": "DWTX-1798654592",
+  "ts_kst": "2026-12-31 03:16",
+  "ts_utc": "2026-12-30T18:16:32+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "DWTX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +18.9% · 거래량 평소의 4.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ DWTX 장중 급등 포착",
+  "body": "$0.687 (+18.9%) · 정규장 · 레벨 2 · 점수 30\n오늘 거래량 평소의 5배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +18.9% · 거래량 평소의 4.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 33%\n추천 매수가 $0.653 지정가(기준가 $0.687의 −5%) · 체결 가능성 약 68% · 손익분기 $0.661\n숏 지지구간 $0.500–$0.687 · 손절 $0.344 · 1차목표 $1.250\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6872,
+  "level": 2,
+  "score": 29.8,
+  "prob": 33.1858407079646,
+  "cp": 9.533646055949854,
+  "rl": 1.25,
+  "stop": 0.34362050890922546,
+  "zone": [
+   0.5,
+   0.6872410178184509
+  ],
+  "bp": 0.6529,
+  "tgt": 1.25,
+  "stp": 0.34362050890922546,
+  "penalties": [
+   "희석 위험 75/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201217012%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201217012",
   "grade": "open"
  }
 ]
