@@ -1,41 +1,5 @@
 [
  {
-  "ticker": "CNSP",
-  "form": "4",
-  "acc": "0001683168-26-009770",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:16:21+00:00",
-  "accepted_kst": "12/24 06:16",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1729427/000168316826009770/0001683168-26-009770-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
-  "ticker": "WYFI",
-  "form": "S-3",
-  "acc": "0001213900-26-132489",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:16:35+00:00",
-  "accepted_kst": "12/24 06:16",
-  "polarity": "neg",
-  "label": "증자 서류(S-3)",
-  "cats": [],
-  "negs": [
-   "증자 서류"
-  ],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132489/0001213900-26-132489-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "BOLD",
   "form": "3",
   "acc": "0001193125-26-508593",
@@ -8830,5 +8794,39 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1075736/000107573626000164/0001075736-26-000164-index.htm",
   "seen_kst": "2026-12-31 04:52"
+ },
+ {
+  "ticker": "KIDS",
+  "form": "4",
+  "acc": "0001425450-26-000108",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T19:54:56+00:00",
+  "accepted_kst": "12/31 04:54",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1425450/000142545026000108/0001425450-26-000108-index.htm",
+  "seen_kst": "2026-12-31 04:57"
+ },
+ {
+  "ticker": "CXDO",
+  "form": "4",
+  "acc": "0001075736-26-000166",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T19:56:01+00:00",
+  "accepted_kst": "12/31 04:56",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1075736/000107573626000166/0001075736-26-000166-index.htm",
+  "seen_kst": "2026-12-31 04:57"
  }
 ]
