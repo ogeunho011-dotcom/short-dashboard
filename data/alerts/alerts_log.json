@@ -1,49 +1,5 @@
 [
  {
-  "id": "KRMD-1794411222",
-  "ts_kst": "2026-11-12 00:33",
-  "ts_utc": "2026-11-11T15:33:42+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "KRMD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +19.5% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ KRMD 장중 급등 포착",
-  "body": "$3.776 (+19.5%) · 정규장 · 레벨 1 · 점수 14\n공매도 물량 대부분 손해 중, $3.90 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +19.5% · 거래량 평소의 6.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $3.700–$3.776 · 손절 $3.600 · 1차목표 $3.900\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.7765,
-  "level": 1,
-  "score": 14.0,
-  "prob": 53.44827586206896,
-  "cp": 66.81139294378386,
-  "rl": 3.9000000000000012,
-  "stop": 3.600000000000001,
-  "zone": [
-   3.700000000000001,
-   3.7764999866485596
-  ],
-  "bp": null,
-  "tgt": 3.9000000000000012,
-  "stp": 3.600000000000001,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20191024003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20191024003",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": -0.0050732045768979665,
-  "graded_bars": 2
- },
- {
   "id": "NCT-1794411650",
   "ts_kst": "2026-11-12 00:40",
   "ts_utc": "2026-11-11T15:40:50+00:00",
@@ -85687,5 +85643,44 @@
    "accepted_kst": "12/31 02:09",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "SNSC-1798650897",
+  "ts_kst": "2026-12-31 02:14",
+  "ts_utc": "2026-12-30T17:14:57+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "SNSC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.4% · 거래량 평소의 1787.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SNSC 장중 급등 포착",
+  "body": "$0.223 (+17.4%) · 정규장 · 레벨 3 · 점수 41\n오늘 거래량 평소의 50배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +17.4% · 거래량 평소의 1787.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $0.205 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -8.1%) · 체결 가능성 약 75% · 손익분기 $0.208\n숏 지지구간 $0.156–$0.200 · 손절 $0.112 · 1차목표 $0.400\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.2231,
+  "level": 3,
+  "score": 41.4,
+  "prob": 28.643216080402006,
+  "cp": 8.200743679694405,
+  "rl": 0.4,
+  "stop": 0.1115494966506958,
+  "zone": [
+   0.15616929531097412,
+   0.2
+  ],
+  "bp": 0.205,
+  "tgt": 0.4,
+  "stp": 0.1115494966506958,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
  }
 ]
