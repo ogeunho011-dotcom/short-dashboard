@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "PRLD",
-  "form": "4",
-  "acc": "0001193125-26-508533",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:04:07+00:00",
-  "accepted_kst": "12/24 06:04",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526508533/0001193125-26-508533-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "BOLD",
   "form": "3",
   "acc": "0001193125-26-508537",
@@ -8839,5 +8822,25 @@
   "headline": "Adjournment of Annual Meeting The Annual General Meeting of Critical Metals Corp. (the “Company”), held virtually on December 30, 2026, was adjourned to 9:00 a.",
   "url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026133912/0001213900-26-133912-index.htm",
   "seen_kst": "2026-12-31 01:37"
+ },
+ {
+  "ticker": "EFOI",
+  "form": "8-K",
+  "acc": "0001628280-26-081478",
+  "items": "1.01,3.02,9.01",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T16:37:06+00:00",
+  "accepted_kst": "12/31 01:37",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)",
+   "미등록 주식 발행(사모)(항목 3.02)"
+  ],
+  "strength": 0,
+  "headline": "Item 1.01. Entry into a Material Definitive Agreement . On December 23, 2026 , Energy Focus, Inc., a Delaware corporation (the “Company”) entered into a securit",
+  "url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
+  "seen_kst": "2026-12-31 01:40"
  }
 ]
