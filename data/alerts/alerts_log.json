@@ -1,51 +1,5 @@
 [
  {
-  "id": "LSTA-1794412265",
-  "ts_kst": "2026-11-12 00:51",
-  "ts_utc": "2026-11-11T15:51:05+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "LSTA",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +24.3% · 거래량 평소의 28.6배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 LSTA 장중 급등 포착 · 상위 확률 신호",
-  "body": "$1.268 (+24.3%) · 정규장 · 레벨 3 · 점수 54\n시장에 도는 주식 901만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 7배 이상, 관심 급증\n• 전일 대비 +24.3% · 거래량 평소의 28.6배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.204 지정가(기준가 $1.268의 −5%) · 체결 가능성 약 55% · 손익분기 $1.219\n숏 지지구간 $1.250–$1.268 · 손절 $1.000 · 1차목표 $2.000\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.2677,
-  "level": 3,
-  "score": 53.9,
-  "prob": 52.91666666666666,
-  "cp": 9.405853537747788,
-  "rl": 2.0,
-  "stop": 1.0,
-  "zone": [
-   1.25,
-   1.267699956893921
-  ],
-  "bp": 1.2043,
-  "tgt": 2.0,
-  "stp": 1.0,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220915004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220915004",
-  "grade": "miss",
-  "grade_day": 4,
-  "grade_ret": -0.21716983513449561,
-  "graded_bars": 4
- },
- {
   "id": "TANH-1794412413",
   "ts_kst": "2026-11-12 00:53",
   "ts_utc": "2026-11-11T15:53:33+00:00",
@@ -81643,7 +81597,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251009003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251009003",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "SNTI-1798561936",
@@ -83023,7 +82980,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251009003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251009003",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "SLND-1798569409",
@@ -85672,6 +85632,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220829002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220829002",
+  "grade": "open"
+ },
+ {
+  "id": "INTZ-1798652283",
+  "ts_kst": "2026-12-31 02:38",
+  "ts_utc": "2026-12-30T17:38:03+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "INTZ",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +35.2% · 거래량 평소의 6.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ INTZ 장중 급등 포착",
+  "body": "$0.203 (+35.2%) · 정규장 · 레벨 2 · 점수 39\n$0.250 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 6배 이상, 관심 급증 · $1 미만, 상장폐지 주의\n• 전일 대비 +35.2% · 거래량 평소의 6.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.193 지정가(기준가 $0.203의 −5%) · 체결 가능성 약 46% · 손익분기 $0.195\n숏 지지구간 $0.142–$0.150 · 손절 $0.101 · 1차목표 $0.250\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.2028,
+  "level": 2,
+  "score": 39.0,
+  "prob": 47.808764940239065,
+  "cp": 32.910503883090456,
+  "rl": 0.25000000000000006,
+  "stop": 0.10140000283718109,
+  "zone": [
+   0.14196000397205352,
+   0.15000000000000002
+  ],
+  "bp": 0.1927,
+  "tgt": 0.25000000000000006,
+  "stp": 0.10140000283718109,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201009002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201009002",
   "grade": "open"
  }
 ]
