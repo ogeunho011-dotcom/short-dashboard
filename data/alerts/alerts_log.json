@@ -1,49 +1,5 @@
 [
  {
-  "id": "VIVS-1794418119",
-  "ts_kst": "2026-11-12 02:28",
-  "ts_utc": "2026-11-11T17:28:39+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "VIVS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +21.9% · 거래량 평소의 5.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ VIVS 장중 급등 포착",
-  "body": "$0.158 (+21.9%) · 정규장 · 레벨 2 · 점수 34\n$0.200 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,485만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +21.9% · 거래량 평소의 5.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.153 지정가(20일선, 기준가 대비 -3.1%) · 체결 가능성 약 74% · 손익분기 $0.155\n숏 지지구간 $0.100–$0.158 · 손절 $0.079 · 1차목표 $0.200\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.1577,
-  "level": 2,
-  "score": 34.1,
-  "prob": 38.456237077877326,
-  "cp": 13.602800233830498,
-  "rl": 0.2,
-  "stop": 0.07885000109672546,
-  "zone": [
-   0.1,
-   0.15770000219345093
-  ],
-  "bp": 0.1529,
-  "tgt": 0.2,
-  "stp": 0.07885000109672546,
-  "penalties": [
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20160808001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20160808001",
-  "grade": "hit",
-  "grade_day": 6,
-  "grade_ret": 0.581507954563003,
-  "graded_bars": 10
- },
- {
   "id": "FAMI-1794418418",
   "ts_kst": "2026-11-12 02:33",
   "ts_utc": "2026-11-11T17:33:38+00:00",
@@ -58399,10 +58355,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230908006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230908006",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 7,
+  "grade_ret": 0.05043041615723932,
+  "graded_bars": 7
  },
  {
   "id": "TGE-1797607153",
@@ -80475,7 +80431,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180316005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180316005",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.14621164021164013,
+  "graded_bars": 1
  },
  {
   "id": "SFWL-1798561936",
@@ -82330,7 +82289,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20180316005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20180316005",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 1,
+  "grade_ret": -0.11558904109589041,
+  "graded_bars": 1
  },
  {
   "id": "RMSG-1798576340",
@@ -85657,6 +85619,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140131001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140131001",
+  "grade": "open"
+ },
+ {
+  "id": "GCTS-1798660486",
+  "ts_kst": "2026-12-31 04:54",
+  "ts_utc": "2026-12-30T19:54:46+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "GCTS",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +16.5% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ GCTS 장중 급등 포착",
+  "body": "$1.515 (+16.5%) · 정규장 · 레벨 2 · 점수 30\n$1.60 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 4배 이상, 관심 급증\n• 전일 대비 +16.5% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.439 지정가(기준가 $1.515의 −5%) · 체결 가능성 약 51% · 손익분기 $1.457\n숏 지지구간 $1.400–$1.500 · 손절 $1.300 · 1차목표 $1.600\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.515,
+  "level": 2,
+  "score": 29.5,
+  "prob": 53.44827586206896,
+  "cp": 53.40358404081138,
+  "rl": 1.5999999999999999,
+  "stop": 1.2999999999999998,
+  "zone": [
+   1.4,
+   1.5
+  ],
+  "bp": 1.4392,
+  "tgt": 1.5999999999999999,
+  "stp": 1.2999999999999998,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
