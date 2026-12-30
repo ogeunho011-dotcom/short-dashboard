@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ICCM",
-  "form": "6-K",
-  "acc": "0001213900-26-132448",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T21:02:05+00:00",
-  "accepted_kst": "12/24 06:02",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "CONTENTS Notification to the Israeli Privacy Protection Authority On December 23, 2026, IceCure Medical Ltd. (the “Company”) notified the Israeli Privacy Protec",
-  "url": "https://www.sec.gov/Archives/edgar/data/1584371/000121390026132448/0001213900-26-132448-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "BTDR",
   "form": "6-K",
   "acc": "0001213900-26-132446",
@@ -8839,5 +8822,22 @@
   "headline": "504 Gateway Time-out",
   "url": "https://www.sec.gov/Archives/edgar/data/1296484/000117184326008311/0001171843-26-008311-index.htm",
   "seen_kst": "2026-12-31 01:08"
+ },
+ {
+  "ticker": "GAIA",
+  "form": "4",
+  "acc": "0002162082-26-000012",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T16:31:43+00:00",
+  "accepted_kst": "12/31 01:31",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $44,800 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Carson, LLC",
+  "url": "https://www.sec.gov/Archives/edgar/data/1089872/000216208226000012/0002162082-26-000012-index.htm",
+  "seen_kst": "2026-12-31 01:35"
  }
 ]
