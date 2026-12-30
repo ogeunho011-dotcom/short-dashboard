@@ -1,91 +1,5 @@
 [
  {
-  "id": "TONX-1794409376",
-  "ts_kst": "2026-11-12 00:02",
-  "ts_utc": "2026-11-11T15:02:56+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "TONX",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +17.6% · 거래량 평소의 6.1배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TONX 장중 급등 포착",
-  "body": "$3.776 (+17.6%) · 정규장 · 레벨 1 · 점수 19\n공매도 물량 대부분 손해 중, $4.20 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 전일 대비 +17.6% · 거래량 평소의 6.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $3.700–$3.776 · 손절 $3.600 · 1차목표 $4.200\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.7757,
-  "level": 1,
-  "score": 19.3,
-  "prob": 52.91666666666666,
-  "cp": 65.56755196837597,
-  "rl": 4.200000000000001,
-  "stop": 3.600000000000001,
-  "zone": [
-   3.700000000000001,
-   3.775700092315674
-  ],
-  "bp": null,
-  "tgt": 4.200000000000001,
-  "stp": 3.600000000000001,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190405002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190405002",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.052534417459013986,
-  "graded_bars": 1
- },
- {
-  "id": "BGS-1794409532",
-  "ts_kst": "2026-11-12 00:05",
-  "ts_utc": "2026-11-11T15:05:32+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "BGS",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +26.1% · 거래량 평소의 21.7배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 BGS 장중 급등 포착 · 상위 확률 신호",
-  "body": "$3.355 (+26.1%) · 정규장 · 레벨 3 · 점수 46\n공매도 물량 대부분 손해 중, $3.80 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 3배 이상, 관심 급증\n• 전일 대비 +26.1% · 거래량 평소의 21.7배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.187 지정가(기준가 $3.355의 −5%) · 체결 가능성 약 38% · 손익분기 $3.226\n숏 지지구간 $3.200–$3.300 · 손절 $3.100 · 1차목표 $3.800\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.355,
-  "level": 3,
-  "score": 46.4,
-  "prob": 53.44827586206896,
-  "cp": 50.81538957223798,
-  "rl": 3.7999999999999976,
-  "stop": 3.0999999999999983,
-  "zone": [
-   3.1999999999999984,
-   3.2999999999999985
-  ],
-  "bp": 3.1873,
-  "tgt": 3.7999999999999976,
-  "stp": 3.0999999999999983,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20070523001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20070523001",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.050631887012373374,
-  "graded_bars": 2
- },
- {
   "id": "BTLN-1794409532",
   "ts_kst": "2026-11-12 00:05",
   "ts_utc": "2026-11-11T15:05:32+00:00",
@@ -79737,7 +79651,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
-  "grade": "open"
+  "grade": "miss",
+  "grade_day": 2,
+  "grade_ret": -0.22875765583708996,
+  "graded_bars": 2
  },
  {
   "id": "VEEE-1798485271",
@@ -85710,5 +85627,83 @@
    "accepted_kst": "12/31 00:16",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "AUC-1798646732",
+  "ts_kst": "2026-12-31 01:05",
+  "ts_utc": "2026-12-30T16:05:32+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "AUC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +50.1% · 거래량 평소의 14.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ AUC 장중 급등 포착",
+  "body": "$3.678 (+50.1%) · 정규장 · 레벨 3 · 점수 42\n공매도 물량 대부분 손해 중, $4.00 넘으면 급등 가능성 ↑ · 시장에 도는 주식 1,931만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +50.1% · 거래량 평소의 14.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 46%\n추천 매수가 $3.494 지정가(기준가 $3.678의 −5%) · 체결 가능성 약 82% · 손익분기 $3.536\n숏 지지구간 $2.500–$3.000 · 손절 $2.000 · 1차목표 $4.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.6775,
+  "level": 3,
+  "score": 41.8,
+  "prob": 46.076897639329076,
+  "cp": 66.95674304606541,
+  "rl": 4.0,
+  "stop": 2.0,
+  "zone": [
+   2.5,
+   3.0
+  ],
+  "bp": 3.4936,
+  "tgt": 4.0,
+  "stp": 2.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190503010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190503010",
+  "grade": "open"
+ },
+ {
+  "id": "SVRN-1798646732",
+  "ts_kst": "2026-12-31 01:05",
+  "ts_utc": "2026-12-30T16:05:32+00:00",
+  "date_et": "2026-12-30",
+  "session": "regular",
+  "ticker": "SVRN",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +29.9% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SVRN 장중 급등 포착",
+  "body": "$20.204 (+29.9%) · 정규장 · 레벨 3 · 점수 46\n시장에 도는 주식 58만 주뿐이라 쉽게 크게 움직임 · 한 달 고점 돌파\n• 전일 대비 +29.9% · 거래량 평소의 5.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $19.193 지정가(기준가 $20.204의 −5%) · 체결 가능성 약 65% · 손익분기 $19.425\n숏 지지구간 $20.000–$20.204 · 손절 $15.000 · 1차목표 $40.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 20.2036,
+  "level": 3,
+  "score": 45.6,
+  "prob": 41.15942028985507,
+  "cp": 8.297876886951958,
+  "rl": 40.0,
+  "stop": 15.0,
+  "zone": [
+   20.0,
+   20.20359992980957
+  ],
+  "bp": 19.1934,
+  "tgt": 40.0,
+  "stp": 15.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211130008%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211130008",
+  "grade": "open"
  }
 ]
