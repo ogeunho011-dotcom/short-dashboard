@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "RLMD",
-  "form": "8-K",
-  "acc": "0001213900-26-132586",
-  "items": "7.01,8.01,9.01",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:05:42+00:00",
-  "accepted_kst": "12/24 07:05",
-  "polarity": "pos",
-  "label": "임상 시험 승인(IND)",
-  "cats": [
-   "임상 시험 승인(IND)"
-  ],
-  "negs": [],
-  "strength": 4,
-  "headline": "Relmada Therapeutics Submits IND for NDV-01 to Initiate Phase 3 SPECTRUM Program in Non-Muscle Invasive Bladder Cancer ● IND submission follows production of cG",
-  "url": "https://www.sec.gov/Archives/edgar/data/1553643/000121390026132586/0001213900-26-132586-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "CVM",
   "form": "8-K",
   "acc": "0001654954-26-010822",
@@ -8805,5 +8786,24 @@
   "headline": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On",
   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026134225/0001213900-26-134225-index.htm",
   "seen_kst": "2027-01-01 04:02"
+ },
+ {
+  "ticker": "BMM",
+  "form": "6-K",
+  "acc": "0001554855-26-002540",
+  "items": "",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T19:12:10+00:00",
+  "accepted_kst": "01/01 04:12",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "Date: News Release: Ticker Symbols: December 31, 2026 26-48 TSXV: MOON; NASDAQ: BMM FORM 51-102F3 MATERIAL CHANGE REPORT ITEM 1. Name and Address of Corporation",
+  "url": "https://www.sec.gov/Archives/edgar/data/1732379/000155485526002540/0001554855-26-002540-index.htm",
+  "seen_kst": "2027-01-01 04:14"
  }
 ]
