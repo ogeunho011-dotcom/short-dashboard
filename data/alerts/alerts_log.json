@@ -1,47 +1,5 @@
 [
  {
-  "id": "FRMI-1794503032",
-  "ts_kst": "2026-11-13 02:03",
-  "ts_utc": "2026-11-12T17:03:52+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "FRMI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +18.9% · 거래량 평소의 5.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ FRMI 장중 급등 포착",
-  "body": "$2.170 (+18.9%) · 정규장 · 레벨 1 · 점수 17\n$2.25 넘으면 공매도 되사기 압박 ↑ · $2 다시 회복\n• 전일 대비 +18.9% · 거래량 평소의 5.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $2.062 지정가(기준가 $2.170의 −5%) · 체결 가능성 약 71% · 손익분기 $2.086\n숏 지지구간 $1.250–$1.572 · 손절 $1.085 · 1차목표 $2.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.17,
-  "level": 1,
-  "score": 16.9,
-  "prob": 40.62779654021724,
-  "cp": 32.12218355119799,
-  "rl": 2.25,
-  "stop": 1.0850000381469727,
-  "zone": [
-   1.25,
-   1.5720000267028809
-  ],
-  "bp": 2.0615,
-  "tgt": 2.25,
-  "stp": 1.0850000381469727,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0251001003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0251001003",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 0.012433179723502335,
-  "graded_bars": 5
- },
- {
   "id": "MYPS-1794503032",
   "ts_kst": "2026-11-13 02:03",
   "ts_utc": "2026-11-12T17:03:52+00:00",
@@ -85625,5 +85583,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "DAIC-1798748230",
+  "ts_kst": "2027-01-01 05:17",
+  "ts_utc": "2026-12-31T20:17:10+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "DAIC",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 184k (당일 평균 31.0배)"
+  ],
+  "title": "🚀 DAIC 거래량 급증",
+  "body": "$0.170 (+19.9%) · 정규장 · 레벨 3 · 점수 45\n시장에 도는 주식 539만 주뿐이라 쉽게 크게 움직임 · 최근 회사 공시 있음 · $1 미만, 상장폐지 주의\n• 5분 거래량 184k (당일 평균 31.0배)\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.163 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -4.4%) · 체결 가능성 약 85% · 손익분기 $0.165\n숏 지지구간 $0.119–$0.170 · 손절 $0.085 · 1차목표 $0.255\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.1703,
+  "level": 3,
+  "score": 45.0,
+  "prob": 20.50473186119874,
+  "cp": 2.0,
+  "rl": 1.5,
+  "stop": 0.08515000343322754,
+  "zone": [
+   0.11921000480651854,
+   0.17030000686645508
+  ],
+  "bp": 0.1628,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220110016%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220110016",
+  "grade": "n/a"
  }
 ]
