@@ -1,89 +1,5 @@
 [
  {
-  "id": "CENN-1794426667",
-  "ts_kst": "2026-11-12 04:51",
-  "ts_utc": "2026-11-11T19:51:07+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "CENN",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +37.8% · 거래량 평소의 23.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CENN 장중 급등 포착",
-  "body": "$0.165 (+37.8%) · 정규장 · 레벨 2 · 점수 38\n시장에 도는 주식 246만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 39배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +37.8% · 거래량 평소의 23.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.150 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -9.2%) · 체결 가능성 약 85% · 손익분기 $0.152\n숏 지지구간 $0.116–$0.165 · 손절 $0.083 · 1차목표 $0.248\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/13)\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.1653,
-  "level": 2,
-  "score": 37.7,
-  "prob": 45.01661129568107,
-  "cp": 23.380178583033278,
-  "rl": 0.5,
-  "stop": 0.08264999836683273,
-  "zone": [
-   0.11570999771356581,
-   0.16529999673366547
-  ],
-  "bp": 0.1501,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/13)",
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20151218001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20151218001",
-  "grade": "n/a"
- },
- {
-  "id": "ELOG-1794427109",
-  "ts_kst": "2026-11-12 04:58",
-  "ts_utc": "2026-11-11T19:58:29+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "ELOG",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +38.9% · 거래량 평소의 32.0배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ELOG 장중 급등 포착",
-  "body": "$0.821 (+38.9%) · 정규장 · 레벨 1 · 점수 22\n$1.000 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,283만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +38.9% · 거래량 평소의 32.0배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 33%\n추천 매수가 $0.747 지정가(60일선, 기준가 대비 -9.0%) · 체결 가능성 약 58% · 손익분기 $0.756\n숏 지지구간 $0.700–$0.800 · 손절 $0.600 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.8209,
-  "level": 1,
-  "score": 22.3,
-  "prob": 33.17007802033454,
-  "cp": 19.499092245504762,
-  "rl": 0.9999999999999999,
-  "stop": 0.6,
-  "zone": [
-   0.7,
-   0.7999999999999999
-  ],
-  "bp": 0.7469,
-  "tgt": 0.9999999999999999,
-  "stp": 0.6,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250828002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250828002",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 0.9552620469059748,
-  "graded_bars": 10
- },
- {
   "id": "REED-1794427565",
   "ts_kst": "2026-11-12 05:06",
   "ts_utc": "2026-11-11T20:06:05+00:00",
@@ -85708,6 +85624,86 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250626011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250626011",
+  "grade": "open"
+ },
+ {
+  "id": "DFSC-1798734675",
+  "ts_kst": "2027-01-01 01:31",
+  "ts_utc": "2026-12-31T16:31:15+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "DFSC",
+  "types": [
+   "cover"
+  ],
+  "msgs": [
+   "커버 압력 70/100"
+  ],
+  "title": "🚀 DFSC 커버 압력",
+  "body": "$15.460 (+3.9%) · 정규장 · 레벨 3 · 점수 40\n공매도 물량 대부분 손해 중, $17.25 넘으면 급등 가능성 ↑ · 시장에 도는 주식 51만 주뿐이라 쉽게 크게 움직임\n• 커버 압력 70/100\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $14.687 지정가(기준가 $15.460의 −5%) · 체결 가능성 약 68% · 손익분기 $14.864\n숏 지지구간 $10.822–$10.822 · 손절 $7.730 · 1차목표 $17.250\n⚠ 역분할 2026-11-16\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 15.46,
+  "level": 3,
+  "score": 40.4,
+  "prob": 47.808764940239065,
+  "cp": 70.2724301229269,
+  "rl": 17.25,
+  "stop": 7.730000019073486,
+  "zone": [
+   10.82200002670288,
+   10.82200002670288
+  ],
+  "bp": 14.687,
+  "tgt": 17.25,
+  "stp": 7.730000019073486,
+  "penalties": [
+   "역분할 2026-11-16"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221207001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221207001",
+  "grade": "open"
+ },
+ {
+  "id": "AUST-1798734675",
+  "ts_kst": "2027-01-01 01:31",
+  "ts_utc": "2026-12-31T16:31:15+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "AUST",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +17.3% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ AUST 장중 급등 포착",
+  "body": "$0.604 (+17.3%) · 정규장 · 레벨 1 · 점수 25\n$0.650 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,369만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +17.3% · 거래량 평소의 3.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.574 지정가(기준가 $0.604의 −5%) · 체결 가능성 약 61% · 손익분기 $0.581\n숏 지지구간 $0.550–$0.600 · 손절 $0.500 · 1차목표 $0.650\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.6043,
+  "level": 1,
+  "score": 24.7,
+  "prob": 20.50473186119874,
+  "cp": 26.753671672961737,
+  "rl": 0.6499999999999999,
+  "stop": 0.5,
+  "zone": [
+   0.55,
+   0.6000000000000001
+  ],
+  "bp": 0.5741,
+  "tgt": 0.6499999999999999,
+  "stp": 0.5,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
