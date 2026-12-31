@@ -1,47 +1,5 @@
 [
  {
-  "id": "YMT-1794430560",
-  "ts_kst": "2026-11-12 05:56",
-  "ts_utc": "2026-11-11T20:56:00+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "YMT",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +21.6% · 거래량 평소의 88.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ YMT 장중 급등 포착",
-  "body": "$0.317 (+21.6%) · 정규장 · 레벨 1 · 점수 23\n오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +21.6% · 거래량 평소의 88.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 21%\n추천 매수가 $0.263 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -17.0%) · 체결 가능성 약 70% · 손익분기 $0.267\n숏 지지구간 $0.222–$0.317 · 손절 $0.159 · 1차목표 $0.476\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/27)\n⚠ 역분할 2026-08-27\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.3174,
-  "level": 1,
-  "score": 23.0,
-  "prob": 20.50473186119874,
-  "cp": 9.14881229108829,
-  "rl": 1.5,
-  "stop": 0.15870000422000885,
-  "zone": [
-   0.22218000590801237,
-   0.3174000084400177
-  ],
-  "bp": 0.2634,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/27)",
-   "역분할 2026-08-27"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250819011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250819011",
-  "grade": "n/a"
- },
- {
   "id": "CAPR-1794435353",
   "ts_kst": "2026-11-12 07:15",
   "ts_utc": "2026-11-11T22:15:53+00:00",
@@ -83029,7 +82987,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250205004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250205004",
-  "grade": "open"
+  "grade": "open_hit",
+  "grade_day": null,
+  "grade_ret": null,
+  "graded_bars": 1
  },
  {
   "id": "AKAN-1798655831",
@@ -85676,5 +85637,44 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "DLXY-1798738315",
+  "ts_kst": "2027-01-01 02:31",
+  "ts_utc": "2026-12-31T17:31:55+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "DLXY",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +19.4% · 거래량 평소의 50.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ DLXY 장중 급등 포착",
+  "body": "$1.230 (+19.4%) · 정규장 · 레벨 3 · 점수 51\n시장에 도는 주식 1,635만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 24배 이상, 관심 급증\n• 전일 대비 +19.4% · 거래량 평소의 50.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $1.165 지정가(20일선, 기준가 대비 -5.3%) · 체결 가능성 약 52% · 손익분기 $1.179\n숏 지지구간 $1.000–$1.230 · 손절 $0.615 · 1차목표 $3.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.23,
+  "level": 3,
+  "score": 50.7,
+  "prob": 38.456237077877326,
+  "cp": 8.10794601063604,
+  "rl": 3.0,
+  "stop": 0.6150000095367432,
+  "zone": [
+   1.0,
+   1.2300000190734863
+  ],
+  "bp": 1.1653,
+  "tgt": null,
+  "stp": null,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250709001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250709001",
+  "grade": "n/a"
  }
 ]
