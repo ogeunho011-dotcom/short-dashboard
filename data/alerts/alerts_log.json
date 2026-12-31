@@ -1,47 +1,5 @@
 [
  {
-  "id": "TISI-1794502714",
-  "ts_kst": "2026-11-13 01:58",
-  "ts_utc": "2026-11-12T16:58:34+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "TISI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +15.7% · 거래량 평소의 9.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TISI 장중 급등 포착",
-  "body": "$23.050 (+15.7%) · 정규장 · 레벨 1 · 점수 16\n$25.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 458만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +15.7% · 거래량 평소의 9.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 33%\n추천 매수가 $21.897 지정가(기준가 $23.050의 −5%) · 체결 가능성 약 45% · 손익분기 $22.162\n숏 지지구간 $20.000–$21.067 · 손절 $19.000 · 1차목표 $25.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 23.05,
-  "level": 1,
-  "score": 15.5,
-  "prob": 33.1858407079646,
-  "cp": 48.329050333005995,
-  "rl": 25.0,
-  "stop": 19.0,
-  "zone": [
-   20.0,
-   21.067499732971193
-  ],
-  "bp": 21.8975,
-  "tgt": 25.0,
-  "stp": 19.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS19920317026%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS19920317026",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 0.07838177377696665,
-  "graded_bars": 10
- },
- {
   "id": "SOS-1794502878",
   "ts_kst": "2026-11-13 02:01",
   "ts_utc": "2026-11-12T17:01:18+00:00",
@@ -85617,5 +85575,47 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250626011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250626011",
   "grade": "open"
+ },
+ {
+  "id": "OMSW-1798744770",
+  "ts_kst": "2027-01-01 04:19",
+  "ts_utc": "2026-12-31T19:19:30+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "OMSW",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +18.6% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ OMSW 장중 급등 포착",
+  "body": "$1.845 (+18.6%) · 정규장 · 레벨 2 · 점수 40\n시장에 도는 주식 236만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 5배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +18.6% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 29%\n추천 매수가 $1.418 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -23.1%) · 체결 가능성 약 85% · 손익분기 $1.436\n숏 지지구간 $1.292–$1.845 · 손절 $0.923 · 1차목표 $2.768\n⚠ 424B 증자 설명서 2건 (30일 내, 최근 12/22)\n⚠ 역분할 2026-12-31\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.845,
+  "level": 2,
+  "score": 39.6,
+  "prob": 28.759114802400976,
+  "cp": 2.0,
+  "rl": 50.0,
+  "stop": 0.9225000143051147,
+  "zone": [
+   1.2915000200271605,
+   1.8450000286102295
+  ],
+  "bp": 1.4184,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 2건 (30일 내, 최근 12/22)",
+   "역분할 2026-12-31"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a"
  }
 ]
