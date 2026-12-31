@@ -1,47 +1,5 @@
 [
  {
-  "id": "SOS-1794502878",
-  "ts_kst": "2026-11-13 02:01",
-  "ts_utc": "2026-11-12T17:01:18+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "SOS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.6% · 거래량 평소의 120.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ SOS 장중 급등 포착",
-  "body": "$0.213 (+16.6%) · 정규장 · 레벨 3 · 점수 40\n$0.250 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,240만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +16.6% · 거래량 평소의 120.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.205 지정가(20일선, 기준가 대비 -3.5%) · 체결 가능성 약 76% · 손익분기 $0.208\n숏 지지구간 $0.150–$0.200 · 손절 $0.106 · 1차목표 $0.250\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2126,
-  "level": 3,
-  "score": 40.5,
-  "prob": 38.456237077877326,
-  "cp": 18.86935854931934,
-  "rl": 0.25,
-  "stop": 0.1062999963760376,
-  "zone": [
-   0.15000000000000002,
-   0.2
-  ],
-  "bp": 0.2052,
-  "tgt": 0.25,
-  "stp": 0.1062999963760376,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200721007%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200721007",
-  "grade": "hit",
-  "grade_day": 5,
-  "grade_ret": 9.818552837454364,
-  "graded_bars": 5
- },
- {
   "id": "REED-1794502878",
   "ts_kst": "2026-11-13 02:01",
   "ts_utc": "2026-11-12T17:01:18+00:00",
@@ -85616,6 +85574,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "n/a"
+ },
+ {
+  "id": "WFF-1798744925",
+  "ts_kst": "2027-01-01 04:22",
+  "ts_utc": "2026-12-31T19:22:05+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "WFF",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 4,785k (당일 평균 928.2배)"
+  ],
+  "title": "🚀 WFF 거래량 급증",
+  "body": "$0.757 (+72.8%) · 정규장 · 레벨 3 · 점수 41\n시장에 도는 주식 504만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 거래량 4,785k (당일 평균 928.2배)\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.719 지정가(기준가 $0.757의 −5%) · 체결 가능성 약 77% · 손익분기 $0.728\n숏 지지구간 $0.530–$0.757 · 손절 $0.378 · 1차목표 $1.135\n⚠ 424B 증자 설명서 2건 (30일 내, 최근 12/21)\n⚠ 역분할 2026-12-18\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.7568,
+  "level": 3,
+  "score": 41.3,
+  "prob": 38.456237077877326,
+  "cp": 2.0,
+  "rl": 50.0,
+  "stop": 0.3783999979496002,
+  "zone": [
+   0.5297599971294402,
+   0.7567999958992004
+  ],
+  "bp": 0.719,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 2건 (30일 내, 최근 12/21)",
+   "역분할 2026-12-18"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250327005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250327005",
   "grade": "n/a"
  }
 ]
