@@ -1,51 +1,5 @@
 [
  {
-  "id": "WHLR-1794428778",
-  "ts_kst": "2026-11-12 05:26",
-  "ts_utc": "2026-11-11T20:26:18+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "WHLR",
-  "types": [
-   "spike",
-   "rvol"
-  ],
-  "msgs": [
-   "전일 대비 +111.7% · 거래량 평소의 29.6배 (시간 보정) — 추격 매수 주의",
-   "5분 거래량 571k (당일 평균 16.4배)"
-  ],
-  "title": "🚀 WHLR 장중 급등 포착 · 거래량 급증",
-  "body": "$0.705 (+111.7%) · 정규장 · 레벨 3 · 점수 44\n시장에 도는 주식 179만 주뿐이라 쉽게 크게 움직임 · 오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +111.7% · 거래량 평소의 29.6배 (시간 보정) — 추격 매수 주의\n• 5분 거래량 571k (당일 평균 16.4배)\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $0.670 지정가(기준가 $0.705의 −5%) · 체결 가능성 약 84% · 손익분기 $0.678\n숏 지지구간 $0.493–$0.705 · 손절 $0.352 · 1차목표 $1.057\n⚠ 424B 증자 설명서 24건 (30일 내, 최근 11/09)\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-30\n⚠ 희석 위험 80/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.705,
-  "level": 3,
-  "score": 43.5,
-  "prob": 24.587706146926536,
-  "cp": 22.0,
-  "rl": 75.0,
-  "stop": 0.35249999165534973,
-  "zone": [
-   0.4934999883174896,
-   0.7049999833106995
-  ],
-  "bp": 0.6697,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "424B 증자 설명서 24건 (30일 내, 최근 11/09)",
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-10-30",
-   "희석 위험 80/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20121119001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20121119001",
-  "grade": "n/a"
- },
- {
   "id": "LSTA-1794428778",
   "ts_kst": "2026-11-12 05:26",
   "ts_utc": "2026-11-11T20:26:18+00:00",
@@ -85693,5 +85647,49 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
+ },
+ {
+  "id": "WHLR-1798735895",
+  "ts_kst": "2027-01-01 01:51",
+  "ts_utc": "2026-12-31T16:51:35+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "WHLR",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 26k (당일 평균 6.7배)"
+  ],
+  "title": "🚀 WHLR 거래량 급증",
+  "body": "$1.100 (+304.4%) · 정규장 · 레벨 3 · 점수 40\n시장에 도는 주식 179만 주뿐이라 쉽게 크게 움직임 · 한 달 고점 돌파 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 5분 거래량 26k (당일 평균 6.7배)\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $1.045 지정가(기준가 $1.100의 −5%) · 체결 가능성 약 66% · 손익분기 $1.058\n숏 지지구간 $0.770–$1.100 · 손절 $0.550 · 1차목표 $1.349\n⚠ 424B 증자 설명서 15건 (30일 내, 최근 12/23)\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-30\n⚠ 희석 위험 80/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.1,
+  "level": 3,
+  "score": 40.0,
+  "prob": 31.25,
+  "cp": 22.0,
+  "rl": 25.0,
+  "stop": 0.550000011920929,
+  "zone": [
+   0.7700000166893005,
+   1.100000023841858
+  ],
+  "bp": 1.045,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "424B 증자 설명서 15건 (30일 내, 최근 12/23)",
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-11-30",
+   "희석 위험 80/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20121119001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20121119001",
+  "grade": "n/a"
  }
 ]
