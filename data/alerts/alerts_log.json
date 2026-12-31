@@ -1,48 +1,5 @@
 [
  {
-  "id": "OFAL-1794502110",
-  "ts_kst": "2026-11-13 01:48",
-  "ts_utc": "2026-11-12T16:48:30+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "OFAL",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.7% · 거래량 평소의 14.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ OFAL 장중 급등 포착",
-  "body": "$2.510 (+16.7%) · 정규장 · 레벨 2 · 점수 27\n오늘 거래량 평소의 10배 이상, 관심 급증\n• 전일 대비 +16.7% · 거래량 평소의 14.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 19%\n추천 매수가 $2.421 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -3.5%) · 체결 가능성 약 82% · 손익분기 $2.450\n숏 지지구간 $2.000–$2.510 · 손절 $1.255 · 1차목표 $3.960\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-11-10\n⚠ 희석 위험 65/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.51,
-  "level": 2,
-  "score": 26.6,
-  "prob": 18.993839835728956,
-  "cp": 22.864336207338436,
-  "rl": 8.0,
-  "stop": 1.2549999952316284,
-  "zone": [
-   2.0,
-   2.509999990463257
-  ],
-  "bp": 2.4211,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "역분할 2026-11-10",
-   "희석 위험 65/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250516004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250516004",
-  "grade": "n/a"
- },
- {
   "id": "RETO-1794502110",
   "ts_kst": "2026-11-13 01:48",
   "ts_utc": "2026-11-12T16:48:30+00:00",
@@ -85647,6 +85604,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140512002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140512002",
+  "grade": "open"
+ },
+ {
+  "id": "YMT-1798741467",
+  "ts_kst": "2027-01-01 03:24",
+  "ts_utc": "2026-12-31T18:24:27+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "YMT",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +44.1% · 거래량 평소의 1271.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ YMT 장중 급등 포착",
+  "body": "$1.052 (+44.1%) · 정규장 · 레벨 3 · 점수 52\n$1.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +44.1% · 거래량 평소의 1271.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 47%\n추천 매수가 $1.044 지정가(20일선, 기준가 대비 -0.8%) · 체결 가능성 약 85% · 손익분기 $1.057\n숏 지지구간 $1.000–$1.052 · 손절 $0.750 · 1차목표 $1.500\n⚠ 424B 증자 설명서 3건 (30일 내, 최근 12/22)\n⚠ 역분할 2026-11-16\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.0522,
+  "level": 3,
+  "score": 52.3,
+  "prob": 47.125316544698855,
+  "cp": 33.286229331715255,
+  "rl": 1.5,
+  "stop": 0.75,
+  "zone": [
+   1.0,
+   1.0521999597549438
+  ],
+  "bp": 1.0441,
+  "tgt": 1.5,
+  "stp": 0.75,
+  "penalties": [
+   "424B 증자 설명서 3건 (30일 내, 최근 12/22)",
+   "역분할 2026-11-16"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250819011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250819011",
   "grade": "open"
  }
 ]
