@@ -1,24 +1,5 @@
 [
  {
-  "ticker": "CVM",
-  "form": "8-K",
-  "acc": "0001654954-26-010822",
-  "items": "8.01",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:05:51+00:00",
-  "accepted_kst": "12/24 07:05",
-  "polarity": "neg",
-  "label": "임상 실패·FDA 거절",
-  "cats": [],
-  "negs": [
-   "임상 실패·FDA 거절"
-  ],
-  "strength": 0,
-  "headline": "Item 8.01 Other Events. CEL-SCI Corporation (the “Company”) received follow-up questions from the FDA in mid-December 2026, requesting additional clarity regard",
-  "url": "https://www.sec.gov/Archives/edgar/data/725363/000165495426010822/0001654954-26-010822-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "QSI",
   "form": "4",
   "acc": "0001193125-26-508776",
@@ -8805,5 +8786,22 @@
   "headline": "Date: News Release: Ticker Symbols: December 31, 2026 26-48 TSXV: MOON; NASDAQ: BMM FORM 51-102F3 MATERIAL CHANGE REPORT ITEM 1. Name and Address of Corporation",
   "url": "https://www.sec.gov/Archives/edgar/data/1732379/000155485526002540/0001554855-26-002540-index.htm",
   "seen_kst": "2027-01-01 04:14"
+ },
+ {
+  "ticker": "ZOOZ",
+  "form": "4",
+  "acc": "0001493152-26-059012",
+  "items": "",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T19:33:02+00:00",
+  "accepted_kst": "01/01 04:33",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1992818/000149315226059012/0001493152-26-059012-index.htm",
+  "seen_kst": "2027-01-01 04:34"
  }
 ]
