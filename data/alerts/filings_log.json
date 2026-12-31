@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "GSHD",
-  "form": "10-K/A",
-  "acc": "0001726978-26-000098",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:01:12+00:00",
-  "accepted_kst": "12/24 07:01",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000098/0001726978-26-000098-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "ATER",
   "form": "8-K",
   "acc": "0001437749-26-040687",
@@ -8801,5 +8784,24 @@
   "headline": "Item 8.01 Other Events. Compute Services Business Update Following the execution of a compute services agreement with one customer on September 29, 2026, as pre",
   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026134379/0001213900-26-134379-index.htm",
   "seen_kst": "2027-01-01 02:01"
+ },
+ {
+  "ticker": "RMBI",
+  "form": "8-K",
+  "acc": "0001628280-26-081545",
+  "items": "2.06,7.01",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T17:00:28+00:00",
+  "accepted_kst": "01/01 02:00",
+  "polarity": "neg",
+  "label": "자산 손상(항목 2.06)",
+  "cats": [],
+  "negs": [
+   "자산 손상(항목 2.06)"
+  ],
+  "strength": 0,
+  "headline": "Item 2.06 above, is expected to result in a net loss for the quarter and fiscal year. The Subsidiary is not a bank for federal income tax purposes, so the loss",
+  "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/0001628280-26-081545-index.htm",
+  "seen_kst": "2027-01-01 02:03"
  }
 ]
