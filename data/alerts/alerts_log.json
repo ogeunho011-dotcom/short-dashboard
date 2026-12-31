@@ -1,47 +1,5 @@
 [
  {
-  "id": "USEA-1794509638",
-  "ts_kst": "2026-11-13 03:53",
-  "ts_utc": "2026-11-12T18:53:58+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "USEA",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +23.0% · 거래량 평소의 15.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ USEA 장중 급등 포착",
-  "body": "$2.990 (+23.0%) · 정규장 · 레벨 1 · 점수 23\n공매도 물량 대부분 손해 중, $3.20 넘으면 급등 가능성 ↑ · 시장에 도는 주식 954만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.0% · 거래량 평소의 15.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.841 지정가(기준가 $2.990의 −5%) · 체결 가능성 약 31% · 손익분기 $2.875\n숏 지지구간 $2.850–$2.900 · 손절 $2.800 · 1차목표 $3.200\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.99,
-  "level": 1,
-  "score": 23.2,
-  "prob": 53.44827586206896,
-  "cp": 60.94581318670218,
-  "rl": 3.1999999999999966,
-  "stop": 2.799999999999998,
-  "zone": [
-   2.849999999999998,
-   2.8999999999999977
-  ],
-  "bp": 2.8405,
-  "tgt": 3.1999999999999966,
-  "stp": 2.799999999999998,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220706004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220706004",
-  "grade": "miss",
-  "grade_day": 5,
-  "grade_ret": -0.06954515050167298,
-  "graded_bars": 5
- },
- {
   "id": "TGHL-1794509638",
   "ts_kst": "2026-11-13 03:53",
   "ts_utc": "2026-11-12T18:53:58+00:00",
@@ -85601,5 +85559,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250425006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250425006",
   "grade": "open"
+ },
+ {
+  "id": "AMOD-1798750771",
+  "ts_kst": "2027-01-01 05:59",
+  "ts_utc": "2026-12-31T20:59:31+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "AMOD",
+  "types": [
+   "rvol"
+  ],
+  "msgs": [
+   "5분 거래량 8,222k (당일 평균 101.0배)"
+  ],
+  "title": "🚀 AMOD 거래량 급증",
+  "body": "$0.098 (+27.4%) · 정규장 · 레벨 3 · 점수 46\n$1 미만, 상장폐지 주의\n• 5분 거래량 8,222k (당일 평균 101.0배)\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 $0.093 지정가(기준가 $0.098의 −5%) · 체결 가능성 약 81% · 손익분기 $0.094\n숏 지지구간 $0.069–$0.098 · 손절 $0.049 · 1차목표 $0.147\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.0981,
+  "level": 3,
+  "score": 45.8,
+  "prob": 25.22510987246789,
+  "cp": 22.0,
+  "rl": 0.5,
+  "stop": 0.04904999956488609,
+  "zone": [
+   0.06866999939084052,
+   0.09809999912977219
+  ],
+  "bp": 0.0932,
+  "tgt": null,
+  "stp": null,
+  "penalties": [
+   "희석 위험 75/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0241216001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0241216001",
+  "grade": "n/a"
  }
 ]
