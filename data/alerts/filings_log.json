@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "GSHD",
-  "form": "10-Q/A",
-  "acc": "0001726978-26-000099",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:02:50+00:00",
-  "accepted_kst": "12/24 07:02",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000099/0001726978-26-000099-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "RWT",
   "form": "4",
   "acc": "0001104659-26-140663",
@@ -8805,5 +8788,22 @@
   "headline": "GordonMD Global Investments LP",
   "url": "https://www.sec.gov/Archives/edgar/data/1782223/000091957426008665/0000919574-26-008665-index.htm",
   "seen_kst": "2027-01-01 02:47"
+ },
+ {
+  "ticker": "BMR",
+  "form": "4",
+  "acc": "0001213900-26-134426",
+  "items": "",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T18:36:23+00:00",
+  "accepted_kst": "01/01 03:36",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $17,500 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Carmel Sharon",
+  "url": "https://www.sec.gov/Archives/edgar/data/1899005/000121390026134426/0001213900-26-134426-index.htm",
+  "seen_kst": "2027-01-01 03:39"
  }
 ]
