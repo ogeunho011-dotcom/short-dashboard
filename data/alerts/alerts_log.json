@@ -1,91 +1,5 @@
 [
  {
-  "id": "ICMB-1794509483",
-  "ts_kst": "2026-11-13 03:51",
-  "ts_utc": "2026-11-12T18:51:23+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "ICMB",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +65.3% · 거래량 평소의 687.8배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 ICMB 장중 급등 포착 · 상위 확률 신호",
-  "body": "$1.010 (+65.3%) · 정규장 · 레벨 3 · 점수 48\n$1.05 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,443만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +65.3% · 거래량 평소의 687.8배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.959 지정가(기준가 $1.010의 −5%) · 체결 가능성 약 58% · 손익분기 $0.971\n숏 지지구간 $0.900–$0.950 · 손절 $0.875 · 1차목표 $1.050\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.01,
-  "level": 3,
-  "score": 47.7,
-  "prob": 52.91666666666666,
-  "cp": 40.033125236774396,
-  "rl": 1.0500000000000005,
-  "stop": 0.8750000000000003,
-  "zone": [
-   0.9000000000000004,
-   0.9500000000000004
-  ],
-  "bp": 0.9595,
-  "tgt": 1.0500000000000005,
-  "stp": 0.8750000000000003,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20190903002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20190903002",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.053405938233479396,
-  "graded_bars": 2
- },
- {
-  "id": "ADXN-1794509483",
-  "ts_kst": "2026-11-13 03:51",
-  "ts_utc": "2026-11-12T18:51:23+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "ADXN",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +60.5% · 거래량 평소의 4714.8배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ ADXN 장중 급등 포착",
-  "body": "$4.639 (+60.5%) · 정규장 · 레벨 2 · 점수 40\n$5.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증\n• 전일 대비 +60.5% · 거래량 평소의 4714.8배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $4.500–$4.639 · 손절 $4.375 · 1차목표 $5.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 4.639,
-  "level": 2,
-  "score": 39.8,
-  "prob": 53.08143616680789,
-  "cp": 40.63797228350087,
-  "rl": 5.5,
-  "stop": 4.375,
-  "zone": [
-   4.5,
-   4.638999938964844
-  ],
-  "bp": null,
-  "tgt": 5.5,
-  "stp": 4.375,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20200129001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20200129001",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.06290881655529212,
-  "graded_bars": 1
- },
- {
   "id": "CURI-1794509483",
   "ts_kst": "2026-11-13 03:51",
   "ts_utc": "2026-11-12T18:51:23+00:00",
@@ -85611,6 +85525,84 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240126004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240126004",
+  "grade": "open"
+ },
+ {
+  "id": "CDTG-1798749869",
+  "ts_kst": "2027-01-01 05:44",
+  "ts_utc": "2026-12-31T20:44:29+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "CDTG",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +41.0% · 거래량 평소의 112.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CDTG 장중 급등 포착",
+  "body": "$0.926 (+41.0%) · 정규장 · 레벨 2 · 점수 34\n$1.000 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,352만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +41.0% · 거래량 평소의 112.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $0.902 지정가(20일선, 기준가 대비 -2.6%) · 체결 가능성 약 82% · 손익분기 $0.913\n숏 지지구간 $0.900–$0.926 · 손절 $0.800 · 1차목표 $1.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.9261,
+  "level": 2,
+  "score": 34.4,
+  "prob": 31.25,
+  "cp": 44.79283798508377,
+  "rl": 0.9999999999999999,
+  "stop": 0.7999999999999999,
+  "zone": [
+   0.8999999999999999,
+   0.9261000156402588
+  ],
+  "bp": 0.9021,
+  "tgt": 0.9999999999999999,
+  "stp": 0.7999999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240408001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240408001",
+  "grade": "open"
+ },
+ {
+  "id": "ADVB-1798749869",
+  "ts_kst": "2027-01-01 05:44",
+  "ts_utc": "2026-12-31T20:44:29+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "ADVB",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +31.1% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ ADVB 장중 급등 포착",
+  "body": "$1.809 (+31.1%) · 정규장 · 레벨 2 · 점수 36\n$2.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 165만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +31.1% · 거래량 평소의 3.4배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $1.719 지정가(기준가 $1.809의 −5%) · 체결 가능성 약 63% · 손익분기 $1.740\n숏 지지구간 $1.000–$1.500 · 손절 $0.905 · 1차목표 $2.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.8095,
+  "level": 2,
+  "score": 36.0,
+  "prob": 45.01661129568107,
+  "cp": 44.89368111569125,
+  "rl": 2.0,
+  "stop": 0.9047499895095825,
+  "zone": [
+   1.0,
+   1.5
+  ],
+  "bp": 1.719,
+  "tgt": 2.0,
+  "stp": 0.9047499895095825,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250306001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250306001",
   "grade": "open"
  }
 ]
