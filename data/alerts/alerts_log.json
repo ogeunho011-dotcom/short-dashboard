@@ -1,47 +1,5 @@
 [
  {
-  "id": "CURI-1794509483",
-  "ts_kst": "2026-11-13 03:51",
-  "ts_utc": "2026-11-12T18:51:23+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "CURI",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +25.4% · 거래량 평소의 14.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CURI 장중 급등 포착",
-  "body": "$2.960 (+25.4%) · 정규장 · 레벨 2 · 점수 36\n$3.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 11배 이상, 관심 급증\n• 전일 대비 +25.4% · 거래량 평소의 14.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $2.812 지정가(기준가 $2.960의 −5%) · 체결 가능성 약 38% · 손익분기 $2.846\n숏 지지구간 $2.500–$2.661 · 손절 $2.400 · 1차목표 $3.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 2.9602,
-  "level": 2,
-  "score": 35.8,
-  "prob": 53.44827586206896,
-  "cp": 51.155037833448176,
-  "rl": 3.000000000000001,
-  "stop": 2.4000000000000004,
-  "zone": [
-   2.5000000000000004,
-   2.6610700249671937
-  ],
-  "bp": 2.8122,
-  "tgt": 3.000000000000001,
-  "stp": 2.4000000000000004,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201015003%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201015003",
-  "grade": "hit",
-  "grade_day": 4,
-  "grade_ret": 0.0007225187487333081,
-  "graded_bars": 4
- },
- {
   "id": "USEA-1794509638",
   "ts_kst": "2026-11-13 03:53",
   "ts_utc": "2026-11-12T18:53:58+00:00",
@@ -85603,6 +85561,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250306001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250306001",
+  "grade": "open"
+ },
+ {
+  "id": "SSII-1798750330",
+  "ts_kst": "2027-01-01 05:52",
+  "ts_utc": "2026-12-31T20:52:10+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "SSII",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +31.9% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ SSII 장중 급등 포착",
+  "body": "$1.741 (+31.9%) · 정규장 · 레벨 2 · 점수 26\n공매도 물량 대부분 손해 중, $2.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 7배 이상, 관심 급증\n• 전일 대비 +31.9% · 거래량 평소의 4.6배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 51%\n추천 매수가 $1.654 지정가(기준가 $1.741의 −5%) · 체결 가능성 약 65% · 손익분기 $1.674\n숏 지지구간 $1.500–$1.741 · 손절 $1.250 · 1차목표 $2.000\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.741,
+  "level": 2,
+  "score": 26.4,
+  "prob": 51.00736660612317,
+  "cp": 45.18212766083553,
+  "rl": 2.0,
+  "stop": 1.25,
+  "zone": [
+   1.5,
+   1.7410000562667847
+  ],
+  "bp": 1.654,
+  "tgt": 2.0,
+  "stp": 1.25,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250425006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250425006",
   "grade": "open"
  }
 ]
