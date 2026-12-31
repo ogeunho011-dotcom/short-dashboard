@@ -1,47 +1,5 @@
 [
  {
-  "id": "AVEX-1794502424",
-  "ts_kst": "2026-11-13 01:53",
-  "ts_utc": "2026-11-12T16:53:44+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "AVEX",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +16.3% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ AVEX 장중 급등 포착",
-  "body": "$14.090 (+16.3%) · 정규장 · 레벨 2 · 점수 38\n$15.00 넘으면 공매도 되사기 압박 ↑ · 갭 상승 후 버티는 중\n• 전일 대비 +16.3% · 거래량 평소의 3.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $13.386 지정가(기준가 $14.090의 −5%) · 체결 가능성 약 59% · 손익분기 $13.547\n숏 지지구간 $13.000–$14.000 · 손절 $12.000 · 1차목표 $15.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 14.09,
-  "level": 2,
-  "score": 38.5,
-  "prob": 47.808764940239065,
-  "cp": 29.791738323718594,
-  "rl": 15.0,
-  "stop": 12.0,
-  "zone": [
-   13.0,
-   14.0
-  ],
-  "bp": 13.3855,
-  "tgt": 15.0,
-  "stp": 12.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNYS2604017001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNYS2604017001",
-  "grade": "miss",
-  "grade_day": 6,
-  "grade_ret": -0.1543321504613201,
-  "graded_bars": 6
- },
- {
   "id": "BGIN-1794502557",
   "ts_kst": "2026-11-13 01:55",
   "ts_utc": "2026-11-12T16:55:57+00:00",
@@ -85623,6 +85581,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201009002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201009002",
+  "grade": "open"
+ },
+ {
+  "id": "NEGG-1798744014",
+  "ts_kst": "2027-01-01 04:06",
+  "ts_utc": "2026-12-31T19:06:54+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "NEGG",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +19.0% · 거래량 평소의 6.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ NEGG 장중 급등 포착",
+  "body": "$9.840 (+19.0%) · 정규장 · 레벨 1 · 점수 20\n$10.50 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 6배 이상, 관심 급증\n• 전일 대비 +19.0% · 거래량 평소의 6.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $9.507 지정가(60일선, 기준가 대비 -3.4%) · 체결 가능성 약 74% · 손익분기 $9.622\n숏 지지구간 $9.500–$9.840 · 손절 $9.000 · 1차목표 $10.500\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 9.84,
+  "level": 1,
+  "score": 19.7,
+  "prob": 45.01661129568107,
+  "cp": 40.70915005862304,
+  "rl": 10.5,
+  "stop": 9.0,
+  "zone": [
+   9.5,
+   9.84000015258789
+  ],
+  "bp": 9.507,
+  "tgt": 10.5,
+  "stp": 9.0,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210520001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210520001",
   "grade": "open"
  }
 ]
