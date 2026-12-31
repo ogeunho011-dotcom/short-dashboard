@@ -1,25 +1,5 @@
 [
  {
-  "ticker": "KTTA",
-  "form": "8-K",
-  "acc": "0001213900-26-132573",
-  "items": "3.03,5.03,9.01",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:00:40+00:00",
-  "accepted_kst": "12/24 07:00",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할",
-   "주주 권리 변경(역분할 등)(항목 3.03)"
-  ],
-  "strength": 0,
-  "headline": "Item 3.03 Material Modification to Rights of Security Holders. To the extent required by Item 3.03 of Form 8-K, the information regarding the Reverse Stock Spli",
-  "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026132573/0001213900-26-132573-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "BQ",
   "form": "6-K",
   "acc": "0001213900-26-132571",
@@ -8804,5 +8784,24 @@
   "headline": "1021 West Hastings Street, 9th Floor Vancouver, BC, Canada V6E 0C3 Austin Gold Announces Closing of Private Placement Vancouver, British Columbia - December 30,",
   "url": "https://www.sec.gov/Archives/edgar/data/1817740/000106299326006714/0001062993-26-006714-index.htm",
   "seen_kst": "2027-01-01 01:41"
+ },
+ {
+  "ticker": "BCBP",
+  "form": "8-K",
+  "acc": "0001193125-26-515956",
+  "items": "3.03,5.03,8.01,9.01",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T16:42:32+00:00",
+  "accepted_kst": "01/01 01:42",
+  "polarity": "neg",
+  "label": "주주 권리 변경(역분할 등)(항목 3.03)",
+  "cats": [],
+  "negs": [
+   "주주 권리 변경(역분할 등)(항목 3.03)"
+  ],
+  "strength": 0,
+  "headline": "CONTACT: JAWAD CHAUDHRY EVP, CFO (800) 680-6872 BCB Bancorp, Inc. Announces Completion of Reincorporation from New Jersey to Delaware",
+  "url": "https://www.sec.gov/Archives/edgar/data/1228454/000119312526515956/0001193125-26-515956-index.htm",
+  "seen_kst": "2027-01-01 01:43"
  }
 ]
