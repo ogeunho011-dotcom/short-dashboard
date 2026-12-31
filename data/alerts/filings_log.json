@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "ATER",
-  "form": "8-K",
-  "acc": "0001437749-26-040687",
-  "items": "8.01,9.01",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:01:21+00:00",
-  "accepted_kst": "12/24 07:01",
-  "polarity": "neutral",
-  "label": "기타 중요 사항",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "Item 8.01 Other Events. As previously disclosed on the Current Report on Form 8-K filed by Aterian, Inc. (the “Company”) with the Securities and Exchange Commis",
-  "url": "https://www.sec.gov/Archives/edgar/data/1757715/000143774926040687/0001437749-26-040687-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "FTH",
   "form": "4",
   "acc": "0002111813-26-000015",
@@ -8803,5 +8786,22 @@
   "headline": "Item 2.06 above, is expected to result in a net loss for the quarter and fiscal year. The Subsidiary is not a bank for federal income tax purposes, so the loss",
   "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/0001628280-26-081545-index.htm",
   "seen_kst": "2027-01-01 02:03"
+ },
+ {
+  "ticker": "OPBK",
+  "form": "4",
+  "acc": "0002050921-26-000002",
+  "items": "",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T17:10:24+00:00",
+  "accepted_kst": "01/01 02:10",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/1722010/000205092126000002/0002050921-26-000002-index.htm",
+  "seen_kst": "2027-01-01 02:11"
  }
 ]
