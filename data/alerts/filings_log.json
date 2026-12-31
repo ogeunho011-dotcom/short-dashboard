@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "RWT",
-  "form": "4",
-  "acc": "0001104659-26-140662",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:02:42+00:00",
-  "accepted_kst": "12/24 07:02",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926140662/0001104659-26-140662-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "GSHD",
   "form": "10-Q/A",
   "acc": "0001726978-26-000099",
@@ -8803,5 +8786,24 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1649744/000089271226000409/0000892712-26-000409-index.htm",
   "seen_kst": "2027-01-01 02:34"
+ },
+ {
+  "ticker": "PYXS",
+  "form": "4",
+  "acc": "0000919574-26-008665",
+  "items": "",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T17:43:34+00:00",
+  "accepted_kst": "01/01 02:43",
+  "polarity": "pos",
+  "label": "내부자 장내 매수 $199,206",
+  "cats": [
+   "내부자 장내 매수"
+  ],
+  "negs": [],
+  "strength": 4,
+  "headline": "GordonMD Global Investments LP",
+  "url": "https://www.sec.gov/Archives/edgar/data/1782223/000091957426008665/0000919574-26-008665-index.htm",
+  "seen_kst": "2027-01-01 02:47"
  }
 ]
