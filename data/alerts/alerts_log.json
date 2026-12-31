@@ -1,51 +1,5 @@
 [
  {
-  "id": "LSTA-1794428778",
-  "ts_kst": "2026-11-12 05:26",
-  "ts_utc": "2026-11-11T20:26:18+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "LSTA",
-  "types": [
-   "spike",
-   "prob"
-  ],
-  "msgs": [
-   "전일 대비 +23.5% · 거래량 평소의 17.7배 (시간 보정) — 추격 매수 주의",
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 LSTA 장중 급등 포착 · 상위 확률 신호",
-  "body": "$1.260 (+23.5%) · 정규장 · 레벨 3 · 점수 51\n$1.50 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 901만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +23.5% · 거래량 평소의 17.7배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.197 지정가(기준가 $1.260의 −5%) · 체결 가능성 약 59% · 손익분기 $1.211\n숏 지지구간 $1.000–$1.250 · 손절 $0.750 · 1차목표 $1.500\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.26,
-  "level": 3,
-  "score": 51.1,
-  "prob": 52.91666666666666,
-  "cp": 20.118708894395088,
-  "rl": 1.5,
-  "stop": 0.75,
-  "zone": [
-   1.0,
-   1.25
-  ],
-  "bp": 1.197,
-  "tgt": 1.5,
-  "stp": 0.75,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220915004%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220915004",
-  "grade": "hit",
-  "grade_day": 1,
-  "grade_ret": 11.632888661823575,
-  "graded_bars": 10
- },
- {
   "id": "RIME-1794428913",
   "ts_kst": "2026-11-12 05:28",
   "ts_utc": "2026-11-11T20:28:33+00:00",
@@ -85691,5 +85645,46 @@
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20121119001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20121119001",
   "grade": "n/a"
+ },
+ {
+  "id": "LXEH-1798736186",
+  "ts_kst": "2027-01-01 01:56",
+  "ts_utc": "2026-12-31T16:56:26+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "LXEH",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +16.3% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ LXEH 장중 급등 포착",
+  "body": "$1.090 (+16.3%) · 정규장 · 레벨 2 · 점수 33\n$1.10 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 155만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +16.3% · 거래량 평소의 4.2배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 31%\n추천 매수가 $1.036 지정가(기준가 $1.090의 −5%) · 체결 가능성 약 84% · 손익분기 $1.048\n숏 지지구간 $0.763–$0.763 · 손절 $0.545 · 1차목표 $1.100\n⚠ 희석 위험 70/100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.09,
+  "level": 2,
+  "score": 32.9,
+  "prob": 31.25,
+  "cp": 52.21929122902178,
+  "rl": 1.0999999999999999,
+  "stop": 0.5450000166893005,
+  "zone": [
+   0.7630000233650207,
+   0.7630000233650207
+  ],
+  "bp": 1.0355,
+  "tgt": 1.0999999999999999,
+  "stp": 0.5450000166893005,
+  "penalties": [
+   "희석 위험 70/100"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201001010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201001010",
+  "grade": "open"
  }
 ]
