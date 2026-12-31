@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "QSI",
-  "form": "4",
-  "acc": "0001193125-26-508776",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:06:11+00:00",
-  "accepted_kst": "12/24 07:06",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1816431/000119312526508776/0001193125-26-508776-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "SRXH",
   "form": "8-K",
   "acc": "0001493152-26-058209",
@@ -8803,5 +8786,22 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1992818/000149315226059012/0001493152-26-059012-index.htm",
   "seen_kst": "2027-01-01 04:34"
+ },
+ {
+  "ticker": "HNRG",
+  "form": "4",
+  "acc": "0001628280-26-081553",
+  "items": "",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T19:38:30+00:00",
+  "accepted_kst": "01/01 04:38",
+  "polarity": "neutral",
+  "label": "",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "",
+  "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026081553/0001628280-26-081553-index.htm",
+  "seen_kst": "2027-01-01 04:42"
  }
 ]
