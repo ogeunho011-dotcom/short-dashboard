@@ -1,48 +1,5 @@
 [
  {
-  "id": "PODC-fil-0001213900-26-118495",
-  "ts_kst": "2026-11-13 01:48",
-  "ts_utc": "2026-11-12T16:48:37+00:00",
-  "date_et": "2026-11-12",
-  "session": "filing",
-  "ticker": "PODC",
-  "types": [
-   "filing"
-  ],
-  "msgs": [
-   "8-K 실적 호조·가이던스 상향"
-  ],
-  "title": "📢 PODC 호재 공시",
-  "body": "8-K · 실적 호조·가이던스 상향 (11/12 22:50 KST)\nPodcastOne (Nasdaq: PODC) Reports Record 1H & Q2 Fiscal 2027 Financial Results; 1H Fiscal 2027 Revenue of $31.5M and Adjusted EBITDA* of $2.\n키워드 자동 판정 · 원문 확인 필수 · 탭하면 토스증권",
-  "price": null,
-  "level": null,
-  "score": null,
-  "prob": null,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0230908006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0230908006",
-  "grade": "n/a",
-  "filing": {
-   "form": "8-K",
-   "acc": "0001213900-26-118495",
-   "items": "2.02,7.01,9.01",
-   "label": "실적 호조·가이던스 상향",
-   "cats": [
-    "실적 호조·가이던스 상향"
-   ],
-   "strength": 4,
-   "headline": "PodcastOne (Nasdaq: PODC) Reports Record 1H & Q2 Fiscal 2027 Financial Results; 1H Fiscal 2027 Revenue of $31.5M and Adjusted EBITDA* of $2.9M",
-   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000121390026118495/0001213900-26-118495-index.htm",
-   "accepted_kst": "11/12 22:50",
-   "polarity": "pos"
-  }
- },
- {
   "id": "EDRY-fil-0001317861-26-000055",
   "ts_kst": "2026-11-13 01:48",
   "ts_utc": "2026-11-12T16:48:37+00:00",
@@ -85641,6 +85598,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "CDTG-1798742523",
+  "ts_kst": "2027-01-01 03:42",
+  "ts_utc": "2026-12-31T18:42:03+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "CDTG",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +37.0% · 거래량 평소의 5.7배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CDTG 장중 급등 포착",
+  "body": "$0.900 (+37.0%) · 정규장 · 레벨 2 · 점수 29\n$1.30 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,352만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +37.0% · 거래량 평소의 5.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 25%\n추천 매수가 없음: −5% 가격이 손절선과 너무 가까움\n숏 지지구간 $0.900–$0.900 · 손절 $0.850 · 1차목표 $1.300\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.9001,
+  "level": 2,
+  "score": 28.9,
+  "prob": 24.587706146926536,
+  "cp": 4.974443461370516,
+  "rl": 1.2999999999999998,
+  "stop": 0.8499999999999999,
+  "zone": [
+   0.8999999999999999,
+   0.9000599980354309
+  ],
+  "bp": null,
+  "tgt": 1.2999999999999998,
+  "stp": 0.8499999999999999,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240408001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240408001",
   "grade": "open"
  }
 ]
