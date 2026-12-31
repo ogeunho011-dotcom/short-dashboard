@@ -1,47 +1,5 @@
 [
  {
-  "id": "CLLS-1794426355",
-  "ts_kst": "2026-11-12 04:45",
-  "ts_utc": "2026-11-11T19:45:55+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "CLLS",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +27.4% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CLLS 장중 급등 포착",
-  "body": "$1.420 (+27.4%) · 정규장 · 레벨 2 · 점수 33\n$1.75 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 6배 이상, 관심 급증\n• 전일 대비 +27.4% · 거래량 평소의 4.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.349 지정가(기준가 $1.420의 −5%) · 체결 가능성 약 58% · 손익분기 $1.365\n숏 지지구간 $1.000–$1.250 · 손절 $0.750 · 1차목표 $1.750\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 1.42,
-  "level": 2,
-  "score": 32.9,
-  "prob": 53.44827586206896,
-  "cp": 30.87161055050258,
-  "rl": 1.75,
-  "stop": 0.75,
-  "zone": [
-   1.0,
-   1.25
-  ],
-  "bp": 1.349,
-  "tgt": 1.75,
-  "stp": 0.75,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150325001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150325001",
-  "grade": "miss",
-  "grade_day": 10,
-  "grade_ret": -0.3158591414975448,
-  "graded_bars": 10
- },
- {
   "id": "CAPR-1794426355",
   "ts_kst": "2026-11-12 04:45",
   "ts_utc": "2026-11-11T19:45:55+00:00",
@@ -85726,5 +85684,44 @@
    "accepted_kst": "12/31 22:50",
    "polarity": "pos"
   }
+ },
+ {
+  "id": "RNTX-1798734256",
+  "ts_kst": "2027-01-01 01:24",
+  "ts_utc": "2026-12-31T16:24:16+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "RNTX",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +16.2% · 거래량 평소의 4.5배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ RNTX 장중 급등 포착",
+  "body": "$0.560 (+16.2%) · 정규장 · 레벨 2 · 점수 25\n$0.650 넘으면 공매도 되사기 압박 ↑ · 한 달 고점 돌파 · $1 미만, 상장폐지 주의\n• 전일 대비 +16.2% · 거래량 평소의 4.5배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.532 지정가(기준가 $0.560의 −5%) · 체결 가능성 약 58% · 손익분기 $0.538\n숏 지지구간 $0.550–$0.560 · 손절 $0.500 · 1차목표 $0.650\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.56,
+  "level": 2,
+  "score": 25.4,
+  "prob": 52.91666666666666,
+  "cp": 36.017716019799884,
+  "rl": 0.6499999999999999,
+  "stop": 0.49999999999999994,
+  "zone": [
+   0.5499999999999999,
+   0.5600000023841858
+  ],
+  "bp": 0.532,
+  "tgt": 0.6499999999999999,
+  "stp": 0.49999999999999994,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221111001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221111001",
+  "grade": "open"
  }
 ]
