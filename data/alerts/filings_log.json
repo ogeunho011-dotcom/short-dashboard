@@ -1,44 +1,5 @@
 [
  {
-  "ticker": "RIME",
-  "form": "8-K",
-  "acc": "0001493152-26-058201",
-  "items": "3.01",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:00:24+00:00",
-  "accepted_kst": "12/24 07:00",
-  "polarity": "neg",
-  "label": "역분할",
-  "cats": [],
-  "negs": [
-   "역분할",
-   "상장 유지 기준 미달·상폐 위험"
-  ],
-  "strength": 0,
-  "headline": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously reported, on June 16, 2026, Algorhy",
-  "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226058201/0001493152-26-058201-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
-  "ticker": "AMPG",
-  "form": "8-K",
-  "acc": "0001493152-26-058202",
-  "items": "3.02",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:00:25+00:00",
-  "accepted_kst": "12/24 07:00",
-  "polarity": "neg",
-  "label": "미등록 주식 발행(사모)(항목 3.02)",
-  "cats": [],
-  "negs": [
-   "미등록 주식 발행(사모)(항목 3.02)"
-  ],
-  "strength": 0,
-  "headline": "Item 3.02 Unregistered Sales of Equity Securities. Pursuant to an asset purchase agreement dated March 26, 2025, as amended (“APA”), previously disclosed on a F",
-  "url": "https://www.sec.gov/Archives/edgar/data/1518461/000149315226058202/0001493152-26-058202-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "SXTC",
   "form": "6-K",
   "acc": "0001213900-26-132569",
@@ -8805,5 +8766,41 @@
   "headline": "",
   "url": "https://www.sec.gov/Archives/edgar/data/1336917/000119312526515935/0001193125-26-515935-index.htm",
   "seen_kst": "2027-01-01 01:24"
+ },
+ {
+  "ticker": "ADBT",
+  "form": "8-K",
+  "acc": "0001493152-26-058982",
+  "items": "5.03,9.01",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T16:35:59+00:00",
+  "accepted_kst": "01/01 01:35",
+  "polarity": "neg",
+  "label": "역분할",
+  "cats": [],
+  "negs": [
+   "역분할"
+  ],
+  "strength": 0,
+  "headline": "Item 5.03 Amendment to Articles of Incorporation or Bylaws; Change in Fiscal Year. Advasa Holdings, Inc. (“the Company”) on December 23, 2026 filed with the Sec",
+  "url": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226058982/0001493152-26-058982-index.htm",
+  "seen_kst": "2027-01-01 01:39"
+ },
+ {
+  "ticker": "BOSC",
+  "form": "6-K",
+  "acc": "0001213900-26-134372",
+  "items": "",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T16:37:39+00:00",
+  "accepted_kst": "01/01 01:37",
+  "polarity": "neutral",
+  "label": "일반 공시",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "BOS INNOVATIONS LTD ARTICLES OF ASSOCIATION IN ACCORDANCE WITH THE COMPANIES LAW, 5759-1999 1. The Company’s Name The Company’s name is “BOS Innovations Ltd” 2.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1005516/000121390026134372/0001213900-26-134372-index.htm",
+  "seen_kst": "2027-01-01 01:39"
  }
 ]
