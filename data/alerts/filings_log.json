@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "GSHD",
-  "form": "10-Q/A",
-  "acc": "0001726978-26-000100",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:04:39+00:00",
-  "accepted_kst": "12/24 07:04",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000100/0001726978-26-000100-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "RLMD",
   "form": "8-K",
   "acc": "0001213900-26-132586",
@@ -8805,5 +8788,22 @@
   "headline": "ZeroStack Corp. Clarifies MemeCore Digital Asset Liquidity and Institutional Monetization Opportunities Company Highlights Ability to Convert BNB Chain MemeCore",
   "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006718/0001062993-26-006718-index.htm",
   "seen_kst": "2027-01-01 03:57"
+ },
+ {
+  "ticker": "BTOC",
+  "form": "8-K",
+  "acc": "0001213900-26-134225",
+  "items": "5.02,9.01",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T11:14:01+00:00",
+  "accepted_kst": "12/31 20:14",
+  "polarity": "neutral",
+  "label": "임원 변경",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On",
+  "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026134225/0001213900-26-134225-index.htm",
+  "seen_kst": "2027-01-01 04:02"
  }
 ]

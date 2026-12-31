@@ -1,47 +1,5 @@
 [
  {
-  "id": "TREO-1794502293",
-  "ts_kst": "2026-11-13 01:51",
-  "ts_utc": "2026-11-12T16:51:33+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "TREO",
-  "types": [
-   "prob"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)"
-  ],
-  "title": "🚀 TREO 상위 확률 신호",
-  "body": "$3.240 (+14.0%) · 정규장 · 레벨 3 · 점수 41\n공매도 물량 대부분 손해 중, $3.50 넘으면 급등 가능성 ↑ · 시장에 도는 주식 879만 주뿐이라 쉽게 크게 움직임\n• 검증 모델 상위 신호 (보정확률 53%)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $3.078 지정가(기준가 $3.240의 −5%) · 체결 가능성 약 64% · 손익분기 $3.115\n숏 지지구간 $2.000–$2.500 · 손절 $1.620 · 1차목표 $3.500\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 3.24,
-  "level": 3,
-  "score": 40.7,
-  "prob": 52.91666666666666,
-  "cp": 67.33969185570427,
-  "rl": 3.5,
-  "stop": 1.6200000047683716,
-  "zone": [
-   2.0,
-   2.5
-  ],
-  "bp": 3.078,
-  "tgt": 3.5,
-  "stp": 1.6200000047683716,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS2608020006%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS2608020006",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.034123456790123415,
-  "graded_bars": 2
- },
- {
   "id": "AVEX-1794502424",
   "ts_kst": "2026-11-13 01:53",
   "ts_utc": "2026-11-12T16:53:44+00:00",
@@ -76523,10 +76481,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240910009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240910009",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.013761325599284785,
+  "graded_bars": 2
  },
  {
   "id": "LNKS-1798561779",
@@ -85622,6 +85580,49 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240514002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240514002",
+  "grade": "open"
+ },
+ {
+  "id": "INTZ-1798743718",
+  "ts_kst": "2027-01-01 04:01",
+  "ts_utc": "2026-12-31T19:01:58+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "INTZ",
+  "types": [
+   "prob",
+   "rvol"
+  ],
+  "msgs": [
+   "검증 모델 상위 신호 (보정확률 53%)",
+   "5분 거래량 339k (당일 평균 43.9배)"
+  ],
+  "title": "🚀 INTZ 상위 확률 신호 · 거래량 급증",
+  "body": "$0.347 (+33.4%) · 정규장 · 레벨 3 · 점수 40\n공매도 물량 대부분 손해 중, $0.350 넘으면 급등 가능성 ↑ · 한 달 고점 돌파 · $1 미만, 상장폐지 주의\n• 검증 모델 상위 신호 (보정확률 53%)\n• 5분 거래량 339k (당일 평균 43.9배)\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.329 지정가(기준가 $0.347의 −5%) · 체결 가능성 약 50% · 손익분기 $0.333\n숏 지지구간 $0.250–$0.300 · 손절 $0.200 · 1차목표 $0.350\n⚠ 역분할 관련 8-K (90일 내)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.3468,
+  "level": 3,
+  "score": 40.1,
+  "prob": 52.91666666666666,
+  "cp": 60.316747358849454,
+  "rl": 0.3500000000000001,
+  "stop": 0.20000000000000007,
+  "zone": [
+   0.25000000000000006,
+   0.30000000000000004
+  ],
+  "bp": 0.3295,
+  "tgt": 0.3500000000000001,
+  "stp": 0.20000000000000007,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201009002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201009002",
   "grade": "open"
  }
 ]
