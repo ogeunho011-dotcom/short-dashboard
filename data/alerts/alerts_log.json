@@ -1,49 +1,5 @@
 [
  {
-  "id": "CAPR-1794426355",
-  "ts_kst": "2026-11-12 04:45",
-  "ts_utc": "2026-11-11T19:45:55+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "CAPR",
-  "types": [
-   "prob",
-   "cover"
-  ],
-  "msgs": [
-   "검증 모델 상위 신호 (보정확률 53%)",
-   "커버 압력 72/100"
-  ],
-  "title": "🚀 CAPR 상위 확률 신호 · 커버 압력",
-  "body": "$10.950 (+23.4%) · 정규장 · 레벨 3 · 점수 46\n공매도 물량 대부분 손해 중, $11.00 넘으면 급등 가능성 ↑ · 한 달 고점 돌파\n• 검증 모델 상위 신호 (보정확률 53%)\n• 커버 압력 72/100\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $10.402 지정가(기준가 $10.950의 −5%) · 체결 가능성 약 52% · 손익분기 $10.528\n숏 지지구간 $8.000–$9.032 · 손절 $7.000 · 1차목표 $11.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 10.95,
-  "level": 3,
-  "score": 46.5,
-  "prob": 53.44827586206896,
-  "cp": 71.79538249412711,
-  "rl": 11.0,
-  "stop": 7.0,
-  "zone": [
-   8.0,
-   9.032499933242798
-  ],
-  "bp": 10.4025,
-  "tgt": 20.0,
-  "stp": 7.0,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20150309001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20150309001",
-  "grade": "miss",
-  "grade_day": 8,
-  "grade_ret": -0.8461826484018264,
-  "graded_bars": 8
- },
- {
   "id": "NWTG-1794426513",
   "ts_kst": "2026-11-12 04:48",
   "ts_utc": "2026-11-11T19:48:33+00:00",
@@ -81127,10 +81083,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220107005%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220107005",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 2,
+  "grade_ret": 0.1605698469053597,
+  "graded_bars": 2
  },
  {
   "id": "CRML-1798576944",
@@ -85722,6 +85678,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0221111001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0221111001",
+  "grade": "open"
+ },
+ {
+  "id": "CYN-1798734388",
+  "ts_kst": "2027-01-01 01:26",
+  "ts_utc": "2026-12-31T16:26:28+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "CYN",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +18.2% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ CYN 장중 급등 포착",
+  "body": "$0.285 (+18.2%) · 정규장 · 레벨 1 · 점수 22\n$0.350 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,535만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +18.2% · 거래량 평소의 3.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.266 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 -6.7%) · 체결 가능성 약 61% · 손익분기 $0.269\n숏 지지구간 $0.200–$0.250 · 손절 $0.150 · 1차목표 $0.350\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.2848,
+  "level": 1,
+  "score": 21.7,
+  "prob": 47.808764940239065,
+  "cp": 29.202548103430278,
+  "rl": 0.35,
+  "stop": 0.15000000000000002,
+  "zone": [
+   0.2,
+   0.25
+  ],
+  "bp": 0.2657,
+  "tgt": 0.35,
+  "stp": 0.15000000000000002,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20211019002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20211019002",
   "grade": "open"
  }
 ]
