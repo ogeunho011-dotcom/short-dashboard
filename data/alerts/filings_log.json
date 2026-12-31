@@ -1,22 +1,5 @@
 [
  {
-  "ticker": "SXTC",
-  "form": "6-K",
-  "acc": "0001213900-26-132569",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:00:34+00:00",
-  "accepted_kst": "12/24 07:00",
-  "polarity": "neutral",
-  "label": "일반 공시",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS The following discussion and analysis of our results of operations and fin",
-  "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026132569/0001213900-26-132569-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
   "ticker": "KTTA",
   "form": "8-K",
   "acc": "0001213900-26-132573",
@@ -8802,5 +8785,24 @@
   "headline": "BOS INNOVATIONS LTD ARTICLES OF ASSOCIATION IN ACCORDANCE WITH THE COMPANIES LAW, 5759-1999 1. The Company’s Name The Company’s name is “BOS Innovations Ltd” 2.",
   "url": "https://www.sec.gov/Archives/edgar/data/1005516/000121390026134372/0001213900-26-134372-index.htm",
   "seen_kst": "2027-01-01 01:39"
+ },
+ {
+  "ticker": "AUST",
+  "form": "6-K",
+  "acc": "0001062993-26-006714",
+  "items": "",
+  "filed": "2026-12-30",
+  "accepted": "2026-12-30T22:22:38+00:00",
+  "accepted_kst": "12/31 07:22",
+  "polarity": "neg",
+  "label": "증자·희석(공모·사모·워런트)",
+  "cats": [],
+  "negs": [
+   "증자·희석(공모·사모·워런트)"
+  ],
+  "strength": 0,
+  "headline": "1021 West Hastings Street, 9th Floor Vancouver, BC, Canada V6E 0C3 Austin Gold Announces Closing of Private Placement Vancouver, British Columbia - December 30,",
+  "url": "https://www.sec.gov/Archives/edgar/data/1817740/000106299326006714/0001062993-26-006714-index.htm",
+  "seen_kst": "2027-01-01 01:41"
  }
 ]
