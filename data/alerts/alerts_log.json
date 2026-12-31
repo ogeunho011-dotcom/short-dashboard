@@ -1,50 +1,5 @@
 [
  {
-  "id": "RIME-1794428913",
-  "ts_kst": "2026-11-12 05:28",
-  "ts_utc": "2026-11-11T20:28:33+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "RIME",
-  "types": [
-   "rvol"
-  ],
-  "msgs": [
-   "5분 거래량 270k (당일 평균 36.5배)"
-  ],
-  "title": "🚀 RIME 거래량 급증",
-  "body": "$0.099 (+23.4%) · 정규장 · 레벨 3 · 점수 42\n$0.120 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,699만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 5분 거래량 270k (당일 평균 36.5배)\n10일 내 셋업 성공 확률(보정): 41%\n추천 매수가 $0.094 지정가(기준가 $0.099의 −5%) · 체결 가능성 약 66% · 손익분기 $0.095\n숏 지지구간 $0.060–$0.080 · 손절 $0.049 · 1차목표 $0.120\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 희석 위험 75/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.0987,
-  "level": 3,
-  "score": 42.1,
-  "prob": 41.15942028985507,
-  "cp": 16.81511985559976,
-  "rl": 0.12000000000000001,
-  "stop": 0.04935000091791153,
-  "zone": [
-   0.06,
-   0.08
-  ],
-  "bp": 0.0938,
-  "tgt": 0.12000000000000001,
-  "stp": 0.04935000091791153,
-  "penalties": [
-   "역분할 관련 8-K (90일 내)",
-   "희석 위험 75/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220524002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220524002",
-  "grade": "hit",
-  "grade_day": 2,
-  "grade_ret": 0.10190273556231011,
-  "graded_bars": 2
- },
- {
   "id": "RKDA-1794429663",
   "ts_kst": "2026-11-12 05:41",
   "ts_utc": "2026-11-11T20:41:03+00:00",
@@ -75362,10 +75317,10 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20220713001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20220713001",
-  "grade": "open_hit",
-  "grade_day": null,
-  "grade_ret": null,
-  "graded_bars": 1
+  "grade": "hit",
+  "grade_day": 3,
+  "grade_ret": 0.006820512820512886,
+  "graded_bars": 3
  },
  {
   "id": "CRML-1798484235",
@@ -85685,6 +85640,47 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20201001010%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20201001010",
+  "grade": "open"
+ },
+ {
+  "id": "WTF-1798736333",
+  "ts_kst": "2027-01-01 01:58",
+  "ts_utc": "2026-12-31T16:58:53+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "WTF",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +37.5% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ WTF 장중 급등 포착",
+  "body": "$3.039 (+37.5%) · 정규장 · 레벨 2 · 점수 27\n공매도 물량 대부분 손해 중, $3.25 넘으면 급등 가능성 ↑ · 한 달 고점 돌파 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +37.5% · 거래량 평소의 3.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $2.887 지정가(기준가 $3.039의 −5%) · 체결 가능성 약 68% · 손익분기 $2.922\n숏 지지구간 $2.500–$2.750 · 손절 $2.250 · 1차목표 $3.250\n⚠ 최근 악재 공시: F-1 증자 서류(F-1) (12/23)\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 3.0388,
+  "level": 2,
+  "score": 26.7,
+  "prob": 47.808764940239065,
+  "cp": 55.59189689632099,
+  "rl": 3.25,
+  "stop": 2.25,
+  "zone": [
+   2.5,
+   2.75
+  ],
+  "bp": 2.8869,
+  "tgt": 3.25,
+  "stp": 2.25,
+  "penalties": [
+   "최근 악재 공시: F-1 증자 서류(F-1) (12/23)"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250401009%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250401009",
   "grade": "open"
  }
 ]
