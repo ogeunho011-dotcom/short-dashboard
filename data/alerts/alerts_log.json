@@ -1,47 +1,5 @@
 [
  {
-  "id": "CENN-1794509338",
-  "ts_kst": "2026-11-13 03:48",
-  "ts_utc": "2026-11-12T18:48:58+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "CENN",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +40.7% · 거래량 평소의 15.9배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ CENN 장중 급등 포착",
-  "body": "$0.204 (+40.7%) · 정규장 · 레벨 3 · 점수 41\n공매도 물량 대부분 손해 중 · 시장에 도는 주식 246만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +40.7% · 거래량 평소의 15.9배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 45%\n추천 매수가 $0.227 지정가(최근 5일 숏 평균 진입가(추정), 기준가 대비 +11.1%) · 체결 가능성 약 85% · 손익분기 $0.230\n숏 지지구간 $0.143–$0.204 · 손절 $0.102 · 1차목표 $0.500\n⚠ 424B 증자 설명서 1건 (30일 내, 최근 10/13)\n⚠ 희석 위험 60/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2042,
-  "level": 3,
-  "score": 40.8,
-  "prob": 45.01661129568107,
-  "cp": 33.29038170202396,
-  "rl": 0.5,
-  "stop": 0.10209999978542328,
-  "zone": [
-   0.1429399996995926,
-   0.20419999957084656
-  ],
-  "bp": 0.2269,
-  "tgt": null,
-  "stp": null,
-  "penalties": [
-   "424B 증자 설명서 1건 (30일 내, 최근 10/13)",
-   "희석 위험 60/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20151218001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20151218001",
-  "grade": "n/a"
- },
- {
   "id": "OFAL-1794509338",
   "ts_kst": "2026-11-13 03:48",
   "ts_utc": "2026-11-12T18:48:58+00:00",
@@ -85611,6 +85569,50 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20140512002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20140512002",
+  "grade": "open"
+ },
+ {
+  "id": "YMT-1798748672",
+  "ts_kst": "2027-01-01 05:24",
+  "ts_utc": "2026-12-31T20:24:32+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "YMT",
+  "types": [
+   "spike",
+   "prob"
+  ],
+  "msgs": [
+   "전일 대비 +31.5% · 거래량 평소의 900.3배 (시간 보정) — 추격 매수 주의",
+   "검증 모델 상위 신호 (보정확률 48%)"
+  ],
+  "title": "🚀 YMT 장중 급등 포착 · 상위 확률 신호",
+  "body": "$0.960 (+31.5%) · 정규장 · 레벨 3 · 점수 48\n$1.00 넘으면 공매도 되사기 압박 ↑ · 오늘 거래량 평소의 50배 이상, 관심 급증 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +31.5% · 거래량 평소의 900.3배 (시간 보정) — 추격 매수 주의\n• 검증 모델 상위 신호 (보정확률 48%)\n10일 내 셋업 성공 확률(보정): 48%\n추천 매수가 $0.912 지정가(기준가 $0.960의 −5%) · 체결 가능성 약 75% · 손익분기 $0.923\n숏 지지구간 $0.672–$0.672 · 손절 $0.480 · 1차목표 $1.000\n⚠ 424B 증자 설명서 3건 (30일 내, 최근 12/22)\n⚠ 역분할 2026-11-16\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.9603,
+  "level": 3,
+  "score": 48.5,
+  "prob": 47.808764940239065,
+  "cp": 52.98724707896348,
+  "rl": 1.0,
+  "stop": 0.4801250100135803,
+  "zone": [
+   0.6721750140190124,
+   0.6721750140190124
+  ],
+  "bp": 0.9122,
+  "tgt": 1.0,
+  "stp": 0.4801250100135803,
+  "penalties": [
+   "424B 증자 설명서 3건 (30일 내, 최근 12/22)",
+   "역분할 2026-11-16"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0250819011%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0250819011",
   "grade": "open"
  }
 ]
