@@ -1,47 +1,5 @@
 [
  {
-  "id": "RSKD-1794430560",
-  "ts_kst": "2026-11-12 05:56",
-  "ts_utc": "2026-11-11T20:56:00+00:00",
-  "date_et": "2026-11-11",
-  "session": "regular",
-  "ticker": "RSKD",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +22.2% · 거래량 평소의 10.3배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ RSKD 장중 급등 포착",
-  "body": "$10.390 (+22.2%) · 정규장 · 레벨 2 · 점수 31\n공매도 물량 대부분 손해 중, $11.00 넘으면 급등 가능성 ↑ · 오늘 거래량 평소의 13배 이상, 관심 급증 · 갭 상승 후 밀리는 중\n• 전일 대비 +22.2% · 거래량 평소의 10.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $9.871 지정가(기준가 $10.390의 −5%) · 체결 가능성 약 33% · 손익분기 $9.990\n숏 지지구간 $9.750–$10.000 · 손절 $9.625 · 1차목표 $11.000\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 10.39,
-  "level": 2,
-  "score": 30.7,
-  "prob": 53.44827586206896,
-  "cp": 49.29018810489994,
-  "rl": 11.0,
-  "stop": 9.625,
-  "zone": [
-   9.75,
-   10.0
-  ],
-  "bp": 9.8705,
-  "tgt": 11.0,
-  "stp": 9.625,
-  "penalties": [],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210728014%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210728014",
-  "grade": "miss",
-  "grade_day": 1,
-  "grade_ret": -0.07962848893166508,
-  "graded_bars": 1
- },
- {
   "id": "YMT-1794430560",
   "ts_kst": "2026-11-12 05:56",
   "ts_utc": "2026-11-11T20:56:00+00:00",
@@ -85678,6 +85636,45 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20210520001%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20210520001",
+  "grade": "open"
+ },
+ {
+  "id": "RGNT-1798737233",
+  "ts_kst": "2027-01-01 02:13",
+  "ts_utc": "2026-12-31T17:13:53+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "RGNT",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +15.6% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ RGNT 장중 급등 포착",
+  "body": "$0.942 (+15.6%) · 정규장 · 레벨 2 · 점수 31\n$1.10 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 518만 주뿐이라 쉽게 크게 움직임 · $1 미만, 상장폐지 주의\n• 전일 대비 +15.6% · 거래량 평소의 3.3배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 38%\n추천 매수가 $0.895 지정가(기준가 $0.942의 −5%) · 체결 가능성 약 64% · 손익분기 $0.906\n숏 지지구간 $0.700–$0.800 · 손절 $0.600 · 1차목표 $1.100\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 0.9418,
+  "level": 2,
+  "score": 30.7,
+  "prob": 38.456237077877326,
+  "cp": 13.847682091939538,
+  "rl": 1.1,
+  "stop": 0.6000000000000001,
+  "zone": [
+   0.7000000000000001,
+   0.8
+  ],
+  "bp": 0.8947,
+  "tgt": 1.1,
+  "stp": 0.6000000000000001,
+  "penalties": [],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
   "grade": "open"
  }
 ]
