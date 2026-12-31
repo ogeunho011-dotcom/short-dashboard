@@ -2,23 +2,6 @@
  {
   "ticker": "RWT",
   "form": "4",
-  "acc": "0001104659-26-140663",
-  "items": "",
-  "filed": "2026-12-23",
-  "accepted": "2026-12-23T22:03:12+00:00",
-  "accepted_kst": "12/24 07:03",
-  "polarity": "neutral",
-  "label": "",
-  "cats": [],
-  "negs": [],
-  "strength": 0,
-  "headline": "",
-  "url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926140663/0001104659-26-140663-index.htm",
-  "seen_kst": "2026-12-24 08:55"
- },
- {
-  "ticker": "RWT",
-  "form": "4",
   "acc": "0001104659-26-140664",
   "items": "",
   "filed": "2026-12-23",
@@ -8805,5 +8788,22 @@
   "headline": "Carmel Sharon",
   "url": "https://www.sec.gov/Archives/edgar/data/1899005/000121390026134426/0001213900-26-134426-index.htm",
   "seen_kst": "2027-01-01 03:39"
+ },
+ {
+  "ticker": "BBSI",
+  "form": "4",
+  "acc": "0002064118-26-000006",
+  "items": "",
+  "filed": "2026-12-31",
+  "accepted": "2026-12-31T18:53:45+00:00",
+  "accepted_kst": "01/01 03:53",
+  "polarity": "neutral",
+  "label": "소액 내부자 매수 $27,420 (기준 $100,000 미만)",
+  "cats": [],
+  "negs": [],
+  "strength": 0,
+  "headline": "Finn Mark Steven",
+  "url": "https://www.sec.gov/Archives/edgar/data/902791/000206411826000006/0002064118-26-000006-index.htm",
+  "seen_kst": "2027-01-01 03:54"
  }
 ]

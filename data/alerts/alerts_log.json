@@ -1,49 +1,5 @@
 [
  {
-  "id": "TRAW-1794502293",
-  "ts_kst": "2026-11-13 01:51",
-  "ts_utc": "2026-11-12T16:51:33+00:00",
-  "date_et": "2026-11-12",
-  "session": "regular",
-  "ticker": "TRAW",
-  "types": [
-   "spike"
-  ],
-  "msgs": [
-   "전일 대비 +19.3% · 거래량 평소의 6.7배 (시간 보정) — 추격 매수 주의"
-  ],
-  "title": "⚡ TRAW 장중 급등 포착",
-  "body": "$0.298 (+19.3%) · 정규장 · 레벨 1 · 점수 20\n$0.300 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 1,537만 주뿐이라 쉽게 크게 움직임 · 최근 유상증자 서류 제출, 주가 눌릴 위험\n• 전일 대비 +19.3% · 거래량 평소의 6.7배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $0.283 지정가(기준가 $0.298의 −5%) · 체결 가능성 약 69% · 손익분기 $0.287\n숏 지지구간 $0.250–$0.298 · 손절 $0.225 · 1차목표 $0.300\n⚠ 희석 위험 70/100\n추정치·투자권유 아님 · 누르면 토스증권",
-  "price": 0.2982,
-  "level": 1,
-  "score": 20.0,
-  "prob": 52.91666666666666,
-  "cp": 29.804680280646135,
-  "rl": 0.3,
-  "stop": 0.225,
-  "zone": [
-   0.25,
-   0.29820001125335693
-  ],
-  "bp": 0.2833,
-  "tgt": 0.3,
-  "stp": 0.225,
-  "penalties": [
-   "희석 위험 70/100"
-  ],
-  "sent": true,
-  "result": {
-   "ntfy": 200
-  },
-  "suppressed": null,
-  "dry": false,
-  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FUS20130725002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FUS20130725002",
-  "grade": "miss",
-  "grade_day": 5,
-  "grade_ret": -0.25147283702213286,
-  "graded_bars": 5
- },
- {
   "id": "TREO-1794502293",
   "ts_kst": "2026-11-13 01:51",
   "ts_utc": "2026-11-12T16:51:33+00:00",
@@ -85624,6 +85580,48 @@
   "suppressed": null,
   "dry": false,
   "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252F%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fwww.tossinvest.com%2F",
+  "grade": "open"
+ },
+ {
+  "id": "BTOC-1798743284",
+  "ts_kst": "2027-01-01 03:54",
+  "ts_utc": "2026-12-31T18:54:44+00:00",
+  "date_et": "2026-12-31",
+  "session": "regular",
+  "ticker": "BTOC",
+  "types": [
+   "spike"
+  ],
+  "msgs": [
+   "전일 대비 +25.2% · 거래량 평소의 26.1배 (시간 보정) — 추격 매수 주의"
+  ],
+  "title": "⚡ BTOC 장중 급등 포착",
+  "body": "$1.890 (+25.2%) · 정규장 · 레벨 2 · 점수 35\n$2.00 넘으면 공매도 되사기 압박 ↑ · 시장에 도는 주식 284만 주뿐이라 쉽게 크게 움직임\n• 전일 대비 +25.2% · 거래량 평소의 26.1배 (시간 보정) — 추격 매수 주의\n10일 내 셋업 성공 확률(보정): 53%\n추천 매수가 $1.795 지정가(기준가 $1.890의 −5%) · 체결 가능성 약 47% · 손익분기 $1.817\n숏 지지구간 $1.250–$1.500 · 손절 $1.000 · 1차목표 $2.000\n⚠ 역분할 관련 8-K (90일 내)\n⚠ 역분할 2026-10-15\n추정치·투자권유 아님 · 누르면 토스증권",
+  "price": 1.89,
+  "level": 2,
+  "score": 35.3,
+  "prob": 53.15724275384287,
+  "cp": 54.29513550671479,
+  "rl": 2.0,
+  "stop": 1.0,
+  "zone": [
+   1.25,
+   1.5
+  ],
+  "bp": 1.7955,
+  "tgt": 2.0,
+  "stp": 1.0,
+  "penalties": [
+   "역분할 관련 8-K (90일 내)",
+   "역분할 2026-10-15"
+  ],
+  "sent": true,
+  "result": {
+   "ntfy": 200
+  },
+  "suppressed": null,
+  "dry": false,
+  "toss_url": "https://toss.onelink.me/3563614660?af_dp=supertoss%3A%2F%2Fsecurities%3Furl%3Dhttps%253A%252F%252Fservice.tossinvest.com%253FnextLandingUrl%253D%25252Fstocks%25252FNAS0240514002%26clearHistory%3Dtrue%26swipeRefresh%3Dtrue&af_web_dp=https%3A%2F%2Fcontents.tossinvest.com%2Fstocks%2FNAS0240514002",
   "grade": "open"
  }
 ]
